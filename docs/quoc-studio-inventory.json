@@ -1,0 +1,196 @@
+{
+  "repository": "https://github.com/ducquocai/quoc-studio",
+  "commit": "8b56c8b62b6b1b945e635d4c0861e8b9f4584f08",
+  "files": 148,
+  "core_count": 18,
+  "skills": [
+    {
+      "path": "architect/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "autoresearch-create/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "autoresearch-finalize/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "autoresearch-hooks/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "bare-repo-worktree/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "blast-radius/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "build-speed/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "ci-release/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "code-literature-review/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "decision-gate/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "deep-question/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "delegate/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "diagnosing-bugs/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "escalate/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "fix-loop/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "flow-diagram/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "foresee/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "harness-handoff/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "how/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "implicit-state/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "in-your-own-words/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "ketchup/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "law/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "llamacpp-quantize/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "llamacpp-speed/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "llamacpp/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "long-task/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "optimize-performance/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "perfect-docs/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "probe-issue/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "production-gaps/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "quoc-self-improve/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "quoc-skill-creator/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "quoc-studio/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "real-test/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "recall/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "security-check/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "session-retro/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "setup-quoc-studio/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "show-me-your-work/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "tdd/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "typescript-best-practices/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "ui-anti-flicker/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "ui/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "unslop/SKILL.md",
+      "core": true
+    },
+    {
+      "path": "why/SKILL.md",
+      "core": false
+    },
+    {
+      "path": "write-for-human/SKILL.md",
+      "core": false
+    }
+  ]
+}

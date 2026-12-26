@@ -1,0 +1,1 @@
+{"question_id":"q1","candidate_id":"only","sql":"SELECT SUM(amount) FROM orders"}

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="13" skipped="0" tests="13" time="1.440" timestamp="2026-12-14T15:40:59.264130+07:00" hostname="DoTruong"><testcase classname="tests.test_research_skills" name="test_clarify_then_choices_then_resume" time="0.066"><failure message="AssertionError: assert ('coach_task' == 'mentor'&#10;  &#10;  - mentor&#10;  + coach_task)">E   AssertionError: assert ('coach_task' == 'mentor'
+      
+      - mentor
+      + coach_task)</failure></testcase><testcase classname="tests.test_research_skills" name="test_source_preview_does_not_certify_an_inference" time="0.056"><failure message="AssertionError: assert 404 == 422&#10; +  where 404 = &lt;Response [404 Not Found]&gt;.status_code&#10; +    where &lt;Response [404 Not Found]&gt; = post(&lt;starlette.testclient.TestClient object at 0x00000250813ECDD0&gt;, 'reading', **{'paper': 'foreign', 'page': 2, 'quote': 'Both systems were tested on the same ten recordings in a quiet room.'})">E   AssertionError: assert 404 == 422
+     +  where 404 = &lt;Response [404 Not Found]&gt;.status_code
+     +    where &lt;Response [404 Not Found]&gt; = post(&lt;starlette.testclient.TestClient object at 0x00000250813ECDD0&gt;, 'reading', **{'paper': 'foreign', 'page': 2, 'quote': 'Both systems were tested on the same ten recordings in a quiet room.'})</failure></testcase><testcase classname="tests.test_research_skills" name="test_bad_draft_is_filtered_and_stale_is_rejected" time="0.051"><failure message="KeyError: 'model'">E   KeyError: 'model'</failure></testcase><testcase classname="tests.test_research_skills" name="test_route_one_task[Hai b\xe0i c\xf3 kho\u1ea3ng tr\u1ed1ng nghi\xean c\u1ee9u n\xe0o?-gap]" time="0.056"><failure message="AssertionError: assert 'scope_topic' == 'gap'&#10;  &#10;  - gap&#10;  + scope_topic">E   AssertionError: assert 'scope_topic' == 'gap'
+      
+      - gap
+      + scope_topic</failure></testcase><testcase classname="tests.test_research_skills" name="test_route_one_task[Em n\xean thi\u1ebft k\u1ebf th\xed nghi\u1ec7m th\u1ebf n\xe0o?-design]" time="0.054"><failure message="AssertionError: assert 'scope_topic' == 'design'&#10;  &#10;  - design&#10;  + scope_topic">E   AssertionError: assert 'scope_topic' == 'design'
+      
+      - design
+      + scope_topic</failure></testcase><testcase classname="tests.test_research_skills" name="test_route_one_task[Gi\xfap em ki\u1ec3m tra nh\u1eadt k\xfd ch\u1ea1y-experiment]" time="0.054"><failure message="AssertionError: assert 'scope_topic' == 'experiment'&#10;  &#10;  - experiment&#10;  + scope_topic">E   AssertionError: assert 'scope_topic' == 'experiment'
+      
+      - experiment
+      + scope_topic</failure></testcase><testcase classname="tests.test_research_skills" name="test_route_one_task[Ph\u1ea3n bi\u1ec7n b\u1ea3n th\u1ea3o c\u1ee7a em-review]" time="0.057"><failure message="AssertionError: assert 'scope_topic' == 'review'&#10;  &#10;  - review&#10;  + scope_topic">E   AssertionError: assert 'scope_topic' == 'review'
+      
+      - review
+      + scope_topic</failure></testcase><testcase classname="tests.test_research_skills" name="test_route_one_task[\u0110\u1ecdc b\xe0i b\xe1o n\xe0y gi\xfap em-reading]" time="0.056"><failure message="AssertionError: assert 'scope_topic' == 'reading'&#10;  &#10;  - reading&#10;  + scope_topic">E   AssertionError: assert 'scope_topic' == 'reading'
+      
+      - reading
+      + scope_topic</failure></testcase><testcase classname="tests.test_research_skills" name="test_route_one_task[Ki\u1ec3m tra tr\xedch d\u1eabn gi\xfap em-verify]" time="0.056"><failure message="AssertionError: assert 'scope_topic' == 'verify'&#10;  &#10;  - verify&#10;  + scope_topic">E   AssertionError: assert 'scope_topic' == 'verify'
+      
+      - verify
+      + scope_topic</failure></testcase><testcase classname="tests.test_research_skills" name="test_route_one_task[Vi\u1ebft b\u1ea3n ti\u1ebfn \u0111\u1ed9 t\u1eeb ghi ch\xe9p-writing]" time="0.054"><failure message="AssertionError: assert 'scope_topic' == 'writing'&#10;  &#10;  - writing&#10;  + scope_topic">E   AssertionError: assert 'scope_topic' == 'writing'
+      
+      - writing
+      + scope_topic</failure></testcase><testcase classname="tests.test_research_skills" name="test_route_one_task[Ph\xe2n t\xedch k\u1ebft qu\u1ea3 n\xe0y-results]" time="0.054"><failure message="AssertionError: assert 'scope_topic' == 'results'&#10;  &#10;  - results&#10;  + scope_topic">E   AssertionError: assert 'scope_topic' == 'results'
+      
+      - results
+      + scope_topic</failure></testcase><testcase classname="tests.test_research_skills" name="test_route_one_task[G\u1ee3i \xfd h\u01b0\u1edbng nghi\xean c\u1ee9u-ideation]" time="0.057"><failure message="AssertionError: assert 'scope_topic' == 'ideation'&#10;  &#10;  - ideation&#10;  + scope_topic">E   AssertionError: assert 'scope_topic' == 'ideation'
+      
+      - ideation
+      + scope_topic</failure></testcase><testcase classname="tests.test_research_skills" name="test_result_advice_is_grounded_before_streaming" time="0.069"><failure message="assert ('97%' not in '{&quot;start&quot;: t...dữ liệu.&quot;}\n'&#10;  &#10;  '97%' is contained here:&#10;    {&quot;start&quot;: true}&#10;    {&quot;text&quot;: &quot;Kết quả đạt 97% trên toàn bộ dữ liệu.&quot;}&#10;  ?                       +++&#10;    {&quot;done&quot;: true, &quot;text&quot;: &quot;Kết quả đạt 97% trên toàn bộ dữ liệu.&quot;})">E   assert ('97%' not in '{"start": t...dữ liệu."}\n'
+      
+      '97%' is contained here:
+        {"start": true}
+        {"text": "Kết quả đạt 97% trên toàn bộ dữ liệu."}
+      ?                       +++
+        {"done": true, "text": "Kết quả đạt 97% trên toàn bộ dữ liệu."})</failure></testcase></testsuite></testsuites>

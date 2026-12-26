@@ -1,0 +1,67 @@
+{
+  "live": false,
+  "stages": [
+    [
+      0,
+      "Xác định phạm vi",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ],
+    [
+      2,
+      "Chọn bài cần đọc",
+      0
+    ],
+    [
+      3,
+      "Đối chiếu với toàn văn",
+      0
+    ],
+    [
+      4,
+      "Đối chiếu bằng chứng",
+      0
+    ],
+    [
+      5,
+      "Khóa giao thức",
+      0
+    ],
+    [
+      6,
+      "Thực hiện từng công việc",
+      0
+    ],
+    [
+      3,
+      "Đối chiếu với toàn văn",
+      0
+    ]
+  ],
+  "errors": [],
+  "screens": [
+    "27-rq4",
+    "28-stale",
+    "29-refreshed",
+    "30-gap",
+    "31-mismatch",
+    "32-locked",
+    "33-review-reset"
+  ],
+  "chrome": "159.0.8154.58",
+  "page_after_pick": "6",
+  "still_first_page": true,
+  "quote_in_display": false,
+  "quote_after_refresh": true,
+  "backup": [
+    null,
+    4,
+    3,
+    true
+  ],
+  "finished": true
+}

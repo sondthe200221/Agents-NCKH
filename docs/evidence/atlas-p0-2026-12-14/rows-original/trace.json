@@ -1,0 +1,66 @@
+{
+  "errors": [],
+  "steps": [
+    "fresh",
+    "mobile",
+    "uploaded",
+    "discussion",
+    "example_selected",
+    "personal_restored"
+  ],
+  "passed": true,
+  "digest": "e64d2bbb76f471d66c17a5e9bcfbf4777ee4e5a4febde3133b21bcb11c83b45f",
+  "excerpt_sha": "a1a111a436f0b43268eb6fe4003b09b2a2dd1ad4ccd1cffe7bd23cd8498a5343",
+  "filename": "De_xuat_Version_Aware_Text2SQL_chuan_hoa_ten_chuc_nang.docx",
+  "first": {
+    "q": "Đọc đề xuất này và giúp tôi tìm hai hướng có thể bắt đầu.",
+    "text": "Người học muốn tìm hai hướng nghiên cứu có thể bắt đầu từ đề xuất về Text-to-SQL có bộ nhớ nhận biết phiên bản. Đề xuất phân định rõ ba mức độ với điều kiện kích hoạt từng mức, trong đó Mức 1 là phần thực hiện chính. Hai hướng được đề xuất đều tập trung vào Mức 1 vì đó là nền tảng bắt buộc. Giả định: người học đã đọc đề xuất và có quyền truy cập dữ liệu BIRD cùng bộ dữ liệu mô phỏng thay đổi Schema [5].",
+    "stats": {
+      "model": "mentor-qwen",
+      "skill": "coach_task",
+      "ttft": 6.125,
+      "usage": {
+        "completion_tokens": 276,
+        "prompt_tokens": 1435,
+        "total_tokens": 1711,
+        "prompt_tokens_details": {
+          "cached_tokens": 87
+        }
+      },
+      "seconds": 17.077999999999975
+    },
+    "hits": [],
+    "work": "Chọn hướng nghiên cứu",
+    "at": "2026-12-14T07:48:44.202280+00:00",
+    "directions": [
+      {
+        "title": "Phân tích ví dụ thay đổi Schema trong đề xuất",
+        "why": "Bảng 2 chứa ví dụ cụ thể về thay đổi Schema và Business Rules, là nền tảng để hiểu phạm vi Mức 1.",
+        "track": "observe",
+        "step": "Đọc lại Bảng 2 để xác định loại thay đổi Schema và Business Rules trong ví dụ minh họa."
+      },
+      {
+        "title": "Xác định thành phần bắt buộc của Mức 1",
+        "why": "Đề xuất nêu rõ Mức 1 là phần thực hiện chính; cần xác nhận chính xác những gì bắt buộc trước khi bắt đầu.",
+        "track": "read",
+        "step": "Đọc phần Phạm vi chính (Mức 1) để liệt kê các thành phần bắt buộc cần hoàn thành."
+      }
+    ],
+    "document": "e64d2bbb76f471d66c17a5e9bcfbf4777ee4e5a4febde3133b21bcb11c83b45f"
+  },
+  "reply": {
+    "q": "Tôi chưa biết nên chọn câu hỏi nghiên cứu nào",
+    "text": "Đề xuất đã có sẵn 5 câu hỏi nghiên cứu (RQ1–RQ5) được phân theo mức độ, nên bạn không cần chọn từ đầu mà cần xác định bắt đầu từ RQ nào. Hãy bắt đầu với RQ1 vì nó trả lời câu hỏi nền tảng — liệu dependencies có thể gán tự động được không — và kết quả của RQ1 sẽ quyết định RQ2 có khả thi hay không. Bạn muốn đọc lại RQ1 để tự đánh giá xem nó có phải là điểm khởi đầu phù hợp với điều kiện hiện tại của mình không?",
+    "stats": {
+      "model": "mentor-qwen",
+      "skill": "scope_topic",
+      "seconds": 19.16
+    },
+    "hits": [],
+    "proposal_hash": null,
+    "proposal_rows": [],
+    "stage": 0,
+    "work": "Điều gì khiến bạn tò mò?",
+    "at": "2026-12-14T07:49:04.072292+00:00"
+  }
+}

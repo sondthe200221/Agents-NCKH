@@ -1,0 +1,27 @@
+[
+  [
+    "..\\.venv\\Scripts\\python.exe -B -X utf8 -m ruff check --exclude docs/evidence .",
+    0,
+    "All checks passed!\n"
+  ],
+  [
+    "..\\.venv\\Scripts\\python.exe -B -X utf8 -m ruff format --check app.py core.py conversation.py companion.py guidance.py launch.py mentor.py tests/test_companion.py tests/companion_browser.py tests/startup_probe.py tests/audit_sources.py tests/browser_acceptance.py tests/guided_browser.py proposal_context.py",
+    0,
+    "14 files already formatted\n"
+  ],
+  [
+    "node 'C:\\Users\\Win 11\\.vscode\\extensions\\esbenp.prettier-vscode-12.4.0\\node_modules\\prettier\\bin\\prettier.cjs' --check web",
+    0,
+    "Checking formatting...\nAll matched files use Prettier code style!\n"
+  ],
+  [
+    "git diff --check",
+    0,
+    ""
+  ],
+  [
+    "git status --short",
+    0,
+    "?? .agents/\n?? .gitignore\n?? AGENTS.md\n?? Mo-Atlas.cmd\n?? Mo-huong-dan.cmd\n?? README.md\n?? Tai-tiep-combo-1.cmd\n?? app.py\n?? benchmark.py\n?? companion.py\n?? conversation.py\n?? core.py\n?? docs/\n?? domain.py\n?? get_papers.py\n?? guidance.py\n?? integrations/\n?? launch.py\n?? mentor.py\n?? papers.py\n?? proposal_context.py\n?? requirements.txt\n?? runs.py\n?? tests/\n?? web/\n"
+  ]
+]

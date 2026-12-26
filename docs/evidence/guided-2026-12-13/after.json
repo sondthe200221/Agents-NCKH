@@ -1,0 +1,96 @@
+{
+  "errors": [],
+  "screens": [
+    "01-start",
+    "02-draft",
+    "03-rq",
+    "06-open",
+    "04-one",
+    "05-six",
+    "05-fast",
+    "07-matrix",
+    "08-hash",
+    "09-calculated",
+    "10-blocked",
+    "13-stuck",
+    "11-mobile",
+    "12-offline",
+    "14-results",
+    "15-case",
+    "16-finish",
+    "17-look"
+  ],
+  "stages": [
+    [
+      0,
+      "Xác định phạm vi",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ],
+    [
+      2,
+      "Chọn bài cần đọc",
+      0
+    ],
+    [
+      3,
+      "Đối chiếu với toàn văn",
+      0
+    ],
+    [
+      4,
+      "Đối chiếu bằng chứng",
+      0
+    ],
+    [
+      5,
+      "Khóa giao thức",
+      0
+    ],
+    [
+      6,
+      "Thực hiện từng công việc",
+      0
+    ],
+    [
+      7,
+      "Kiểm tra kết quả",
+      0
+    ],
+    [
+      8,
+      "Duyệt dàn ý",
+      0
+    ]
+  ],
+  "chrome": "159.0.8154.58",
+  "restored": "Bản nháp chưa xác nhận về đơn hoàn tiền.",
+  "page": [
+    "6",
+    "BIRD · tr. 6 ↗",
+    true
+  ],
+  "rapid_pick": "BIRD · tr. 4 ↗",
+  "sha256": "65c97f0acfd3dc1e7eeb16f749a00593b263aed6ede1544afafb09de9857f3f5",
+  "10-blocked": [
+    422,
+    "Cần đối chiếu từng bài và giải quyết câu hỏi còn mở trước khi làm thật."
+  ],
+  "summary": [
+    3,
+    0,
+    10,
+    true
+  ],
+  "preview_unchanged": true,
+  "finished": true
+}

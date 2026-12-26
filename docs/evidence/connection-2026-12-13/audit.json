@@ -1,0 +1,12 @@
+{
+  "launch.py": "be3f928a3345cd2f28bc897135973ca8df9499213ede3c3aca1be2abb5eeea3e",
+  "tests/test_connection.py": "37be2951856475b92f6f202857f8e420c6f3657ad41a7f7e75f177f277bf1791",
+  "README.md": "d920045c0cefdeefa02ffdf531da7f06c345d893db8d5326ecf6c53ea3854044",
+  "docs/evidence/connection-pytest.xml": "c2977efa34c54c03ff08efc12be1fc98b3ee95970c79ac8c0e754fc99b26910e",
+  "docs/evidence/connection-red.xml": "c72b3c782de942e0c74cd302c69a3dd4f377daec5d32199d1a7d6478d128fab3",
+  "docs/evidence/connection-2026-12-13/result.json": "e3111d9ccfbb1fdc864a8e9d22e9c5babcb846ddb8d96141db550fe9b9b7e49a",
+  "docs/evidence/connection-2026-12-13/atlas-connected.jpg": "8791669e6f571afb50c24999f658d026e99dfdbd34c8b5f71bb245ecde85f801",
+  "data/mentor.sqlite": "b0755b08208ec5287684b3d4d1046f71e411684051258573432201df69dec23c",
+  "forward_log": [],
+  "repair_log": "LocalAI đã trả lời qua llama-server.\n"
+}

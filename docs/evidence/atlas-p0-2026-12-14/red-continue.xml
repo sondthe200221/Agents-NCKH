@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="2" time="1.051" timestamp="2026-12-14T14:41:25.738702+07:00" hostname="DoTruong"><testcase classname="tests.test_coaching" name="test_learner_report_reopens_with_new_evidence" time="0.154"><failure message="AssertionError: assert 'Tìm thêm một... đã thay đổi.' == 'Thử ảnh chụp từ góc khác.'&#10;  &#10;  - Thử ảnh chụp từ góc khác.&#10;  + Tìm thêm một trường hợp cho kết quả khác. Ghi lại điểm nào đã thay đổi.">E   AssertionError: assert 'Tìm thêm một... đã thay đổi.' == 'Thử ảnh chụp từ góc khác.'
+      
+      - Thử ảnh chụp từ góc khác.
+      + Tìm thêm một trường hợp cho kết quả khác. Ghi lại điểm nào đã thay đổi.</failure></testcase><testcase classname="tests.test_coaching" name="test_measures_scope_validation_and_revisions" time="0.223" /></testsuite></testsuites>

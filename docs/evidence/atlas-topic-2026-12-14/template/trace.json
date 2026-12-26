@@ -1,0 +1,1723 @@
+{
+  "chrome": "159.0.8154.58",
+  "errors": [],
+  "http": [
+    [
+      "GET",
+      "/",
+      200
+    ],
+    [
+      "GET",
+      "/web/style.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/desk.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/app.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/inquiry.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/ui.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/chat.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/desk.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/views.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/drafts.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/reader.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/history.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/experiment.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/lessons.js",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/api/model",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/",
+      200
+    ],
+    [
+      "GET",
+      "/web/style.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/desk.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/app.js",
+      304
+    ],
+    [
+      "GET",
+      "/web/desk.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/views.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/history.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/drafts.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/reader.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/experiment.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/lessons.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/ui.js",
+      304
+    ],
+    [
+      "GET",
+      "/web/chat.js",
+      304
+    ],
+    [
+      "GET",
+      "/web/inquiry.js",
+      304
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      422
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/api/model",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/",
+      200
+    ],
+    [
+      "GET",
+      "/web/style.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/desk.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/app.js",
+      304
+    ],
+    [
+      "GET",
+      "/web/desk.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/views.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/history.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/drafts.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/reader.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/experiment.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/lessons.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/chat.js",
+      304
+    ],
+    [
+      "GET",
+      "/web/inquiry.js",
+      304
+    ],
+    [
+      "GET",
+      "/web/ui.js",
+      304
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/api/page/5cdc69d8a7fbd9013efa221aeb9f8f917d43b9790d02a173635455e69403e28c/6",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      422
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/api/page/cc09ea7f718297d229762339edd3112883c8a58070f76e0adc25e0de9a643d28/1",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/api/page/53738bfcb2320102fbe038d2202817648fb560ac324a305b5df0bcee3d5f17c1/1",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/api/model",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/chat",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/episode?id=demo2",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/",
+      200
+    ],
+    [
+      "GET",
+      "/web/style.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/desk.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/app.js",
+      304
+    ],
+    [
+      "GET",
+      "/web/desk.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/views.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/history.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/drafts.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/reader.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/experiment.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/lessons.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/chat.js",
+      304
+    ],
+    [
+      "GET",
+      "/web/ui.js",
+      304
+    ],
+    [
+      "GET",
+      "/web/inquiry.js",
+      304
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      422
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/api/model",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/run",
+      422
+    ],
+    [
+      "POST",
+      "/api/run",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ]
+  ],
+  "path": [
+    [
+      "welcome",
+      "Bạn muốn bắt đầu từ đâu?",
+      1,
+      0,
+      0
+    ],
+    [
+      "predict",
+      "Cửa hàng thực thu bao nhiêu?",
+      2,
+      0,
+      0
+    ],
+    [
+      "transfer",
+      "Vì sao hai phép tính cho hai kết quả?",
+      7,
+      0,
+      0
+    ],
+    [
+      "transfer",
+      "Vì sao hai phép tính cho hai kết quả?",
+      7,
+      0,
+      0
+    ],
+    [
+      "explain",
+      "Bạn sẽ giải thích lỗi này thế nào?",
+      9,
+      0,
+      0
+    ],
+    [
+      "question",
+      "Làm sao biết khi nào nên dùng lại SQL cũ?",
+      11,
+      0,
+      0
+    ],
+    [
+      "library",
+      "Mình nên đọc gì trước?",
+      12,
+      0,
+      0
+    ],
+    [
+      "read-5cdc69d8a7fbd9013efa221aeb9f8f917d43b9790d02a173635455e69403e28c",
+      "Cùng kiểm tra một đoạn gốc",
+      15,
+      0,
+      0
+    ],
+    [
+      "read-cc09ea7f718297d229762339edd3112883c8a58070f76e0adc25e0de9a643d28",
+      "Cùng kiểm tra một đoạn gốc",
+      16,
+      0,
+      0
+    ],
+    [
+      "read-53738bfcb2320102fbe038d2202817648fb560ac324a305b5df0bcee3d5f17c1",
+      "Cùng kiểm tra một đoạn gốc",
+      17,
+      0,
+      0
+    ],
+    [
+      "matrix",
+      "Các bài đã trả lời đến đâu?",
+      18,
+      0,
+      0
+    ],
+    [
+      "gap",
+      "Điều gì vẫn cần kiểm tra?",
+      19,
+      0,
+      0
+    ],
+    [
+      "design",
+      "Mình sẽ kiểm tra giả thuyết thế nào?",
+      20,
+      0,
+      0
+    ],
+    [
+      "task-1-0",
+      "Kiểm tra dữ liệu",
+      21,
+      0,
+      0
+    ],
+    [
+      "task-1-1",
+      "Chọn cơ sở dữ liệu",
+      22,
+      0,
+      0
+    ],
+    [
+      "task-1-2",
+      "Lưu mốc R0",
+      23,
+      0,
+      0
+    ],
+    [
+      "submit",
+      "Cùng kiểm tra đầu ra",
+      26,
+      0,
+      0
+    ],
+    [
+      "results",
+      "Hãy kiểm tra một quyết định sai",
+      27,
+      0,
+      0
+    ],
+    [
+      "outline",
+      "Điều gì có đủ bằng chứng để viết?",
+      29,
+      0,
+      0
+    ],
+    [
+      "done",
+      "Bạn đã có bản dàn ý",
+      30,
+      0,
+      0
+    ],
+    [
+      "done",
+      "Bạn đã có bản dàn ý",
+      30,
+      0,
+      0
+    ],
+    [
+      "design",
+      "Mình sẽ kiểm tra giả thuyết thế nào?",
+      31,
+      0,
+      0
+    ],
+    [
+      "task-2-0",
+      "Kiểm tra dữ liệu",
+      32,
+      0,
+      0
+    ],
+    [
+      "task-2-1",
+      "Chọn cơ sở dữ liệu",
+      33,
+      0,
+      0
+    ],
+    [
+      "task-2-2",
+      "Lưu mốc R0",
+      34,
+      0,
+      0
+    ],
+    [
+      "task-2-3",
+      "Định nghĩa quy tắc",
+      35,
+      0,
+      0
+    ],
+    [
+      "task-2-4",
+      "Tạo ba biến thể",
+      36,
+      0,
+      0
+    ],
+    [
+      "task-2-5",
+      "Ghi kinh nghiệm",
+      37,
+      0,
+      0
+    ],
+    [
+      "task-2-6",
+      "Kiểm tra bộ đánh giá",
+      38,
+      0,
+      0
+    ],
+    [
+      "task-2-7",
+      "Cố định tập ứng viên",
+      39,
+      0,
+      0
+    ],
+    [
+      "task-2-8",
+      "Chạy đối chứng",
+      40,
+      0,
+      0
+    ],
+    [
+      "task-2-9",
+      "Kiểm toán kết quả",
+      41,
+      0,
+      0
+    ],
+    [
+      "submit",
+      "Cùng kiểm tra đầu ra",
+      42,
+      0,
+      0
+    ],
+    [
+      "results",
+      "Hãy kiểm tra một quyết định sai",
+      43,
+      0,
+      0
+    ],
+    [
+      "outline",
+      "Điều gì có đủ bằng chứng để viết?",
+      45,
+      0,
+      0
+    ],
+    [
+      "done",
+      "Bạn đã có bản dàn ý",
+      46,
+      0,
+      0
+    ]
+  ],
+  "passed": true,
+  "document": {
+    "file": "De_xuat_Version_Aware_Text2SQL_chuan_hoa_ten_chuc_nang.docx",
+    "hash": "e64d2bbb76f471d66c17a5e9bcfbf4777ee4e5a4febde3133b21bcb11c83b45f",
+    "questions": [
+      [
+        "RQ1",
+        "1",
+        "Lưu tri thức và kinh nghiệm kèm phiên bản và dependencies có đủ để xác định, cho từng episode, trạng thái hợp lệ theo revision đích khi Schema/Business Rules thay đổi không? Tỷ lệ episode gán được dependencies tự động là bao nhiêu?"
+      ],
+      [
+        "RQ2",
+        "1",
+        "So với giữ toàn bộ lịch sử, bỏ toàn bộ lịch sử cũ, chỉ giữ revision mới nhất, lọc theo sự tồn tại schema anchor và chạy lại SQL cũ, phân tích dependencies cải thiện Memory Validity Accuracy, Stale-Memory Use Rate và Valid-Memory Retention như thế nào?"
+      ],
+      [
+        "RQ3",
+        "1–2",
+        "Với candidate pool cố định và history đã lọc theo phiên bản, bộ chọn candidate dựa trên lịch sử [3,4] có chọn candidate đúng hơn majority voting, LightGBM/XGBoost và bộ chọn listwise có memory [7] không? Cổng kiểm tra phiên bản tạo khác biệt gì?"
+      ],
+      [
+        "RQ4",
+        "3 (mở rộng)",
+        "Bộ đưa tri thức đồ thị vào Attention [2] có giúp generator khai thác Schema và Business Rules tốt hơn so với không dùng KG và so với KG-trong-prompt, ở cùng backbone và cấu hình sinh không?"
+      ],
+      [
+        "RQ5",
+        "1–3",
+        "Khi kết hợp các thành phần, hệ thống hoạt động như thế nào trước các thay đổi Schema, Business Rules và thay đổi kết hợp? Thành phần nào đóng góp nhiều nhất?"
+      ]
+    ],
+    "summary": "[Mức 1] Xây dựng Knowledge Memory lưu Schema, quan hệ bảng/cột và một nhóm Business Rules thực thi được dưới dạng tri thức có phiên bản. Schema lấy từ DB Catalog/Migration; Business Rules lấy từ tài liệu được phê duyệt, có thể dùng công cụ hỗ trợ trích xuất tri thức từ tài liệu [10] để tạo ứng viên nhưng phải qua rà soát và chuẩn hóa.",
+    "references": [
+      "[Mức 1] Xây dựng Knowledge Memory lưu Schema, quan hệ bảng/cột và một nhóm Business Rules thực thi được dưới dạng tri thức có phiên bản. Schema lấy từ DB Catalog/Migration; Business Rules lấy từ tài liệu được phê duyệt, có thể dùng công cụ hỗ trợ trích xuất tri thức từ tài liệu [10] để tạo ứng viên nhưng phải qua rà soát và chuẩn hóa.",
+      "[Mức 1] Xây dựng Experience Memory lưu câu hỏi, SQL candidate, outcome đã xác minh, revision nguồn và dependencies.",
+      "[Mức 1] Thiết kế Change Impact Analysis: so sánh KG giữa hai revision với dependencies của từng episode để gán trạng thái VALID/REVALIDATE/STALE/UNKNOWN theo revision đích; so sánh với các cách quản lý memory đơn giản.",
+      "[Mức 2, có điều kiện] Dùng lịch sử đã qua version gate trong việc chọn SQL candidate: bộ chọn đơn giản (majority voting, LightGBM/XGBoost) thuộc phạm vi chính; bộ chọn candidate dựa trên lịch sử [3,4] được thử nếu còn thời gian.",
+      "[Mức 3, mở rộng] Nghiên cứu khả năng tích hợp bộ đưa tri thức đồ thị vào Attention [2] trong một generator tương thích; chỉ thử nghiệm nếu còn thời gian và nguồn lực, nếu không sẽ trình bày như hướng phát triển.",
+      "[1] Liu, Y., Zhu, Y., Gao, Y., Luo, Z., Li, X., Shi, X., Hong, Y., Gao, J., Li, Y., Ding, B., & Zhou, J. (2026). XiYan-SQL: A Novel Multi-Generator Framework for Text-to-SQL. IEEE Transactions on Knowledge and Data Engineering, 38(4), 2474–2487. arXiv:2507.04701. Repository: https://github.com/XGenerationLab/XiYan-SQL",
+      "[2] Huang, H., Tsang, H. T., Bai, J., Peng, X., Zhang, G., & Song, Y. (2026). AtlasKV: Augmenting LLMs with Billion-Scale Knowledge Graphs in 20GB VRAM. ICLR 2026. https://proceedings.iclr.cc/paper_files/paper/2026/hash/ca92ff06d973ece92cecc561757d500e-Abstract-Conference.html. Repository: https://github.com/HKUST-KnowComp/AtlasKV",
+      "[3] Mo, L., Zhang, X., Wang, Q., Hao, M., Yuan, H., Gan, C., Lu, W., & Cui, P. (2026). Decoupled Predictive Decision Making: A Shared Conditional Predictor for Agents. arXiv:2611.02075v1. Preprint tại thời điểm lập đề xuất.",
+      "[4] LimiX Team (2026). LimiX-2: A Contextual Mechanism Network Towards General Structured-Data Intelligence. arXiv:2609.17488v2. Preprint tại thời điểm lập đề xuất.",
+      "[5] Zhang, T., Qian, K., Sahai, S., Tian, Y., Garg, S., Sun, H., & Li, Y. (2025). EvoSchema: Towards Text-to-SQL Robustness Against Schema Evolution. Proceedings of the VLDB Endowment, 18(10), 3655–3668. https://doi.org/10.14778/3748191.3748222. Artifacts: https://github.com/zhangtianshu/EvoSchema",
+      "[6] Xu, K., Wang, D., Zhang, X., Zhu, Q., & Che, W. (2026). SDAM: Structure-Difference-Aware Memory Evolution for Complex Text-to-SQL. arXiv:2608.12338v1. Preprint; mã arXiv và ngày đăng trong file PDF chưa khớp nhau, cần kiểm tra lại trên arXiv.",
+      "[7] Jeong, Y., Yoon, S., Lee, S., & Hwang, S. (2026). Replacing Training with Memory: Listwise Selection for Text-to-SQL. Findings of the Association for Computational Linguistics: EMNLP 2026, 53049–53067. https://aclanthology.org/2026.findings-emnlp.2466/. Repository: https://github.com/ldilab/MAP-SQL",
+      "[8] Zhu, G., Chen, X., Wang, Z., & Wang, C. (2026). Verifying Text-to-SQL Queries under Changing Business Semantics. arXiv:2610.41090v1. Preprint tại thời điểm lập đề xuất.",
+      "[9] Li, J., Hui, B., Qu, G., et al. (2024). Can LLM Already Serve as a Database Interface? A BIg Bench for Large-Scale Database Grounded Text-to-SQLs. Advances in Neural Information Processing Systems, 36.",
+      "[10] Feng, Y. (n.d.). Hyper-Extract: Smart Knowledge Extraction CLI [Computer software]. GitHub. https://github.com/yifanfeng97/Hyper-Extract. Documentation: Source Attribution & Provenance; Managing Documents Over Time. Apache License 2.0. Truy cập ngày 07/12/2026."
+    ]
+  },
+  "chat": [
+    {
+      "seconds": 2.34,
+      "message": {
+        "q": "Snapshot R0 là gì?",
+        "text": "Chưa nhận được phản hồi LocalAI. R0 là bản sao dữ liệu gốc trước khi thay đổi. Mở bản sao riêng, so danh sách bảng và số dòng với bản gốc. Nếu khác, kiểm tra lại bản sao trước khi tạo R1.",
+        "stats": {
+          "model": null,
+          "skill": "coach_task",
+          "seconds": 2.06
+        },
+        "hits": [
+          {
+            "id": "53738bfcb2320102fbe038d2202817648fb560ac324a305b5df0bcee3d5f17c1",
+            "page": 12,
+            "quote": " … For a detailed description of the experimental setup, the specific adaptations made for the benchmark, and a snapshot of the leaderboard, please refer to Appendix VI. In summary, the combination of strong performance on the BIRD test set and SOTA … "
+          }
+        ],
+        "proposal_hash": null,
+        "proposal_rows": [],
+        "stage": 6,
+        "work": "Lưu mốc R0",
+        "at": "2026-12-14T01:40:04.678564+00:00"
+      }
+    }
+  ],
+  "guide": {
+    "version": 1,
+    "open": {},
+    "events": [
+      {
+        "work": "welcome",
+        "title": "Bạn muốn bắt đầu từ đâu?",
+        "reason": "Kể cho mình điều bạn đang tò mò. Nếu chưa có ý tưởng, mình sẽ cùng bạn thử một ví dụ nhỏ.",
+        "origin": "user",
+        "related": "welcome",
+        "at": "2026-12-14T01:39:55.306295+00:00",
+        "event": "start",
+        "answer": "",
+        "reply": "",
+        "next": "predict",
+        "choice": {}
+      },
+      {
+        "work": "predict",
+        "title": "Cửa hàng thực thu bao nhiêu?",
+        "reason": "Trước khi đọc mã, hãy tự tính đáp án để có một mốc kiểm tra độc lập.",
+        "origin": "user",
+        "related": "predict",
+        "at": "2026-12-14T01:39:55.442265+00:00",
+        "event": "predict",
+        "answer": "140",
+        "reply": "Bạn tính được 140. Bạn đã cộng cả khoản hoàn trả. Hãy nhìn đơn B. Cửa hàng đã trả tiền lại cho khách thì còn giữ khoản đó không?",
+        "next": "predict",
+        "choice": {}
+      },
+      {
+        "work": "predict",
+        "title": "Cửa hàng thực thu bao nhiêu?",
+        "reason": "Trước khi đọc mã, hãy tự tính đáp án để có một mốc kiểm tra độc lập.",
+        "origin": "user",
+        "related": "predict",
+        "at": "2026-12-14T01:39:55.863888+00:00",
+        "event": "help",
+        "answer": "Hoàn tiền có phải là cửa hàng không nhận khoản này?",
+        "reply": "Hãy nhìn đơn B. Cửa hàng đã trả tiền lại cho khách thì còn giữ khoản đó không?",
+        "next": "predict",
+        "choice": {}
+      },
+      {
+        "work": "predict",
+        "title": "Cửa hàng thực thu bao nhiêu?",
+        "reason": "Trước khi đọc mã, hãy tự tính đáp án để có một mốc kiểm tra độc lập.",
+        "origin": "user",
+        "related": "predict",
+        "at": "2026-12-14T01:39:56.102602+00:00",
+        "event": "sample",
+        "answer": "",
+        "reply": "Tạm che đơn B. Chỉ còn đơn A trị giá 100. Giờ bạn hãy tự nhập số tiền cửa hàng giữ lại.",
+        "next": "predict",
+        "choice": {}
+      },
+      {
+        "work": "predict",
+        "title": "Cửa hàng thực thu bao nhiêu?",
+        "reason": "Trước khi đọc mã, hãy tự tính đáp án để có một mốc kiểm tra độc lập.",
+        "origin": "user",
+        "related": "predict",
+        "at": "2026-12-14T01:39:56.415896+00:00",
+        "event": "useful",
+        "answer": "",
+        "reply": "",
+        "next": "predict",
+        "choice": {}
+      },
+      {
+        "work": "predict",
+        "title": "Cửa hàng thực thu bao nhiêu?",
+        "reason": "Trước khi đọc mã, hãy tự tính đáp án để có một mốc kiểm tra độc lập.",
+        "origin": "user",
+        "related": "predict",
+        "at": "2026-12-14T01:39:56.706871+00:00",
+        "event": "predict",
+        "answer": "100",
+        "reply": "",
+        "next": "transfer",
+        "choice": {}
+      },
+      {
+        "work": "transfer",
+        "title": "Vì sao hai phép tính cho hai kết quả?",
+        "reason": "Cả hai truy vấn đều chạy trên cùng một bảng. Thử đổi số tiền để kiểm tra xem cách tính nào còn đúng.",
+        "origin": "user",
+        "related": "transfer",
+        "at": "2026-12-14T01:39:57.220724+00:00",
+        "event": "transfer",
+        "answer": "95",
+        "reply": "Bạn tính được 95. Bạn đã cộng cả khoản hoàn trả. Cộng tất cả sẽ tính cả khoản đã hoàn. Hãy cộng riêng những khoản khách không nhận lại.",
+        "next": "transfer",
+        "choice": {}
+      },
+      {
+        "work": "transfer",
+        "title": "Vì sao hai phép tính cho hai kết quả?",
+        "reason": "Cả hai truy vấn đều chạy trên cùng một bảng. Thử đổi số tiền để kiểm tra xem cách tính nào còn đúng.",
+        "origin": "user",
+        "related": "transfer",
+        "at": "2026-12-14T01:39:57.569237+00:00",
+        "event": "transfer",
+        "answer": "75",
+        "reply": "",
+        "next": "explain",
+        "choice": {}
+      },
+      {
+        "work": "explain",
+        "title": "Bạn sẽ giải thích lỗi này thế nào?",
+        "reason": "Nói lại bằng lời của bạn giúp phân biệt lỗi câu lệnh và lỗi do quy tắc tính tiền.",
+        "origin": "user",
+        "related": "explain",
+        "at": "2026-12-14T01:39:57.852430+00:00",
+        "event": "explain",
+        "answer": "Có lẽ cột số tiền đã đổi tên rồi.",
+        "reply": "Xem lại hai câu SQL. Cả hai đều tìm được cột amount. Điều kiện nào làm một đơn bị loại?",
+        "next": "explain",
+        "choice": {
+          "reason": "column"
+        }
+      },
+      {
+        "work": "explain",
+        "title": "Bạn sẽ giải thích lỗi này thế nào?",
+        "reason": "Nói lại bằng lời của bạn giúp phân biệt lỗi câu lệnh và lỗi do quy tắc tính tiền.",
+        "origin": "user",
+        "related": "explain",
+        "at": "2026-12-14T01:39:58.184647+00:00",
+        "event": "explain",
+        "answer": "Cột số tiền vẫn còn nên SQL vẫn chạy. Cách cũ tính cả đơn hoàn tiền nên thừa 40.",
+        "reply": "",
+        "next": "question",
+        "choice": {
+          "reason": "rule"
+        }
+      },
+      {
+        "work": "question",
+        "title": "Làm sao biết khi nào nên dùng lại SQL cũ?",
+        "reason": "Đây là ý chính của RQ2 trong đề xuất. Mình cần so hai cách trên cùng dữ liệu và nói rõ thế nào là sai.",
+        "origin": "user",
+        "related": "question",
+        "at": "2026-12-14T01:39:58.566175+00:00",
+        "event": "commit",
+        "answer": "",
+        "reply": "",
+        "next": "library",
+        "choice": {
+          "measure": "reuse"
+        }
+      },
+      {
+        "work": "library",
+        "title": "Mình nên đọc gì trước?",
+        "reason": "Mỗi bài giúp trả lời một phần khác nhau. Hãy chọn từ ba đến năm bài có toàn văn.",
+        "origin": "user",
+        "related": "predict",
+        "at": "2026-12-14T01:39:58.749314+00:00",
+        "event": "resolve",
+        "answer": "Đơn đã hoàn tiền không đóng góp vào doanh thu.",
+        "reply": "",
+        "next": "library",
+        "choice": {}
+      },
+      {
+        "work": "read-cc09ea7f718297d229762339edd3112883c8a58070f76e0adc25e0de9a643d28",
+        "title": "Cùng kiểm tra một đoạn gốc",
+        "reason": "Ta cần biết tác giả đã thử gì trước khi suy ra điều còn thiếu.",
+        "origin": "user",
+        "related": "read-cc09ea7f718297d229762339edd3112883c8a58070f76e0adc25e0de9a643d28",
+        "at": "2026-12-14T01:39:59.165951+00:00",
+        "event": "prioritize",
+        "answer": "5cdc69d8a7fbd9013efa221aeb9f8f917d43b9790d02a173635455e69403e28c",
+        "reply": "",
+        "next": "read",
+        "choice": {}
+      },
+      {
+        "work": "task-1-2",
+        "title": "Lưu mốc R0",
+        "reason": "Ta cần R0.sql và catalog.json để kiểm tra lại công việc này.",
+        "origin": "user",
+        "related": "task-1-2",
+        "at": "2026-12-14T01:40:05.349788+00:00",
+        "event": "defer",
+        "answer": "",
+        "reply": "",
+        "next": "submit",
+        "choice": {}
+      }
+    ],
+    "samples": [
+      "predict"
+    ],
+    "feedback": "",
+    "profile": {
+      "level": "new",
+      "goal": "Em muốn biết khi nào được dùng lại SQL trong đề xuất Text2SQL.",
+      "time": "Hai tuần",
+      "resources": "Laptop, SQLite",
+      "helpful": "example"
+    },
+    "trial": {
+      "totals": [
+        140,
+        100
+      ],
+      "sql": [
+        "SELECT SUM(amount) FROM orders",
+        "SELECT SUM(amount) FROM orders WHERE refunded = 0"
+      ],
+      "origin": "illustrative"
+    },
+    "transfer": {
+      "totals": [
+        95,
+        75
+      ],
+      "sql": [
+        "SELECT SUM(amount) FROM orders",
+        "SELECT SUM(amount) FROM orders WHERE refunded = 0"
+      ],
+      "origin": "illustrative"
+    },
+    "explanation": "Cột số tiền vẫn còn nên SQL vẫn chạy. Cách cũ tính cả đơn hoàn tiền nên thừa 40.",
+    "measure": "Tỷ lệ dùng nhầm lịch sử lỗi thời hoặc chưa rõ",
+    "priority": "5cdc69d8a7fbd9013efa221aeb9f8f917d43b9790d02a173635455e69403e28c",
+    "work": {
+      "key": "done",
+      "id": "done",
+      "title": "Bạn đã có bản dàn ý",
+      "why": "Hãy giữ bản sao và xem lại các câu hỏi còn mở trước buổi tiếp theo.",
+      "hint": "Mở sổ tay để rà lại sản phẩm và quyết định.",
+      "example": "Nếu mới diễn tập, bước tiếp là chuẩn bị bộ dữ liệu thật và xem lại thiết kế.",
+      "focus": null,
+      "orders": null,
+      "status": "active",
+      "source": "e64d2bbb76f471d66c17a5e9bcfbf4777ee4e5a4febde3133b21bcb11c83b45f"
+    }
+  },
+  "evidence": {
+    "5cdc69d8a7fbd9013efa221aeb9f8f917d43b9790d02a173635455e69403e28c": {
+      "page": 6,
+      "start": 154,
+      "end": 692,
+      "quote": "queries in the BIRD dataset and other cross- domain text-to-SQL benchmarks. and valid efficiency score (VES) to evaluate text-to-SQL parsers confronted with large real-world database values. Execution Accuracy (EX) EX is defined as the proportion of examples in the evaluation set for which the executed results of both the predicted and ground-truth SQLs are identical, relative to the overall number of SQLs [37]. Considering the result set as Vn executed by the nth ground-truth SQL Yn, and the result set ˆVn executed by the predicted",
+      "section": "Người dùng",
+      "vi": "Tôi sẽ kiểm tra kết quả thực thi trên cùng dữ liệu. Chưa thấy bằng chứng quy tắc thay đổi qua thời gian trong đoạn này.",
+      "relation": "unclear",
+      "extra": []
+    },
+    "cc09ea7f718297d229762339edd3112883c8a58070f76e0adc25e0de9a643d28": {
+      "page": 1,
+      "start": 1160,
+      "end": 1703,
+      "quote": "especially in the LLM era. To address the challenges posed by schema evolution, we present EvoSchema, a comprehensive benchmark designed to assess and enhance the robustness of text-to-SQL systems under real-world schema changes. EvoSchema introduces a novel schema evolution taxonomy, encompassing ten perturbation types across column- level and table-level modifications, systematically simulating the dynamic nature of database schemas. Through EvoSchema, we con- duct an in-depth evaluation spanning different open-source and closed-source",
+      "section": "Người dùng",
+      "vi": "Đổi lược đồ giúp kiểm tra khả năng thích nghi. Tôi cần tách riêng trường hợp quy tắc đổi mà cột giữ nguyên.",
+      "relation": "unclear",
+      "extra": []
+    },
+    "53738bfcb2320102fbe038d2202817648fb560ac324a305b5df0bcee3d5f17c1": {
+      "page": 1,
+      "start": 242,
+      "end": 775,
+      "quote": "Gao, Yu Li, Bolin Ding, Jingren Zhou, Fellow, IEEE Abstract—To leverage the advantages of LLM in addressing challenges in the Text-to-SQL task, we present XiYan-SQL, an innovative framework effectively generating and utilizing multiple SQL candidates. It consists of three components: 1) a Schema Filter module filtering and obtaining multiple relevant schemas; 2) a multi-generator ensemble approach generating multiple high- quality and diverse SQL queries; 3) a selection model with a candidate reorganization strategy implemented",
+      "section": "Người dùng",
+      "vi": "Việc chọn giữa các truy vấn gợi ý giữ cùng tập ứng viên khi so sánh. Đoạn này chưa cho thấy cách xử lý đơn hoàn tiền.",
+      "relation": "unclear",
+      "extra": []
+    }
+  },
+  "pending_tasks": {
+    "0": "Chỉ xem mẫu.",
+    "1": "Chỉ xem mẫu.",
+    "2": "Em chưa biết cách kiểm tra bản sao R0.",
+    "3": "Để sau · chưa tự kiểm tra.",
+    "4": "Để sau · chưa tự kiểm tra.",
+    "5": "Để sau · chưa tự kiểm tra.",
+    "6": "Để sau · chưa tự kiểm tra.",
+    "7": "Để sau · chưa tự kiểm tra.",
+    "8": "Để sau · chưa tự kiểm tra.",
+    "9": "Để sau · chưa tự kiểm tra."
+  },
+  "history": [
+    {
+      "stage": 0,
+      "action": "accepted",
+      "at": "2026-12-14T01:39:58.566175+00:00",
+      "detail": {
+        "profile": "Em muốn biết khi nào được dùng lại SQL trong đề xuất Text2SQL. · Chưa học SQL · Hai tuần · Laptop, SQLite"
+      }
+    },
+    {
+      "stage": 1,
+      "action": "accepted",
+      "at": "2026-12-14T01:39:58.566175+00:00",
+      "detail": {
+        "rq": "Kiểm tra thay đổi quy tắc trước khi dùng lại SQL có giúp giảm số lần dùng sai mà vẫn giữ được các câu còn đúng không?",
+        "hypothesis": "So với dùng lại mọi câu SQL, kiểm tra quy tắc sẽ giảm tỷ lệ dùng sai khi điều kiện tính doanh thu đổi.",
+        "measurable": true
+      }
+    },
+    {
+      "stage": 2,
+      "action": "accepted",
+      "at": "2026-12-14T01:39:58.917680+00:00",
+      "detail": {
+        "selected": [
+          "cc09ea7f718297d229762339edd3112883c8a58070f76e0adc25e0de9a643d28",
+          "5cdc69d8a7fbd9013efa221aeb9f8f917d43b9790d02a173635455e69403e28c",
+          "53738bfcb2320102fbe038d2202817648fb560ac324a305b5df0bcee3d5f17c1"
+        ]
+      }
+    },
+    {
+      "stage": 3,
+      "action": "review",
+      "at": "2026-12-14T01:39:59.837654+00:00",
+      "detail": {
+        "id": "5cdc69d8a7fbd9013efa221aeb9f8f917d43b9790d02a173635455e69403e28c",
+        "page": 6,
+        "quote": "queries in the BIRD dataset and other cross- domain text-to-SQL benchmarks. and valid efficiency score (VES) to evaluate text-to-SQL parsers confronted with large real-world database values. Execution Accuracy (EX) EX is defined as the proportion of examples in the evaluation set for which the executed results of both the predicted and ground-truth SQLs are identical, relative to the overall number of SQLs [37]. Considering the result set as Vn executed by the nth ground-truth SQL Yn, and the result set ˆVn executed by the predicted",
+        "comment": "Tôi sẽ kiểm tra kết quả thực thi trên cùng dữ liệu. Chưa thấy bằng chứng quy tắc thay đổi qua thời gian trong đoạn này.",
+        "relation": "unclear",
+        "status": "checked"
+      }
+    },
+    {
+      "stage": 3,
+      "action": "review",
+      "at": "2026-12-14T01:40:00.318433+00:00",
+      "detail": {
+        "id": "cc09ea7f718297d229762339edd3112883c8a58070f76e0adc25e0de9a643d28",
+        "page": 1,
+        "quote": "especially in the LLM era. To address the challenges posed by schema evolution, we present EvoSchema, a comprehensive benchmark designed to assess and enhance the robustness of text-to-SQL systems under real-world schema changes. EvoSchema introduces a novel schema evolution taxonomy, encompassing ten perturbation types across column- level and table-level modifications, systematically simulating the dynamic nature of database schemas. Through EvoSchema, we con- duct an in-depth evaluation spanning different open-source and closed-source",
+        "comment": "Đổi lược đồ giúp kiểm tra khả năng thích nghi. Tôi cần tách riêng trường hợp quy tắc đổi mà cột giữ nguyên.",
+        "relation": "unclear",
+        "status": "checked"
+      }
+    },
+    {
+      "stage": 3,
+      "action": "review",
+      "at": "2026-12-14T01:40:00.751515+00:00",
+      "detail": {
+        "id": "53738bfcb2320102fbe038d2202817648fb560ac324a305b5df0bcee3d5f17c1",
+        "page": 1,
+        "quote": "Gao, Yu Li, Bolin Ding, Jingren Zhou, Fellow, IEEE Abstract—To leverage the advantages of LLM in addressing challenges in the Text-to-SQL task, we present XiYan-SQL, an innovative framework effectively generating and utilizing multiple SQL candidates. It consists of three components: 1) a Schema Filter module filtering and obtaining multiple relevant schemas; 2) a multi-generator ensemble approach generating multiple high- quality and diverse SQL queries; 3) a selection model with a candidate reorganization strategy implemented",
+        "comment": "Việc chọn giữa các truy vấn gợi ý giữ cùng tập ứng viên khi so sánh. Đoạn này chưa cho thấy cách xử lý đơn hoàn tiền.",
+        "relation": "unclear",
+        "status": "checked"
+      }
+    },
+    {
+      "stage": 3,
+      "action": "accepted",
+      "at": "2026-12-14T01:40:00.900735+00:00",
+      "detail": {}
+    },
+    {
+      "stage": 4,
+      "action": "accepted",
+      "at": "2026-12-14T01:40:01.370337+00:00",
+      "detail": {
+        "gap": "Ba đoạn đã xem chưa chứng minh có cách loại đúng SQL cũ khi chỉ quy tắc hoàn tiền thay đổi. Cần tìm thêm trước khi tuyên bố tính mới.",
+        "counter": "Nếu tỷ lệ dùng sai không thấp hơn cách giữ tất cả, hoặc phải bỏ hết truy vấn hợp lệ, giải pháp chưa thuyết phục."
+      }
+    },
+    {
+      "stage": 5,
+      "action": "accepted",
+      "at": "2026-12-14T01:40:01.755367+00:00",
+      "detail": {
+        "compatible": true,
+        "plan": {
+          "dataset": "BIRD · pilot minh họa v1",
+          "split": "dev",
+          "revision": "R2",
+          "seed": 42,
+          "evaluator": "gold-revision-v1",
+          "pool": "867d8447816812af06620ae269fbadcd4b403bd81f5fae47c9c98cc15af2ea87",
+          "scripts": "R0 gốc · R1 đổi cột · R2 đổi quy tắc · R3 đổi cả hai. Lưu script riêng từ R0.",
+          "rules": "Mẫu minh họa gồm trạng thái đơn, hoàn tiền, giảm giá, thuế và phí giao hàng.",
+          "resources": "Laptop, SQLite · Hai tuần · Thử bộ nhỏ trước khi mở rộng.",
+          "stop": "Dừng khi có giao ID, thiếu gold hoặc khác hash. Không dùng dịch vụ trả phí.",
+          "mode": "illustrative"
+        }
+      }
+    },
+    {
+      "stage": 6,
+      "action": "task",
+      "at": "2026-12-14T01:40:02.019356+00:00",
+      "detail": {
+        "note": "Chỉ xem mẫu.",
+        "status": "viewed",
+        "preview": true
+      }
+    },
+    {
+      "stage": 6,
+      "action": "task",
+      "at": "2026-12-14T01:40:02.382631+00:00",
+      "detail": {
+        "note": "Chỉ xem mẫu.",
+        "status": "viewed",
+        "preview": true
+      }
+    },
+    {
+      "stage": 6,
+      "action": "task",
+      "at": "2026-12-14T01:40:05.050307+00:00",
+      "detail": {
+        "note": "Em chưa biết cách kiểm tra bản sao R0.",
+        "status": "stuck"
+      }
+    },
+    {
+      "stage": 6,
+      "action": "deferred",
+      "at": "2026-12-14T01:40:05.349788+00:00",
+      "detail": {
+        "from": "task-1-2",
+        "version": 1
+      }
+    },
+    {
+      "stage": 6,
+      "action": "run",
+      "at": "2026-12-14T01:40:05.634326+00:00",
+      "detail": [
+        "dbbca6f8d56d9485b1247f56930165ee886c50bdec566ee10de2884422707795",
+        "971c0066a3feaed6e2985184067666c823e4b9ec0813ff6842d70a302b3761b0",
+        "1ab1205f952fde2ab1dbe1e700f989c0abcda132d45d013469b192b0c27de9e4"
+      ]
+    },
+    {
+      "stage": 6,
+      "action": "accepted",
+      "at": "2026-12-14T01:40:06.136461+00:00",
+      "detail": {}
+    },
+    {
+      "stage": 7,
+      "action": "accepted",
+      "at": "2026-12-14T01:40:06.452012+00:00",
+      "detail": {
+        "conclusion": ""
+      }
+    },
+    {
+      "stage": 8,
+      "action": "accepted",
+      "at": "2026-12-14T01:40:06.699861+00:00",
+      "detail": {}
+    }
+  ],
+  "protocols": [
+    {
+      "version": 1,
+      "spec": {
+        "dataset": "BIRD · pilot minh họa v1",
+        "split": "dev",
+        "revision": "R2",
+        "seed": 42,
+        "evaluator": "gold-revision-v1",
+        "pool": "867d8447816812af06620ae269fbadcd4b403bd81f5fae47c9c98cc15af2ea87",
+        "scripts": "R0 gốc · R1 đổi cột · R2 đổi quy tắc · R3 đổi cả hai. Lưu script riêng từ R0.",
+        "rules": "Mẫu minh họa gồm trạng thái đơn, hoàn tiền, giảm giá, thuế và phí giao hàng.",
+        "resources": "Laptop, SQLite · Hai tuần · Thử bộ nhỏ trước khi mở rộng.",
+        "stop": "Dừng khi có giao ID, thiếu gold hoặc khác hash. Không dùng dịch vụ trả phí.",
+        "mode": "illustrative"
+      },
+      "at": "2026-12-14T01:40:01.755367+00:00",
+      "rq": "Kiểm tra thay đổi quy tắc trước khi dùng lại SQL có giúp giảm số lần dùng sai mà vẫn giữ được các câu còn đúng không?",
+      "gap": "Ba đoạn đã xem chưa chứng minh có cách loại đúng SQL cũ khi chỉ quy tắc hoàn tiền thay đổi. Cần tìm thêm trước khi tuyên bố tính mới.",
+      "sources": {
+        "5cdc69d8a7fbd9013efa221aeb9f8f917d43b9790d02a173635455e69403e28c": {
+          "page": 6,
+          "start": 154,
+          "end": 692,
+          "quote": "queries in the BIRD dataset and other cross- domain text-to-SQL benchmarks. and valid efficiency score (VES) to evaluate text-to-SQL parsers confronted with large real-world database values. Execution Accuracy (EX) EX is defined as the proportion of examples in the evaluation set for which the executed results of both the predicted and ground-truth SQLs are identical, relative to the overall number of SQLs [37]. Considering the result set as Vn executed by the nth ground-truth SQL Yn, and the result set ˆVn executed by the predicted",
+          "section": "Người dùng",
+          "vi": "Tôi sẽ kiểm tra kết quả thực thi trên cùng dữ liệu. Chưa thấy bằng chứng quy tắc thay đổi qua thời gian trong đoạn này.",
+          "relation": "unclear",
+          "extra": []
+        },
+        "cc09ea7f718297d229762339edd3112883c8a58070f76e0adc25e0de9a643d28": {
+          "page": 1,
+          "start": 1160,
+          "end": 1703,
+          "quote": "especially in the LLM era. To address the challenges posed by schema evolution, we present EvoSchema, a comprehensive benchmark designed to assess and enhance the robustness of text-to-SQL systems under real-world schema changes. EvoSchema introduces a novel schema evolution taxonomy, encompassing ten perturbation types across column- level and table-level modifications, systematically simulating the dynamic nature of database schemas. Through EvoSchema, we con- duct an in-depth evaluation spanning different open-source and closed-source",
+          "section": "Người dùng",
+          "vi": "Đổi lược đồ giúp kiểm tra khả năng thích nghi. Tôi cần tách riêng trường hợp quy tắc đổi mà cột giữ nguyên.",
+          "relation": "unclear",
+          "extra": []
+        },
+        "53738bfcb2320102fbe038d2202817648fb560ac324a305b5df0bcee3d5f17c1": {
+          "page": 1,
+          "start": 242,
+          "end": 775,
+          "quote": "Gao, Yu Li, Bolin Ding, Jingren Zhou, Fellow, IEEE Abstract—To leverage the advantages of LLM in addressing challenges in the Text-to-SQL task, we present XiYan-SQL, an innovative framework effectively generating and utilizing multiple SQL candidates. It consists of three components: 1) a Schema Filter module filtering and obtaining multiple relevant schemas; 2) a multi-generator ensemble approach generating multiple high- quality and diverse SQL queries; 3) a selection model with a candidate reorganization strategy implemented",
+          "section": "Người dùng",
+          "vi": "Việc chọn giữa các truy vấn gợi ý giữ cùng tập ứng viên khi so sánh. Đoạn này chưa cho thấy cách xử lý đơn hoàn tiền.",
+          "relation": "unclear",
+          "extra": []
+        }
+      }
+    }
+  ],
+  "upload": {
+    "origin": "user_upload",
+    "hashes": [
+      "f8cca7ebb9e2de059190cde38162791192c36409c54282e89b0ae4fb64b30b5d",
+      "1ce6233eaaae7337eb6d4bfd2c015b572be9c63ccd05b9fea6e90a3fff4ebc40",
+      "9f8cfcb4a8b35b7497f88b60afd1270eba7f776073bb2d3f41de97f41f7ab807"
+    ],
+    "metrics": [
+      {
+        "name": "all",
+        "accuracy": 1.0,
+        "stale": 0.0,
+        "retention": null,
+        "errors": []
+      },
+      {
+        "name": "drop",
+        "accuracy": 1.0,
+        "stale": 0.0,
+        "retention": null,
+        "errors": []
+      },
+      {
+        "name": "latest",
+        "accuracy": 1.0,
+        "stale": 0.0,
+        "retention": null,
+        "errors": []
+      },
+      {
+        "name": "anchor",
+        "accuracy": 1.0,
+        "stale": 0.0,
+        "retention": null,
+        "errors": []
+      },
+      {
+        "name": "rerun",
+        "accuracy": 1.0,
+        "stale": 0.0,
+        "retention": null,
+        "errors": []
+      },
+      {
+        "name": "dependency",
+        "accuracy": 1.0,
+        "stale": 0.0,
+        "retention": null,
+        "errors": []
+      }
+    ],
+    "n": 1,
+    "unknown": 0,
+    "version": 2,
+    "delta": 0.0,
+    "margin": null,
+    "commit": "abcdef0",
+    "at": "2026-12-14T01:40:10.100661+00:00"
+  },
+  "preserved_versions": [
+    "illustrative",
+    "user_upload"
+  ]
+}

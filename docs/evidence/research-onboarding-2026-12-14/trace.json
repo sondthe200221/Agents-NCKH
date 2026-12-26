@@ -1,0 +1,12 @@
+{
+  "errors": [],
+  "steps": [
+    "fresh",
+    "mobile",
+    "uploaded",
+    "discussion",
+    "example_selected",
+    "personal_restored"
+  ],
+  "passed": true
+}

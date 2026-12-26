@@ -1,0 +1,146 @@
+{
+  "passed": true,
+  "errors": [],
+  "widths": [
+    [
+      "01-home",
+      1366,
+      0
+    ],
+    [
+      "02-mobile",
+      390,
+      0
+    ],
+    [
+      "03-choices",
+      1366,
+      0
+    ],
+    [
+      "04-review",
+      1366,
+      0
+    ],
+    [
+      "05-resume",
+      390,
+      0
+    ],
+    [
+      "06-task",
+      1366,
+      0
+    ],
+    [
+      "07-notes",
+      1366,
+      0
+    ]
+  ],
+  "advice": {
+    "q": "Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong phòng ồn.",
+    "text": "Bạn muốn bắt đầu từ một tình huống cụ thể hay từ điều đã có trong tài liệu?",
+    "stats": {
+      "model": null,
+      "skill": "coach_task"
+    },
+    "hits": [],
+    "work": "Chọn hướng nghiên cứu",
+    "at": "2026-12-14T02:21:54.027371+00:00",
+    "directions": [
+      {
+        "title": "Mô tả một trường hợp · Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong ph",
+        "why": "Bắt đầu với thứ bạn đã thấy để biết cần tìm hiểu điều gì.",
+        "track": "observe",
+        "step": "Ghi lại điều mong đợi, điều thực sự xảy ra và một chi tiết còn chưa chắc."
+      },
+      {
+        "title": "Đọc và kiểm tra lập luận · Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong ph",
+        "why": "Dùng tài liệu để xác định điều đã biết và chỗ cần kiểm tra.",
+        "track": "read",
+        "step": "Chọn một đoạn nêu kết quả. Ghi tác giả đã thử trên dữ liệu nào."
+      }
+    ],
+    "document": null
+  },
+  "work": {
+    "key": "focus",
+    "id": "own-focus",
+    "title": "Kiểm tra lại ghi chép gần nhất",
+    "why": "Với 15 phút, chỉ cần kiểm một chi tiết và ghi điều còn chưa rõ.",
+    "hint": "Ghi một điều thực sự xảy ra trong một trường hợp.",
+    "example": "Quan sát · Máy đọc số 6 thành 8 ở một ảnh bị mờ. Chưa biết có phải do độ mờ.",
+    "source": "user",
+    "status": "active"
+  },
+  "chat": [
+    {
+      "q": "Tôi chưa có đề tài. Hãy giúp tôi tìm một hướng nhỏ.",
+      "text": "Bạn muốn bắt đầu từ một tình huống cụ thể hay từ điều đã có trong tài liệu?",
+      "stats": {
+        "model": null,
+        "skill": "coach_task"
+      },
+      "hits": [],
+      "work": "Chọn hướng nghiên cứu",
+      "at": "2026-12-14T02:21:51.459352+00:00",
+      "directions": [
+        {
+          "title": "Ghi lại một khó khăn khi tìm tài liệu",
+          "why": "Bắt đầu với thứ bạn đã thấy để biết cần tìm hiểu điều gì.",
+          "track": "observe",
+          "step": "Ghi lại điều mong đợi, điều thực sự xảy ra và một chi tiết còn chưa chắc."
+        },
+        {
+          "title": "Tìm hiểu cách máy nhận ra lời nói",
+          "why": "Dùng tài liệu để xác định điều đã biết và chỗ cần kiểm tra.",
+          "track": "read",
+          "step": "Chọn một đoạn nêu kết quả. Ghi tác giả đã thử trên dữ liệu nào."
+        }
+      ],
+      "document": null
+    },
+    {
+      "q": "Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong phòng ồn.",
+      "text": "Bạn muốn bắt đầu từ một tình huống cụ thể hay từ điều đã có trong tài liệu?",
+      "stats": {
+        "model": null,
+        "skill": "coach_task"
+      },
+      "hits": [],
+      "work": "Chọn hướng nghiên cứu",
+      "at": "2026-12-14T02:21:54.027371+00:00",
+      "directions": [
+        {
+          "title": "Mô tả một trường hợp · Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong ph",
+          "why": "Bắt đầu với thứ bạn đã thấy để biết cần tìm hiểu điều gì.",
+          "track": "observe",
+          "step": "Ghi lại điều mong đợi, điều thực sự xảy ra và một chi tiết còn chưa chắc."
+        },
+        {
+          "title": "Đọc và kiểm tra lập luận · Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong ph",
+          "why": "Dùng tài liệu để xác định điều đã biết và chỗ cần kiểm tra.",
+          "track": "read",
+          "step": "Chọn một đoạn nêu kết quả. Ghi tác giả đã thử trên dữ liệu nào."
+        }
+      ],
+      "document": null
+    },
+    {
+      "q": "Em nên kiểm tra lại tên riêng bằng cách nào?",
+      "text": "Chưa nhận được phản hồi LocalAI. Ghi điều mong đợi, điều đã xảy ra và chi tiết chưa rõ.",
+      "stats": {
+        "model": null,
+        "skill": "scope_topic",
+        "seconds": 2.06
+      },
+      "hits": [],
+      "proposal_hash": null,
+      "proposal_rows": [],
+      "stage": 0,
+      "work": "Cùng xem một trường hợp cụ thể",
+      "at": "2026-12-14T02:21:56.995994+00:00"
+    }
+  ]
+}

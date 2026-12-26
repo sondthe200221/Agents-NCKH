@@ -1,0 +1,27 @@
+{
+  "live": false,
+  "stages": [
+    [
+      0,
+      "Xác định phạm vi",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ]
+  ],
+  "errors": [],
+  "screens": [
+    "before-interrupted"
+  ],
+  "chrome": "159.0.8154.58",
+  "restored": "So với giữ toàn bộ lịch sử, lọc theo phụ thuộc giảm tỷ lệ dùng bộ nhớ lỗi thời ở R2 và giữ lại nhiều episode đúng hơn cách bỏ toàn bộ lịch sử cũ.",
+  "failure": "Traceback (most recent call last):\n  File \"<stdin>\", line 64, in <module>\n  File \"<stdin>\", line 56, in test\nAssertionError: So với giữ toàn bộ lịch sử, lọc theo phụ thuộc giảm tỷ lệ dùng bộ nhớ lỗi thời ở R2 và giữ lại nhiều episode đúng hơn cách bỏ toàn bộ lịch sử cũ.\n"
+}

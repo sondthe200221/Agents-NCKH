@@ -1,0 +1,33 @@
+{
+  "live": true,
+  "stages": [
+    [
+      0,
+      "Xác định phạm vi",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ]
+  ],
+  "errors": [],
+  "screens": [
+    "ai-01",
+    "ai-02",
+    "ai-03",
+    "ai-04"
+  ],
+  "chrome": "159.0.8154.58",
+  "seconds": 207.22,
+  "question": "Tôi mới học SQL. Với RQ2, giải thích bằng 1 ví dụ đơn hàng hoàn tiền vì sao truy vấn chạy được vẫn có thể sai. Tối đa 3 câu, không bịa số liệu.",
+  "answer": "## Phân tích RQ2: Ví dụ đơn hàng hoàn tiền — SQL chạy được nhưng vẫn sai\n\n### 1. Tách rõ thành phần nghiên cứu\n\n| Thành phần | Nội dung |\n|---|---|\n| **Biến độc lập** | Chiến lược quản lý bộ nhớ schema: (a) giữ toàn bộ lịch sử, (b) bỏ toàn bộ lịch sử cũ, (c) chỉ giữ revision mới nhất, (d) lọc theo schema anchor, (e) chạy lại SQL cũ |\n| **Biến phụ thuộc** | Memory Validity Accuracy, Stale-Memory Use Rate, Valid-Memory Retention |\n| **Đối chứng** | Giữ toàn bộ lịch sử (baseline giữ nguyên không lọc) |\n| **Giả thuyết có thể bác bỏ** | \"Bất kỳ chiến lược lọc revision nào cũng cải thiện đồng thời cả 3 chỉ số so với giữ toàn bộ lịch sử\" |\n\n---\n\n### 2. Ví dụ đơn giản: đơn hàng hoàn tiền\n\n**Bối cảnh:** Hệ thống có 2 phiên bản schema.\n\n- **Phiên bản cũ:** Bảng `orders` có cột `refund_status` (giá trị: `'pending'`, `'approved'`, `'rejected'`).\n- **Phiên bản mới:** Cột `refund_status` bị đổi tên thành `refund_state`, và thêm giá trị mới `'processing'`.\n\n**Truy vấn SQL cũ (được tạo từ phiên bản schema cũ):**\n\n```sql\nSELECT order_id, refund_status\nFROM orders\nWHERE refund_status = 'approved';\n```\n\n**Điều xảy ra:**\n\n1. **Nếu schema chưa thay đổi thực tế** (chỉ có revision trong bộ nhớ, chưa apply lên DB): truy vấn chạy thành công, trả về kết quả đúng → không có gì sai.\n2. **Nếu schema đã thay đổi thực tế** (cột đã đổi tên): truy vấn **thất bại** (column not found) → dễ phát hiện.\n3. **Vấn đề tinh vi hơn — khi chỉ một phần thay đổi:** Giả sử cột `refund_status` vẫn tồn tại nhưng **giá trị `'approved'` đã được thay thế bằng `'completed'`** (thay đổi ở tầng dữ liệu, không phải schema). Truy vấn vẫn **chạy được, không báo lỗi**, nhưng trả về **0 dòng** — người dùng nghĩ \"không có đơn nào được duyệt\" trong khi thực tế có. Đây chính là **Stale-Memory Use**: bộ nhớ tri thức cũ (giá trị cũ) được dùng lại mà không kiểm tra, SQL hợp lệ về cú pháp nhưng **sai về ngữ nghĩa**.\n\n---\n\n### 3. Phân biệt rõ: Bằng chứng / Suy luận / Đề xuất\n\n#### Bằng chứng từ tài liệu\n\n- Tài liệu đề cập đến việc **revision schema** (đổi tên cột/bảng, tách/gộp bảng) và cách sửa gold SQL tương ứng (evidence `cc09ea7f...`, trang 6): *\"For renaming columns or tables, we revise gold SQL if they appear in the gold SQL.\"*\n- Tài liệu tập trung vào **Text-to-SQL generation** (evidence `53738bfc...`), **không** đề xuất chiến lược quản lý bộ nhớ schema hay định nghĩa các chỉ số Memory Validity Accuracy, Stale-Memory Use Rate, Valid-Memory Retention.\n\n#### Suy luận\n\n- Tài liệu **không chứa** bằng chứng trực tiếp về RQ2 (so sánh các chiến lược bộ nhớ). Các chiến lược (a)–(e) trong RQ2 là **khung nghiên cứu do người dùng đề xuất**, không phải phương pháp đã được kiểm chứng trong tài liệu.\n- Ví dụ trên minh họa cơ chế **stale-memory** ở tầng dữ liệu (giá trị enum thay đổi), không phải ở tầng schema (cột bị đổi tên). Cả hai đều cần được kiểm thử.\n\n#### Đề xuất\n\n| Bước | Hành động |\n|---|---|\n| **1. Định nghĩa chỉ số** | Cần tự định nghĩa rõ: *Memory Validity Accuracy* = tỷ lệ truy vấn dùng bộ nhớ schema trả về kết quả **đúng ngữ nghĩa** (không chỉ đúng cú pháp). *Stale-Memory Use Rate* = tỷ lệ truy vấn dùng thông tin schema cũ đã lỗi thời. *Valid-Memory Retention* = tỷ lệ thông tin schema còn đúng được duy trì qua các revision. |\n| **2. Thiết kế thí nghiệm** | Tạo bộ schema có nhiều phiên bản (đổi tên cột, đổi giá trị enum, thêm/bớt cột). Chạy cùng một truy vấn qua 5 chiến lược bộ nhớ. Đo 3 chỉ số. |\n| **3. Kiểm tra giả thuyết** | So sánh từng chiến lược với đối chứng (giữ toàn bộ lịch sử). Nếu một chiến lược cải thiện chỉ số này nhưng làm xấu chỉ số khác → **bác bỏ** giả thuyết \"cải thiện đồng thời\". |\n| **4. Lưu ý** | Tài liệu hiện tại **không hỗ trợ trực tiếp** cho RQ2 — cần nguồn tham khảo bổ sung về schema evolution và memory management trong hệ thống dữ liệu. |\n\n---\n\n### Tóm tắt trong 3 câu (theo yêu cầu)\n\n> Khi schema đổi cột `refund_status` thành `refund_state` nhưng bản ghi cũ chưa được cập nhật, một truy vấn SQL cũ vẫn chạy được vì cột tạm thời còn tồn tại, nhưng trả về kết quả sai vì giá trị `'approved'` đã đổi thành `'completed'` — SQL hợp lệ về cú pháp nhưng **sai ngữ nghĩa** do bộ nhớ schema lỗi thời. Đây chính là *Stale-Memory Use*: truy vấn không báo lỗi nhưng kết quả không phản ánh thực tế, và chỉ khi so sánh với chiến lược lọc revision mới nhất mới phát hiện được sự khác biệt. Tài liệu hiện có chỉ đề cập đến cách sửa gold SQL khi schema thay đổi, **chưa cung cấp** bằng chứng về hiệu quả của các chiến lược quản lý bộ nhớ trong RQ2.",
+  "label": "mentor-qwen · scope_topic",
+  "finished": true
+}

@@ -1,0 +1,30 @@
+{
+  "protocol": 2,
+  "spec": {
+    "dataset": "TEST ONLY · orders v2 · dữ liệu tự tạo",
+    "split": "dev",
+    "revision": "R2",
+    "seed": 42,
+    "evaluator": "synthetic-qa-v1",
+    "pool": "100277a46f1d19119cf4e1a0f77f3f169262d8e138569cca1704d1a947bd4f88",
+    "scripts": "Kiểm thử giao diện với dữ liệu tổng hợp R2, giữ nguyên tên cột.",
+    "rules": "BR01 · kiểm thử nhập tệp · không tính đơn đã hoàn trong bảng orders.",
+    "resources": "Laptop, SQLite · Hai tuần · Thử bộ nhỏ trước khi mở rộng.",
+    "stop": "Dừng khi có giao ID, thiếu gold hoặc khác hash. Không dùng dịch vụ trả phí.",
+    "mode": "user_upload"
+  },
+  "code_commit": "abcdef0",
+  "train_ids": [
+    "train-test-only"
+  ],
+  "baselines": [
+    "all",
+    "drop",
+    "latest",
+    "anchor",
+    "rerun",
+    "dependency"
+  ],
+  "metrics": "Độ đúng = số dự đoán đúng nhãn / số trường hợp có nhãn khác UNKNOWN · tỷ lệ dùng STALE/UNKNOWN trên tổng STALE/UNKNOWN · tỷ lệ giữ VALID trên tổng VALID",
+  "episode": "ID, SQL, revision nguồn, dependencies, outcome và tham chiếu xác minh tại revision đích"
+}

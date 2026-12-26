@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/
+library/
+*.log
+*.pyc
+*.png
+!docs/evidence/G*.png
+*.sqlite*
+docs/evidence/guided-bcm4tv3d/

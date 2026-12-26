@@ -1,0 +1,399 @@
+.guided {
+  background: #f7f8f5;
+  color: #183542;
+}
+.guided article {
+  max-width: 940px;
+  padding: 44px 5% 64px;
+  overflow-wrap: anywhere;
+}
+.guided header {
+  height: 66px;
+}
+.guided aside {
+  background: linear-gradient(155deg, #122f3c, #102c36);
+}
+.guided nav {
+  padding-top: 24px;
+  border-top: 1px solid #ffffff26;
+}
+.guided nav svg,
+.guided .utility svg,
+.byline svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.guided nav button {
+  font-size: 15px;
+  padding: 13px 15px;
+  margin-bottom: 5px;
+}
+.guided nav .active {
+  background: #23525a;
+  color: #b6f1dc;
+}
+.guided .brand {
+  padding-bottom: 54px;
+}
+.guided .project br {
+  display: none;
+}
+.guided .project {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+.guided #count {
+  color: #b7cfce;
+}
+.guided .byline {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #126e64;
+  font-size: 14px;
+  font-weight: 600;
+}
+.guided h1 {
+  font-family: Cambria, "Times New Roman", serif;
+  letter-spacing: -1.2px;
+  font-size: clamp(30px, 3vw, 43px);
+  outline: none;
+  margin: 14px 0 10px;
+}
+.guided .purpose {
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  max-width: 68ch;
+}
+.guided .recap {
+  padding-left: 14px;
+  border-left: 3px solid #589c87;
+  margin: 0 0 20px;
+  color: #335f5b;
+}
+.intro {
+  display: grid;
+  grid-template-columns: 1.12fr 1fr;
+  align-items: center;
+  padding: 30px;
+  gap: 30px;
+  background: #e4f1eb;
+  border: 1px solid #cbdfd7;
+  border-radius: 20px;
+}
+.intro h2 {
+  font:
+    500 26px/1.3 Cambria,
+    "Times New Roman",
+    serif;
+  margin: 10px 0;
+}
+.intro p,
+.guided .caption {
+  margin: 0;
+}
+.bills {
+  display: grid;
+  gap: 10px;
+}
+.order {
+  background: white;
+  border: 1px solid #d6e3db;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-radius: 13px;
+  padding: 15px 18px;
+  font-weight: 600;
+  box-shadow: 0 3px 6px #1333;
+}
+.letter {
+  font-weight: 700;
+  color: #136a59;
+  background: #e0f4eb;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+}
+.order strong {
+  font: 600 26px Georgia;
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+.order small {
+  font-weight: 400;
+  color: #126451;
+}
+.refund .letter {
+  background: #fff0d9;
+  color: #90551c;
+}
+.refund small {
+  color: #965424;
+}
+.start-actions,
+.tools,
+.amount {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 20px 0 12px;
+}
+.start-actions button {
+  padding: 12px 22px;
+}
+.guided .caption {
+  font-size: 14px;
+}
+.tools {
+  margin-top: 26px;
+  border-top: 1px solid #dce3df;
+  padding-top: 14px;
+}
+.tools button {
+  font-size: 14px;
+  background: none;
+  border: none;
+  color: var(--teal);
+  padding: 6px;
+}
+.amount label {
+  flex: 1;
+  min-width: 145px;
+  margin: 0;
+}
+.amount input {
+  margin-bottom: 0;
+}
+.amount button {
+  align-self: flex-end;
+  min-height: 46px;
+}
+.comparison {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 16px 0;
+}
+.comparison > div {
+  background: #f2f4f4;
+  border-radius: 12px;
+  padding: 16px;
+}
+.comparison > div:last-child {
+  background: #e5f3ed;
+  color: #126e64;
+}
+.comparison strong {
+  display: block;
+  font: 600 30px Georgia;
+  margin: 8px 0;
+}
+code {
+  font:
+    14px/1.6 Consolas,
+    monospace;
+}
+.success {
+  font-weight: 600;
+  color: #126e64;
+}
+#speak {
+  display: flex;
+  align-items: center;
+  padding: 9px 12px 9px 18px;
+  border-radius: 16px;
+  border: 1px solid #b7ccc5;
+  background: white;
+  box-shadow: 0 4px 16px #1e433b09;
+  margin: 14px 0;
+}
+#speak input {
+  margin: 0;
+  border: none;
+  background: transparent;
+  outline: none;
+  padding: 6px 2px;
+  min-width: 0;
+}
+#speak:focus-within {
+  outline: 2px solid #54a594;
+}
+#speak button {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 12px;
+  font-size: 22px;
+}
+.guided .card {
+  box-shadow: none;
+}
+.guided details {
+  overflow-wrap: anywhere;
+}
+.guided :focus-visible {
+  outline: 3px solid #47a08a;
+  outline-offset: 3px;
+}
+.guided #panel h3 {
+  margin-top: 18px;
+}
+.guided #panel button {
+  margin: 3px;
+}
+.guided input[type="file"] {
+  max-width: 100%;
+}
+@media (max-width: 1050px) {
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .intro .bills {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .intro .order {
+    padding: 12px;
+    gap: 8px;
+  }
+}
+@media (max-width: 760px) {
+  .guided article {
+    padding: 26px 5% 50px;
+  }
+  .guided header {
+    height: auto;
+  }
+  .guided .purpose {
+    font-size: 16px;
+    margin-bottom: 16px;
+  }
+  .intro {
+    padding: 18px;
+  }
+  .intro h2 {
+    font-size: 22px;
+  }
+  .order {
+    gap: 10px;
+    padding: 12px;
+  }
+  .guided .tools {
+    gap: 6px;
+    margin-top: 18px;
+  }
+  .guided .tools button {
+    padding: 5px;
+  }
+  .start-actions button {
+    flex: 1 1 auto;
+  }
+  .guided #panel .actions button {
+    margin: 0;
+  }
+  .guided .amount {
+    gap: 8px;
+  }
+}
+@media (max-width: 610px) {
+  .intro .bills,
+  .comparison {
+    grid-template-columns: 1fr;
+  }
+  .amount button {
+    width: 100%;
+  }
+  .guided article .card {
+    padding: 16px;
+  }
+  .guided .order strong {
+    font-size: 23px;
+  }
+  .guided .bills {
+    gap: 6px;
+  }
+  .guided .order {
+    padding: 9px 12px;
+  }
+  .guided .intro p {
+    font-size: 14px;
+  }
+}
+
+#status {
+  border: 0;
+  min-height: 28px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.guided .byline + h1:focus {
+  outline: none;
+}
+.guided details summary {
+  cursor: pointer;
+}
+.guided .recap button {
+  padding: 3px 6px;
+  min-height: 28px;
+}
+.guided code {
+  overflow-wrap: anywhere;
+}
+.guided .bills .order {
+  box-shadow: 0 2px 5px #102c3614;
+}
+
+.own-start {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  margin: 20px 0 25px;
+}
+.own-start button {
+  padding: 13px 20px;
+}
+.guided article .card > button {
+  margin-top: 12px;
+}
+.guided .project {
+  overflow-wrap: anywhere;
+}
+.guided #main[data-paper^="guide-own-"] .card {
+  padding: clamp(18px, 3vw, 34px);
+}
+.guided #main[data-paper^="guide-own-"] details {
+  padding: 12px 0;
+}
+.guided #main[data-paper^="guide-own-"] textarea {
+  line-height: 1.6;
+}
+.guided #main[data-paper="guide-welcome"] .intro {
+  padding: 22px;
+  gap: 20px;
+}
+@media (max-width: 610px) {
+  .own-start {
+    gap: 8px;
+  }
+  .own-start button {
+    width: 100%;
+  }
+  .guided #main[data-paper="guide-welcome"] .intro {
+    padding: 14px;
+    gap: 12px;
+  }
+  .guided .start-actions {
+    gap: 8px;
+    margin: 14px 0;
+  }
+  .guided .start-actions button {
+    padding: 10px 16px;
+  }
+}

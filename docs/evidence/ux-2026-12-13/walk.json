@@ -1,0 +1,135 @@
+{
+  "live": false,
+  "stages": [
+    [
+      0,
+      "Xác định phạm vi",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ],
+    [
+      2,
+      "Chọn bài cần đọc",
+      0
+    ],
+    [
+      3,
+      "Đối chiếu với toàn văn",
+      0
+    ],
+    [
+      4,
+      "Đối chiếu bằng chứng",
+      0
+    ],
+    [
+      5,
+      "Khóa giao thức",
+      0
+    ],
+    [
+      6,
+      "Thực hiện từng công việc",
+      0
+    ],
+    [
+      6,
+      "Thực hiện từng công việc",
+      0
+    ],
+    [
+      7,
+      "Kiểm tra kết quả",
+      0
+    ],
+    [
+      8,
+      "Duyệt dàn ý",
+      0
+    ],
+    [
+      6,
+      "Thực hiện từng công việc",
+      0
+    ]
+  ],
+  "errors": [],
+  "screens": [
+    "01-home",
+    "02-offline",
+    "03-edited",
+    "04-reload",
+    "05-switch",
+    "06-required",
+    "07-count",
+    "08-reader",
+    "09-skip",
+    "10-quote",
+    "11-source",
+    "12-matrix",
+    "13-plan",
+    "14-real",
+    "15-hash",
+    "16-task",
+    "17-note",
+    "18-answer",
+    "19-back",
+    "20-restart",
+    "21-results",
+    "22-mobile",
+    "23-done",
+    "24-revise",
+    "25-reset",
+    "26-history"
+  ],
+  "chrome": "159.0.8154.58",
+  "beforeReload": "Nếu loại đơn hoàn tiền ở R2 thì tỷ lệ dùng sai sẽ giảm so với giữ lịch sử.",
+  "afterReload": "So với giữ toàn bộ lịch sử, lọc theo phụ thuộc giảm tỷ lệ dùng bộ nhớ lỗi thời ở R2 và giữ lại nhiều episode đúng hơn cách bỏ toàn bộ lịch sử cũ.",
+  "rq4": [
+    "Bộ đưa tri thức đồ thị vào Attention [2] có giúp generator khai thác Schema và Business Rules tốt hơn so với không dùng KG và so với KG-trong-prompt, ở cùng backbone và cấu hình sinh không?",
+    ""
+  ],
+  "06-required": [
+    422,
+    "Cần ghi cụ thể hơn trước khi xác nhận."
+  ],
+  "07-count": [
+    422,
+    "Chọn 3 đến 5 PDF toàn văn."
+  ],
+  "09-skip": [
+    422,
+    "Cần đối chiếu và ghi phản biện cho từng bài."
+  ],
+  "10-quote": [
+    422,
+    "Cần trích nguyên văn từ đúng trang, tối thiểu 15 ký tự."
+  ],
+  "14-real": [
+    422,
+    "Thay các giá trị minh họa bằng dữ liệu thật."
+  ],
+  "15-hash": [
+    422,
+    "1 validation error for Spec pool String should match pattern '^[0-9a-f]{64}$' [type=string_pattern_mismatch, input_value='chua-biet', input_type=str] For further information visit https://errors.pydantic.dev/2.14/v/string_pattern_mismatch"
+  ],
+  "fallback": "Chưa nhận được phản hồi LocalAI. Hướng dẫn có sẵn cho bước hiện tại\nLưu mốc R0\nDB gốc\nSao chép snapshot, xuất tên bảng, khóa và cột từ catalog. Ghi hash trước khi sửa.\nR0.sql và catalog.json\nKhôi phục được R0 và kiểm số dòng.\nSQL engine, chỗ trống cho 4 snapshot",
+  "afterChat": "Nháp R0 trước khi hỏi trợ lý",
+  "afterRestart": "",
+  "report": true,
+  "finished": true
+}

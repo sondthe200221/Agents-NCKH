@@ -1,0 +1,64 @@
+{
+  "ports": {
+    "18772": {
+      "online": true,
+      "model": "mentor-qwen"
+    },
+    "18081": {
+      "status": "ok"
+    },
+    "18080": {
+      "object": "list",
+      "data": [
+        {
+          "id": "mentor-qwen",
+          "object": "model"
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "completion": {
+    "status": 200,
+    "body": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "OK."
+          }
+        }
+      ],
+      "created": 1797153525,
+      "model": "mentor-qwen",
+      "system_fingerprint": "b13171-88405c1af",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 26,
+        "total_tokens": 29,
+        "prompt_tokens_details": {
+          "cached_tokens": 22
+        }
+      },
+      "id": "chatcmpl-4FFLuku1AaFeiDAgv9yP7ZtIBMUbrF2R",
+      "timings": {
+        "cache_n": 22,
+        "prompt_n": 4,
+        "prompt_ms": 327.44,
+        "prompt_per_token_ms": 81.86,
+        "prompt_per_second": 12.21597849987784,
+        "predicted_n": 3,
+        "predicted_ms": 76.175,
+        "predicted_per_token_ms": 38.0875,
+        "predicted_per_second": 26.255333114538892
+      }
+    },
+    "seconds": 0.44
+  },
+  "atlas_answer": "SQL cũ vẫn chạy đúng vì bảng và cột không đổi, nhưng nó cộng cả doanh thu của đơn đã hoàn vào tổng, nên con số ra cao hơn thực tế. Ví dụ: đơn A bán 100 đồng chưa hoàn, đơn B bán 200 đồng đã hoàn — SQL cũ ra 300, quy tắc mới chỉ tính 100. Bạn tự kiểm bằng cách thêm một đơn hoàn tiền vào bảng và chạy lại SQL cũ, so sánh kết quả với tay cộng chỉ các đơn chưa hoàn.",
+  "atlas_seconds": 12.61,
+  "label": "mentor-qwen · Bước 1"
+}

@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "workspace": true,
+  "rev": 23,
+  "llama": 200,
+  "localai": 200,
+  "check": {
+    "listed": true,
+    "online": true,
+    "model": "mentor-qwen"
+  }
+}

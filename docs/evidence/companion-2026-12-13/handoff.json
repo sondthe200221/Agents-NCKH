@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-13T22:16:03.249229+07:00",
+  "base": "http://127.0.0.1:18772",
+  "check": {
+    "listed": true,
+    "online": true,
+    "model": "mentor-qwen"
+  },
+  "llama": {
+    "status": "ok"
+  },
+  "doc_sha": "e64d2bbb76f471d66c17a5e9bcfbf4777ee4e5a4febde3133b21bcb11c83b45f",
+  "current": "welcome",
+  "stage": 0,
+  "rev": 11,
+  "errors": [],
+  "sqlite_sha256": "cf694ee6aad88a67cd639ab84d519a3c7b7d80c64b382be7adde65ce2f594fd2"
+}

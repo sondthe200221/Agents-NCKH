@@ -1,0 +1,723 @@
+{
+  "chrome": "159.0.8154.58",
+  "errors": [],
+  "http": [
+    [
+      "GET",
+      "/",
+      200
+    ],
+    [
+      "GET",
+      "/web/style.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/desk.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/coach.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/app.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/desk.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/inquiry.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/coach.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/views.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/drafts.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/ui.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/history.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/reader.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/lessons.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/chat.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/experiment.js",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/api/model",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      422
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/",
+      200
+    ],
+    [
+      "GET",
+      "/web/style.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/desk.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/coach.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/app.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/inquiry.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/ui.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/coach.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/desk.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/views.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/history.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/drafts.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/reader.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/chat.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/experiment.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/lessons.js",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/chat",
+      200
+    ],
+    [
+      "GET",
+      "/api/model",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/pdf",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/api/page/8f0baf52a36a45cce8f5e57a56d5bef9ef2983eded386f1b912c6c1a6f8fb91a/1",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      422
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "POST",
+      "/api/action",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ],
+    [
+      "GET",
+      "/",
+      200
+    ],
+    [
+      "GET",
+      "/web/style.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/desk.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/coach.css",
+      200
+    ],
+    [
+      "GET",
+      "/web/app.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/inquiry.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/ui.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/coach.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/desk.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/views.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/history.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/drafts.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/reader.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/chat.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/experiment.js",
+      200
+    ],
+    [
+      "GET",
+      "/web/lessons.js",
+      200
+    ],
+    [
+      "GET",
+      "/api/project",
+      200
+    ]
+  ],
+  "path": [
+    [
+      "own-topic",
+      1,
+      0,
+      0
+    ],
+    [
+      "own-topic",
+      1,
+      0,
+      0
+    ],
+    [
+      "own-compare",
+      3,
+      0,
+      0
+    ],
+    [
+      "welcome",
+      4,
+      0,
+      0
+    ],
+    [
+      "predict",
+      5,
+      0,
+      0
+    ],
+    [
+      "own-compare",
+      6,
+      0,
+      0
+    ],
+    [
+      "own-compare",
+      6,
+      0,
+      0
+    ],
+    [
+      "own-metric",
+      8,
+      0,
+      0
+    ],
+    [
+      "own-review",
+      9,
+      0,
+      0
+    ],
+    [
+      "own-pilot",
+      10,
+      0,
+      0
+    ],
+    [
+      "own-reflect",
+      13,
+      0,
+      0
+    ],
+    [
+      "predict",
+      14,
+      0,
+      0
+    ],
+    [
+      "own-reflect",
+      15,
+      0,
+      0
+    ],
+    [
+      "own-metric",
+      16,
+      0,
+      0
+    ],
+    [
+      "predict",
+      17,
+      0,
+      0
+    ],
+    [
+      "own-metric",
+      17,
+      0,
+      0
+    ]
+  ],
+  "passed": true,
+  "chat": [
+    {
+      "message": {
+        "q": "Em có một tuần. Đề xuất một cách kiểm tra hiệu quả lọc nhiễu khi chép lời được không?",
+        "text": "Chưa nhận được phản hồi LocalAI. Bắt đầu từ cách bạn đang làm. Sau đó chỉ thay đổi một điều và giữ nguyên phần còn lại.",
+        "stats": {
+          "model": null,
+          "skill": "scope_topic",
+          "seconds": 2.08
+        },
+        "hits": [],
+        "proposal_hash": null,
+        "proposal_rows": [],
+        "stage": 0,
+        "work": "Bạn muốn thử thay đổi điều gì?",
+        "at": "2026-12-14T07:37:26.899127+00:00"
+      }
+    }
+  ],
+  "learner": {
+    "version": 1,
+    "answers": {
+      "topic": "Nhận dạng tiếng nói trong phòng ồn",
+      "baseline": "bản ghi âm gốc",
+      "alternative": "bản đã lọc nhiễu",
+      "metric": "số từ chép sai",
+      "direction": "less",
+      "control": "Cùng 10 câu nói và cùng phần mềm chép lời"
+    },
+    "events": [
+      {
+        "work": "own-topic",
+        "title": "Điều gì khiến bạn tò mò?",
+        "reason": "Kể một tình huống bạn muốn hiểu hoặc cải thiện. Mình sẽ cùng bạn biến nó thành một câu hỏi có thể kiểm tra.",
+        "origin": "user",
+        "related": "own-topic",
+        "at": "2026-12-14T07:37:19.717355+00:00",
+        "event": "answer",
+        "answer": "Em chưa biết bắt đầu từ đâu",
+        "reply": "Chưa có đề tài cũng được. Hãy chọn một việc bạn làm hằng ngày, chẳng hạn tìm tài liệu. Có điều gì mất thời gian hoặc hay sai?",
+        "next": "topic",
+        "choice": {}
+      },
+      {
+        "work": "own-topic",
+        "title": "Điều gì khiến bạn tò mò?",
+        "reason": "Kể một tình huống bạn muốn hiểu hoặc cải thiện. Mình sẽ cùng bạn biến nó thành một câu hỏi có thể kiểm tra.",
+        "origin": "user",
+        "related": "own-topic",
+        "at": "2026-12-14T07:37:19.998777+00:00",
+        "event": "answer",
+        "answer": "Nhận dạng tiếng nói trong phòng ồn",
+        "reply": "",
+        "next": "compare",
+        "choice": {}
+      },
+      {
+        "work": "own-compare",
+        "title": "Bạn muốn thử thay đổi điều gì?",
+        "reason": "Bạn đang tìm hiểu “Nhận dạng tiếng nói trong phòng ồn”. Ta cần giữ một cách cũ làm mốc để biết cách mới có giúp ích.",
+        "origin": "user",
+        "related": "own-compare",
+        "at": "2026-12-14T07:37:27.242174+00:00",
+        "event": "answer",
+        "answer": "",
+        "reply": "",
+        "next": "metric",
+        "choice": {}
+      },
+      {
+        "work": "own-metric",
+        "title": "Bạn sẽ nhận ra sự khác biệt bằng cách nào?",
+        "reason": "So “bản ghi âm gốc” với “bản đã lọc nhiễu”. Chọn một thứ có thể đếm hoặc đo bằng công cụ bạn có.",
+        "origin": "user",
+        "related": "own-metric",
+        "at": "2026-12-14T07:37:27.568245+00:00",
+        "event": "answer",
+        "answer": "",
+        "reply": "",
+        "next": "review",
+        "choice": {}
+      },
+      {
+        "work": "own-review",
+        "title": "Đây có phải điều bạn muốn kiểm tra?",
+        "reason": "Mình ghép các ý của bạn thành một câu hỏi nháp. Bạn có thể sửa trước khi quyết định thử.",
+        "origin": "user",
+        "related": "own-review",
+        "at": "2026-12-14T07:37:27.857502+00:00",
+        "event": "approve_plan",
+        "answer": "",
+        "reply": "",
+        "next": "pilot",
+        "choice": {}
+      },
+      {
+        "work": "own-pilot",
+        "title": "Hãy thử trên một trường hợp trước",
+        "reason": "Dùng cả hai cách trên cùng một trường hợp. Ghi riêng số từ chép sai cho mỗi cách. Mục tiêu lúc này là kiểm tra khả năng đo.",
+        "origin": "user",
+        "related": "own-pilot",
+        "at": "2026-12-14T07:37:28.937422+00:00",
+        "event": "cite",
+        "answer": "8f0baf52a36a45cce8f5e57a56d5bef9ef2983eded386f1b912c6c1a6f8fb91a",
+        "reply": "",
+        "next": "pilot",
+        "choice": {}
+      },
+      {
+        "work": "own-pilot",
+        "title": "Hãy thử trên một trường hợp trước",
+        "reason": "Dùng cả hai cách trên cùng một trường hợp. Ghi riêng số từ chép sai cho mỗi cách. Mục tiêu lúc này là kiểm tra khả năng đo.",
+        "origin": "user",
+        "related": "own-pilot",
+        "at": "2026-12-14T07:37:29.241175+00:00",
+        "event": "record",
+        "answer": "Tình huống mô phỏng · Câu đầu tiên bị mất âm cuối sau khi lọc. Cần kiểm tra xem lỗi này có lặp lại không.",
+        "reply": "",
+        "next": "reflect",
+        "choice": {}
+      }
+    ],
+    "feedback": "",
+    "samples": [],
+    "open": {},
+    "versions": [],
+    "papers": [
+      "8f0baf52a36a45cce8f5e57a56d5bef9ef2983eded386f1b912c6c1a6f8fb91a"
+    ],
+    "claims": [
+      {
+        "paper": "8f0baf52a36a45cce8f5e57a56d5bef9ef2983eded386f1b912c6c1a6f8fb91a",
+        "page": 1,
+        "quote": "The same recordings were used for both conditions.",
+        "start": 99,
+        "end": 149,
+        "comment": "Cần giữ cùng bản thu. Tài liệu thử không có kết quả đo.",
+        "at": "2026-12-14T07:37:28.937422+00:00",
+        "origin": "user"
+      }
+    ],
+    "profile": {
+      "goal": "Nhận dạng tiếng nói trong phòng ồn",
+      "time": "Một tuần",
+      "resources": "Laptop và 10 câu ghi âm"
+    },
+    "approved": {
+      "question": "Với cùng bản ghi trong phòng ồn, lọc nhiễu trước khi nhận dạng có làm giảm số từ chép sai không?",
+      "counter": "Nếu lọc nhiễu vẫn chép sai bằng hoặc nhiều hơn bản gốc, dự đoán chưa đứng vững.",
+      "at": "2026-12-14T07:37:27.857502+00:00",
+      "origin": "user"
+    },
+    "private_papers": [
+      "8f0baf52a36a45cce8f5e57a56d5bef9ef2983eded386f1b912c6c1a6f8fb91a"
+    ],
+    "observation": {
+      "text": "Tình huống mô phỏng · Câu đầu tiên bị mất âm cuối sau khi lọc. Cần kiểm tra xem lỗi này có lặp lại không.",
+      "at": "2026-12-14T07:37:29.241175+00:00",
+      "origin": "user"
+    },
+    "personal": true,
+    "work": {
+      "key": "reflect",
+      "id": "own-reflect",
+      "title": "Điều gì có thể giải thích kết quả này?",
+      "why": "Chọn một trường hợp có thể làm cách mới kém hơn. Kiểm tra thêm một nguồn độc lập trước khi mở rộng.",
+      "hint": "Mở Tài liệu, thêm một PDF bạn được phép dùng và kiểm một đoạn có liên quan. Ghi giới hạn riêng.",
+      "example": "Ví dụ · Tìm gần đúng có thể trả lại nhiều tài liệu không liên quan khi hai từ gần giống nhau.",
+      "source": "user",
+      "status": "active"
+    },
+    "suggestion": {
+      "question": "Với chủ đề “Nhận dạng tiếng nói trong phòng ồn”, dùng bản đã lọc nhiễu thay cho bản ghi âm gốc có làm giảm số từ chép sai không?",
+      "hypothesis": "So với bản ghi âm gốc, bản đã lọc nhiễu sẽ làm giảm số từ chép sai.",
+      "check": "Nếu số từ chép sai không giảm khi giữ cùng điều kiện, dự đoán chưa được ủng hộ."
+    }
+  },
+  "restore_match": true
+}

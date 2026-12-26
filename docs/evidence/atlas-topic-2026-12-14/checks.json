@@ -1,0 +1,27 @@
+[
+  {
+    "cmd": "..\\.venv\\Scripts\\python.exe -B -X utf8 -m ruff check --exclude docs/evidence .",
+    "exit_code": 0,
+    "output": "All checks passed!"
+  },
+  {
+    "cmd": "..\\.venv\\Scripts\\python.exe -B -X utf8 -m ruff format --check app.py companion.py inquiry.py conversation.py tests/test_inquiry.py tests/companion_browser.py tests/inquiry_browser.py",
+    "exit_code": 0,
+    "output": "7 files already formatted"
+  },
+  {
+    "cmd": "node 'C:\\Users\\Win 11\\.vscode\\extensions\\esbenp.prettier-vscode-12.4.0\\node_modules\\prettier\\bin\\prettier.cjs' --check web",
+    "exit_code": 0,
+    "output": "Checking formatting...\nAll matched files use Prettier code style!"
+  },
+  {
+    "cmd": "git diff --check",
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "cmd": "git status --short",
+    "exit_code": 0,
+    "output": "?? .agents/\n?? .gitignore\n?? AGENTS.md\n?? Mo-Atlas.cmd\n?? Mo-huong-dan.cmd\n?? README.md\n?? Tai-tiep-combo-1.cmd\n?? app.py\n?? benchmark.py\n?? companion.py\n?? conversation.py\n?? core.py\n?? docs/\n?? domain.py\n?? get_papers.py\n?? guidance.py\n?? inquiry.py\n?? integrations/\n?? launch.py\n?? mentor.py\n?? papers.py\n?? proposal_context.py\n?? requirements.txt\n?? runs.py\n?? tests/\n?? web/"
+  }
+]

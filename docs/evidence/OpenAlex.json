@@ -1,0 +1,32 @@
+{
+  "query": "Text-to-SQL schema evolution",
+  "provider": "OpenAlex",
+  "results": [
+    {
+      "title": "Evoschema: Towards Text-to-SQL Robustness against Schema Evolution",
+      "url": "https://doi.org/10.14778/3748191.3748222"
+    },
+    {
+      "title": "Structured Segmentation Evidence for SQL Rewriting under Controlled Schema Evolution",
+      "url": "https://doi.org/10.5281/zenodo.24123812"
+    },
+    {
+      "title": "From Natural Language to SQL: Review of LLM-based Text-to-SQL Systems",
+      "url": "https://doi.org/10.48550/arxiv.2410.01066"
+    },
+    {
+      "title": "SDAM: Structure-Difference-Aware Memory Evolution for Complex Text-to-SQL",
+      "url": "https://doi.org/10.48550/arxiv.2608.12338"
+    },
+    {
+      "title": "Rose-SQL: Role-State Evolution Guided Structured Reasoning for Multi-Turn Text-to-SQL",
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.2107"
+    },
+    {
+      "title": "EvolSQL: Structure-Aware Evolution for Scalable Text-to-SQL Data Synthesis",
+      "url": "https://doi.org/10.18653/2026.findings-emnlp.1772"
+    }
+  ],
+  "at": "2026-12-12T15:46:47.902547+00:00",
+  "kind": "metadata"
+}

@@ -1,0 +1,67 @@
+{
+  "errors": [],
+  "steps": [
+    "fresh",
+    "mobile",
+    "uploaded",
+    "source_checked",
+    "discussion",
+    "example_selected",
+    "personal_restored"
+  ],
+  "passed": true,
+  "digest": "e64d2bbb76f471d66c17a5e9bcfbf4777ee4e5a4febde3133b21bcb11c83b45f",
+  "excerpt_sha": "a1a111a436f0b43268eb6fe4003b09b2a2dd1ad4ccd1cffe7bd23cd8498a5343",
+  "filename": "De_xuat_Version_Aware_Text2SQL_chuan_hoa_ten_chuc_nang.docx",
+  "first": {
+    "q": "Đọc đề xuất này và giúp tôi tìm hai hướng có thể bắt đầu.",
+    "text": "Bạn muốn tìm hai hướng nghiên cứu có thể bắt đầu từ đề xuất về hệ thống Text-to-SQL có bộ nhớ nhận biết phiên bản. Đề tài tập trung vào Mức 1: bộ nhớ có phiên bản, theo dõi dependencies và đánh giá lại episode khi Schema hoặc Business Rules thay đổi. Hai hướng đề xuất đều nằm trong phạm vi Mức 1, không cần chờ đến Mức 2 hay Mức 3, và đều có thể thực hiện ngay với dữ liệu BIRD cùng bộ mô phỏng thay đổi Schema đã được nêu trong đề tài. Lưu ý: đề tài bị cắt ở cuối nên phần chi tiết về phương pháp đánh giá lại episode chưa rõ; giả định rằng dependencies được theo dõi ở cấp cột và bảng.",
+    "stats": {
+      "model": "mentor-qwen",
+      "skill": "coach_task",
+      "ttft": 0.5309999999999491,
+      "usage": {
+        "completion_tokens": 442,
+        "prompt_tokens": 1435,
+        "total_tokens": 1877,
+        "prompt_tokens_details": {
+          "cached_tokens": 1431
+        }
+      },
+      "seconds": 18.125
+    },
+    "hits": [],
+    "work": "Chọn hướng nghiên cứu",
+    "at": "2026-12-14T07:51:17.112557+00:00",
+    "directions": [
+      {
+        "title": "Đánh giá lại kinh nghiệm khi Schema thay đổi",
+        "why": "Đề tài nêu rõ bài toán cốt lõi là xử lý khi Schema và Business Rules thay đổi theo thời gian, và Mức 1 tập trung vào bộ nhớ có phiên bản cùng theo dõi dependencies. Đây là phần khả thi nhất vì không cần xây dựng toàn bộ framework mà chỉ cần phân tích tác động của một thay đổi Schema cụ thể lên các episode đã lưu. Dữ liệu BIRD và bộ mô phỏng thay đổi Schema [5] đã được đề cập, nên có sẵn nguồn để thực hiện.",
+        "track": "compare",
+        "step": "Xác định các cột đã đổi tên hoặc bị gộp trong Schema phiên bản mới so với phiên bản cũ."
+      },
+      {
+        "title": "Bộ chọn candidate dựa trên lịch sử đã lọc",
+        "why": "Đề tài mô tả Experience Memory lưu câu hỏi, SQL candidate, kết quả xác minh và revision nguồn. Mức 1 đã bao gồm một bộ chọn candidate đơn giản có dùng lịch sử đã lọc. Bắt đầu bằng rà soát dữ liệu lịch sử có sẵn giúp hiểu cấu trúc episode trước khi thiết kế bộ chọn, phù hợp với yêu cầu tập trung vào Mức 1.",
+        "track": "results",
+        "step": "Rà soát danh sách các SQL candidate đã xác minh Correct/Incorrect và phân loại theo mức độ liên quan đến thay đổi."
+      }
+    ],
+    "document": "e64d2bbb76f471d66c17a5e9bcfbf4777ee4e5a4febde3133b21bcb11c83b45f"
+  },
+  "reply": {
+    "q": "RQ1 trong bảng hỏi gì? Tôi có nên bắt đầu từ đây không?",
+    "text": "RQ1 hỏi liệu lưu tri thức kèm phiên bản và dependencies có đủ để tự động xác định trạng thái hợp lệ của từng episode khi Schema/Business Rules thay đổi không, và tỷ lệ dependencies gán được tự động là bao nhiêu. Đây là câu hỏi nền tảng vì RQ2 (so sánh các cách quản lý memory) phụ thuộc vào việc bạn có dữ liệu dependencies đáng tin cậy hay không. Bạn nên bắt đầu bằng thử gán dependencies tự động cho một nhóm nhỏ episode trên BIRD với các kịch bản thay đổi Schema từ [5] — nếu tỷ lệ gán được quá thấp, RQ2 sẽ khó thực hiện như thiết kế.",
+    "stats": {
+      "model": "mentor-qwen",
+      "skill": "scope_topic",
+      "seconds": 15.47
+    },
+    "hits": [],
+    "proposal_hash": null,
+    "proposal_rows": [],
+    "stage": 0,
+    "work": "Điều gì khiến bạn tò mò?",
+    "at": "2026-12-14T07:51:33.245166+00:00"
+  }
+}

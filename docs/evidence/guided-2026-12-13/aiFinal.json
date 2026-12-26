@@ -1,0 +1,39 @@
+{
+  "live": true,
+  "stages": [
+    [
+      0,
+      "Xác định phạm vi",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ]
+  ],
+  "errors": [],
+  "screens": [
+    "final-01",
+    "final-02",
+    "final-progress",
+    "final-03",
+    "final-04",
+    "final-05-stop"
+  ],
+  "localai": "http://127.0.0.1:58897",
+  "upstream": 18081,
+  "chrome": "159.0.8154.58",
+  "first_update": 7.28,
+  "seconds": 15.33,
+  "question": "Tôi mới học SQL. Với RQ2, giải thích bằng 1 ví dụ đơn hàng hoàn tiền vì sao truy vấn chạy được vẫn có thể sai. Tối đa 3 câu, không bịa số liệu.",
+  "answer": "Giả sử đơn hàng A hoàn tiền vào ngày 10, nhưng SQL cũ vẫn cộng doanh thu của đơn đó vì không có điều kiện loại đơn đã hoàn — truy vấn vẫn chạy ra kết quả, nhưng con số đã sai. Để kiểm tra, bạn tạo một đơn hàng hoàn tiền duy nhất rồi chạy SQL cũ: nếu kết quả vẫn tính cả doanh thu của đơn đó thì SQL sai, dù không báo lỗi. Tự kiểm tra: so sánh kết quả SQL cũ với kết quả SQL có thêm điều kiện lọc đơn đã hoàn trên cùng dữ liệu đó.",
+  "label": "mentor-qwen · Bước 2",
+  "cancel_ok": true,
+  "finished": true
+}

@@ -1,0 +1,12 @@
+{
+  "reused": false,
+  "combo_to_first_reply_seconds": 174.64,
+  "os_cache": "unchanged",
+  "sample_count": 321,
+  "system_ram_peak_bytes": 15301402624,
+  "gpu_peak_mib": 4209,
+  "check": "OK.",
+  "model": "mentor-qwen",
+  "llama_pid": 19484,
+  "free_ram_end": 18785357824
+}

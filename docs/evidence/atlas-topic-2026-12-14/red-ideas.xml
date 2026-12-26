@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="1.035" timestamp="2026-12-14T08:34:27.609461+07:00" hostname="DoTruong"><testcase classname="tests.test_inquiry" name="test_welcome_is_neutral_for_a_new_topic" time="0.116"><failure message="assert ('doanh thu' not in '{&quot;model&quot;: &quot;...ng&quot;: false}}'&#10;  &#10;  'doanh thu' is contained here:&#10;    g&quot;: false}} and 'orders' not in '{&quot;model&quot;: &quot;...ng&quot;: false}}'&#10;  &#10;  'orders' is contained here:&#10;    g&quot;: false}} and 'Text2SQL' not in '{&quot;model&quot;: &quot;...ng&quot;: false}}'&#10;  &#10;  'Text2SQL' is contained here:&#10;[+3 more lines; full report in element text]">E   assert ('doanh thu' not in '{"model": "...ng": false}}'
+      
+      'doanh thu' is contained here:
+        g": false}} and 'orders' not in '{"model": "...ng": false}}'
+      
+      'orders' is contained here:
+        g": false}} and 'Text2SQL' not in '{"model": "...ng": false}}'
+      
+      'Text2SQL' is contained here:
+      ?                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ...
+      
+      ...Full output truncated, use '-vv' to show)</failure></testcase><testcase classname="tests.test_inquiry" name="test_suggestion_is_checked_and_does_not_approve" time="0.111"><failure message="KeyError: 'idea'">E   KeyError: 'idea'</failure></testcase></testsuite></testsuites>

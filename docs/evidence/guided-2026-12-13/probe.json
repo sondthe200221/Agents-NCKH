@@ -1,0 +1,16 @@
+{
+  "live": false,
+  "stages": [
+    [
+      0,
+      "Xác định phạm vi",
+      0
+    ]
+  ],
+  "errors": [],
+  "screens": [
+    "probe"
+  ],
+  "chrome": "159.0.8154.58",
+  "finished": true
+}

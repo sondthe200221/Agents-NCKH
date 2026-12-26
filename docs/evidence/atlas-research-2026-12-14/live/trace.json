@@ -1,0 +1,224 @@
+{
+  "passed": true,
+  "errors": [],
+  "widths": [
+    [
+      "01-reading",
+      1366,
+      0
+    ],
+    [
+      "02-blocked",
+      1366,
+      0
+    ],
+    [
+      "03-notes",
+      1366,
+      0
+    ],
+    [
+      "04-directions",
+      1366,
+      0
+    ],
+    [
+      "05-review",
+      1366,
+      0
+    ],
+    [
+      "05-recall",
+      1366,
+      0
+    ],
+    [
+      "06-mobile",
+      390,
+      0
+    ]
+  ],
+  "explanation": "Đã khớp nguyên văn · sample · tr. 1 ↗\nCách hiểu gợi ý\n\nCả hai hệ thống được thử nghiệm trên cùng mười bản ghi âm trong một căn phòng yên tĩnh, nghĩa là điều kiện kiểm tra là như nhau cho cả hai.\n\nGiới hạn · Đoạn này không cho biết kết quả kiểm tra của từng hệ thống, cũng không mô tả hệ thống nào đang được nói tới hay tại sao chọn phòng yên tĩnh.\n\nCó bao nhiêu bản ghi âm được dùng để kiểm tra cả hai hệ thống, và trong điều kiện môi trường như thế nào?\n\nĐoạn trích không chứa số 95%. Hãy kiểm tra lại đơn vị và nguồn.\n\nNhận xét có từ chỉ phạm vi rộng hoặc quan hệ nhân quả. Kiểm tra điều kiện thử trước khi khái quát.",
+  "directions": {
+    "q": "Gợi ý hai hướng từ ghi chép gần nhất của tôi.",
+    "text": "Bạn có bài báo trong tay. Dữ liệu của tác giả có thể chưa được chia sẻ. Bạn muốn kiểm tra điều đã đọc hay đặt một câu hỏi mới?",
+    "stats": {
+      "model": "mentor-qwen",
+      "skill": "ideation",
+      "ttft": 0.18700000000001182,
+      "usage": {
+        "completion_tokens": 197,
+        "prompt_tokens": 452,
+        "total_tokens": 649,
+        "prompt_tokens_details": {
+          "cached_tokens": 448
+        }
+      },
+      "seconds": 7.375,
+      "label": "Cân nhắc hai hướng"
+    },
+    "hits": [],
+    "work": "Chọn hướng nghiên cứu",
+    "at": "2026-12-14T13:05:45.607323+00:00",
+    "directions": [
+      {
+        "track": "read",
+        "title": "Điều kiện phòng yên tĩnh ảnh hưởng thế nào đến kết quả?",
+        "why": "Bạn có thể kiểm tra ngay trên bài đang đọc.",
+        "step": "Tìm đoạn phương pháp. Ghi điều kiện tác giả đã thử và phần câu hỏi chưa có câu trả lời.",
+        "question": "Bài đã kiểm tra điều gì và còn bỏ ngỏ điều gì?",
+        "risk": "Nếu mới có tóm tắt, cần tìm phần phương pháp và kết quả."
+      },
+      {
+        "track": "observe",
+        "title": "Kết quả có thay đổi khi môi trường thử nghiệm không yên tĩnh?",
+        "why": "Bạn có thể bắt đầu từ một dự đoán rồi kiểm tra sau.",
+        "step": "Chọn một trường hợp cụ thể. Ghi điều bạn nghĩ sẽ xảy ra và cách kiểm tra.",
+        "question": "Lỗi nào lặp lại và xuất hiện trong hoàn cảnh nào?",
+        "risk": "Một ví dụ chỉ giúp nhận ra dấu hiệu, chưa cho biết lỗi phổ biến đến đâu."
+      }
+    ],
+    "references": [
+      {
+        "paper": "8a5acc9204abe48ce016b2030da3e5b63de4e4d5cc586555f4a21f334b804136",
+        "page": 1,
+        "quote": "Both systems were tested on the same ten recordings in a quiet room.",
+        "start": 0,
+        "end": 68,
+        "comment": "Cùng bản thu chỉ được thử trong phòng yên tĩnh.",
+        "relation": "unclear",
+        "limit": "Cần thử thêm trong môi trường ồn.",
+        "warnings": [],
+        "at": "2026-12-14T13:05:38.029066+00:00",
+        "origin": "user"
+      }
+    ],
+    "document": null
+  },
+  "chat": [
+    {
+      "q": "Gợi ý hai hướng từ ghi chép gần nhất của tôi.",
+      "text": "Bạn có bài báo trong tay. Dữ liệu của tác giả có thể chưa được chia sẻ. Bạn muốn kiểm tra điều đã đọc hay đặt một câu hỏi mới?",
+      "stats": {
+        "model": "mentor-qwen",
+        "skill": "ideation",
+        "ttft": 0.18700000000001182,
+        "usage": {
+          "completion_tokens": 197,
+          "prompt_tokens": 452,
+          "total_tokens": 649,
+          "prompt_tokens_details": {
+            "cached_tokens": 448
+          }
+        },
+        "seconds": 7.375,
+        "label": "Cân nhắc hai hướng"
+      },
+      "hits": [],
+      "work": "Chọn hướng nghiên cứu",
+      "at": "2026-12-14T13:05:45.607323+00:00",
+      "directions": [
+        {
+          "track": "read",
+          "title": "Điều kiện phòng yên tĩnh ảnh hưởng thế nào đến kết quả?",
+          "why": "Bạn có thể kiểm tra ngay trên bài đang đọc.",
+          "step": "Tìm đoạn phương pháp. Ghi điều kiện tác giả đã thử và phần câu hỏi chưa có câu trả lời.",
+          "question": "Bài đã kiểm tra điều gì và còn bỏ ngỏ điều gì?",
+          "risk": "Nếu mới có tóm tắt, cần tìm phần phương pháp và kết quả."
+        },
+        {
+          "track": "observe",
+          "title": "Kết quả có thay đổi khi môi trường thử nghiệm không yên tĩnh?",
+          "why": "Bạn có thể bắt đầu từ một dự đoán rồi kiểm tra sau.",
+          "step": "Chọn một trường hợp cụ thể. Ghi điều bạn nghĩ sẽ xảy ra và cách kiểm tra.",
+          "question": "Lỗi nào lặp lại và xuất hiện trong hoàn cảnh nào?",
+          "risk": "Một ví dụ chỉ giúp nhận ra dấu hiệu, chưa cho biết lỗi phổ biến đến đâu."
+        }
+      ],
+      "references": [
+        {
+          "paper": "8a5acc9204abe48ce016b2030da3e5b63de4e4d5cc586555f4a21f334b804136",
+          "page": 1,
+          "quote": "Both systems were tested on the same ten recordings in a quiet room.",
+          "start": 0,
+          "end": 68,
+          "comment": "Cùng bản thu chỉ được thử trong phòng yên tĩnh.",
+          "relation": "unclear",
+          "limit": "Cần thử thêm trong môi trường ồn.",
+          "warnings": [],
+          "at": "2026-12-14T13:05:38.029066+00:00",
+          "origin": "user"
+        }
+      ],
+      "document": null
+    },
+    {
+      "q": "Thử nhìn cách khác về ghi chép gần nhất của tôi. Điều gì có thể khiến mình đổi ý?",
+      "text": "Bạn ghi nhận hiện tượng khi có tiếng ồn. Việc hai điều xảy ra cùng lúc chưa cho biết nguyên nhân. Hãy thử lại trên cùng một trường hợp, chỉ thay đổi điều kiện vừa nêu. Hiện tượng còn xuất hiện không?",
+      "stats": {
+        "model": null,
+        "skill": "review",
+        "label": "Phản biện",
+        "local": true,
+        "seconds": 0.0
+      },
+      "hits": [],
+      "references": [
+        {
+          "paper": "8a5acc9204abe48ce016b2030da3e5b63de4e4d5cc586555f4a21f334b804136",
+          "page": 1,
+          "quote": "Both systems were tested on the same ten recordings in a quiet room.",
+          "start": 0,
+          "end": 68,
+          "comment": "Cùng bản thu chỉ được thử trong phòng yên tĩnh.",
+          "relation": "unclear",
+          "limit": "Cần thử thêm trong môi trường ồn.",
+          "warnings": [],
+          "at": "2026-12-14T13:05:38.029066+00:00",
+          "origin": "user"
+        }
+      ],
+      "proposal_hash": null,
+      "proposal_rows": [],
+      "stage": 0,
+      "work": "Kiểm tra lại ghi chép gần nhất",
+      "at": "2026-12-14T13:05:46.669761+00:00"
+    },
+    {
+      "q": "Lần trước em làm đến đâu rồi?",
+      "text": "Bạn đang tìm hiểu “Kiểm tra lỗi nhận dạng giọng nói khi có tiếng ồn”. Thời gian bạn đã nêu · 15 phút. Bạn đã ghi · Tên An được chép thành Anh khi có tiếng ồn. Việc tiếp theo · Tìm thêm một trường hợp cho kết quả khác. Ghi lại điểm nào đã thay đổi.",
+      "stats": {
+        "model": null,
+        "skill": "mentor",
+        "label": "Cùng tìm hiểu",
+        "local": true,
+        "seconds": 0.0
+      },
+      "hits": [],
+      "references": [],
+      "proposal_hash": null,
+      "proposal_rows": [],
+      "stage": 0,
+      "work": "Kiểm tra lại ghi chép gần nhất",
+      "at": "2026-12-14T13:05:46.839254+00:00"
+    },
+    {
+      "q": "Độ chính xác tăng từ 80% lên 85% sau khi đổi dữ liệu và mô hình. Vì sao?",
+      "text": "Theo số bạn đưa, từ 80% đến 85% là tăng 5 điểm phần trăm. Cả dữ liệu và mô hình cùng thay đổi nên chưa tách được nguyên nhân. Hãy xem nhật ký có hai lần chạy dùng cùng dữ liệu và chỉ khác mô hình không. Nếu thiếu, ghi rõ chưa có đối chứng.",
+      "stats": {
+        "model": null,
+        "skill": "results",
+        "label": "Đọc kết quả",
+        "local": true,
+        "seconds": 0.0
+      },
+      "hits": [],
+      "references": [],
+      "proposal_hash": null,
+      "proposal_rows": [],
+      "stage": 0,
+      "work": "Kiểm tra lại ghi chép gần nhất",
+      "at": "2026-12-14T13:05:47.109838+00:00"
+    }
+  ]
+}

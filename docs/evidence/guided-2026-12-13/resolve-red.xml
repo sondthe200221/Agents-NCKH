@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="0.978" timestamp="2026-12-13T15:57:50.949834+07:00" hostname="DoTruong"><testcase classname="tests.test_guidance" name="test_cannot_check_same_question_as_evidence" time="0.064"><failure message="Failed: DID NOT RAISE ValueError">tests\test_guidance.py:174: in test_cannot_check_same_question_as_evidence
+    with pytest.raises(ValueError, match="nhận xét"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError</failure></testcase><testcase classname="tests.test_guidance" name="test_stuck_text_must_change_to_resolve" time="0.058"><failure message="Failed: DID NOT RAISE ValueError">tests\test_guidance.py:182: in test_stuck_text_must_change_to_resolve
+    with pytest.raises(ValueError, match="đầu ra"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError</failure></testcase></testsuite></testsuites>

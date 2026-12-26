@@ -1,0 +1,77 @@
+{
+  "passed": false,
+  "errors": [],
+  "widths": [
+    [
+      "01-home",
+      1366,
+      0
+    ],
+    [
+      "02-mobile",
+      390,
+      0
+    ],
+    [
+      "03-choices",
+      1366,
+      0
+    ],
+    [
+      "04-review",
+      1366,
+      0
+    ],
+    [
+      "05-resume",
+      390,
+      0
+    ],
+    [
+      "06-task",
+      1366,
+      0
+    ],
+    [
+      "07-notes",
+      1366,
+      0
+    ]
+  ],
+  "advice": {
+    "q": "Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong phòng ồn.",
+    "text": "Người học có 10 bản thu trong một tuần, muốn hiểu nguyên nhân máy chép sai tên riêng khi phòng ồn. Hai hướng đều dùng đúng tập dữ liệu đó, không yêu cầu thêm. Giả định: 10 bản thu có ghi nhận mức độ tiếng ồn hoặc có thể phân loại theo bối cảnh ghi âm.",
+    "stats": {
+      "model": "mentor-qwen",
+      "skill": "coach_task",
+      "ttft": 0.40600000000006276,
+      "usage": {
+        "completion_tokens": 223,
+        "prompt_tokens": 299,
+        "total_tokens": 522,
+        "prompt_tokens_details": {
+          "cached_tokens": 295
+        }
+      },
+      "seconds": 8.703000000000088
+    },
+    "hits": [],
+    "work": "Chọn hướng nghiên cứu",
+    "at": "2026-12-14T07:42:21.383060+00:00",
+    "directions": [
+      {
+        "title": "Phân tích mẫu lỗi chép tên riêng trong phòng ồn",
+        "why": "10 bản thu là đủ để nhận mẫu; không cần thêm dữ liệu mới trong một tuần.",
+        "track": "observe",
+        "step": "Đọc lại 10 bản thu, ghi chú vị trí tên riêng bị chép sai và mức độ ồn tại thời điểm đó."
+      },
+      {
+        "title": "So sánh ảnh hưởng tiếng ồn đến chép tên riêng",
+        "why": "Tận dụng chính 10 bản thu, phân loại theo mức ồn để cô lập biến gây lỗi.",
+        "track": "compare",
+        "step": "So sánh kết quả chép tên riêng giữa các bản thu có và không có tiếng ồn nền."
+      }
+    ],
+    "document": null
+  }
+}

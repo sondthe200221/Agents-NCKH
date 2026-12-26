@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Atlas · Trợ lý nghiên cứu</title>
+    <link rel="stylesheet" href="/web/style.css" />
+    <link rel="stylesheet" href="/web/desk.css" />
+    <link rel="stylesheet" href="/web/coach.css" />
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <svg
+          width="32"
+          height="32"
+          viewBox="0 0 32 32"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+        >
+          <path
+            d="M2 23 16 4l14 19-14 6zM2 23l14-7 14 7M16 4v25M7 16l9 5 9-5"
+          /></svg
+        >Atlas
+      </div>
+      <div class="cap">Dự án nghiên cứu</div>
+      <div class="project">Đề tài của tôi</div>
+      <div id="meter"></div>
+      <div id="count"></div>
+      <nav></nav>
+      <button class="utility" id="archive">☷ &nbsp; Nhật ký & dữ liệu</button>
+    </aside>
+    <main>
+      <header>
+        <button id="toggle" aria-label="Mở mục lục">☰</button
+        ><span id="crumb">Không gian nghiên cứu</span
+        ><span id="saved" role="status"></span
+        ><button
+          type="button"
+          id="status"
+          title="Gửi yêu cầu ngắn để kiểm tra LocalAI"
+        >
+          LocalAI · Đang kiểm tra</button
+        ><button class="secondary" id="chat">✧ &nbsp; Hỏi trợ lý</button>
+      </header>
+      <article id="main"><p>Đang mở hồ sơ và lập chỉ mục tài liệu…</p></article>
+    </main>
+    <dialog>
+      <div class="bar">
+        <h2 id="title"></h2>
+        <button id="close" aria-label="Đóng">×</button>
+      </div>
+      <div id="panel"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <script type="module" src="/web/app.js"></script>
+  </body>
+</html>

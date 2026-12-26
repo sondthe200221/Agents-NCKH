@@ -1,0 +1,64 @@
+{
+  "errors": [],
+  "steps": [
+    "fresh",
+    "mobile",
+    "uploaded",
+    "discussion",
+    "example_selected",
+    "personal_restored"
+  ],
+  "passed": true,
+  "digest": "e64d2bbb76f471d66c17a5e9bcfbf4777ee4e5a4febde3133b21bcb11c83b45f",
+  "first": {
+    "q": "Đọc đề xuất này và giúp tôi tìm hai hướng có thể bắt đầu.",
+    "text": "Bạn muốn tìm hai hướng nghiên cứu có thể bắt đầu ngay từ đề xuất này. Đề xuất tập trung vào framework Text-to-SQL với bộ nhớ kép nhận biết phiên bản, phân ba mức ưu tiên rõ ràng. Tôi giả định bạn ưu tiên bắt đầu ở Mức 1 vì đó là phạm vi chính và không có điều kiện tiên quyết. Hai hướng dưới đây đều nằm trong Mức 1, khả thi về dữ liệu và không phụ thuộc lẫn nhau. Nếu bạn đã chọn hoặc loại bỏ hướng nào, hãy cho tôi biết để điều chỉnh đề xuất phù hợp hơn.",
+    "stats": {
+      "model": "mentor-qwen",
+      "skill": "coach_task",
+      "ttft": 15.985000000000014,
+      "usage": {
+        "completion_tokens": 273,
+        "prompt_tokens": 1407,
+        "total_tokens": 1680,
+        "prompt_tokens_details": {
+          "cached_tokens": 87
+        }
+      },
+      "seconds": 27.610000000000014
+    },
+    "hits": [],
+    "work": "Chọn hướng nghiên cứu",
+    "at": "2026-12-14T07:39:49.850666+00:00",
+    "directions": [
+      {
+        "title": "Xây dựng Knowledge Memory có phiên bản từ Schema và Business Rules",
+        "why": "Đây là thành phần bắt buộc ở Mức 1, không phụ thuộc tài nguyên lớn.",
+        "track": "observe",
+        "step": "Đọc phần 2.2 để xác nhận phạm vi Mức 1 và các điều kiện cho Mức 2."
+      },
+      {
+        "title": "Đánh giá Change Impact Analysis trên dữ liệu mô phỏng",
+        "why": "Mức 1 yêu cầu so sánh với quản lý memory đơn giản, dùng dữ liệu mô phỏng [5].",
+        "track": "compare",
+        "step": "Đọc phần 3 để xác định bộ dữ liệu BIRD và mô phỏng Schema thay đổi."
+      }
+    ],
+    "document": "e64d2bbb76f471d66c17a5e9bcfbf4777ee4e5a4febde3133b21bcb11c83b45f"
+  },
+  "reply": {
+    "q": "Tôi chưa biết nên chọn câu hỏi nghiên cứu nào",
+    "text": "Đề xuất của bạn đã có sẵn giả thuyết chính ở mục 2.4: \"Memory theo phiên bản giảm Stale-Memory Use Rate so với giữ toàn bộ lịch sử\" — đây là câu hỏi nghiên cứu rõ nhất để bắt đầu vì nó xác định được baseline so sánh và cách đo cụ thể. Hãy viết lại giả thuyết đó thành một câu hỏi nghiên cứu hoàn chỉnh (dạng \"Liệu X có giảm Y so với Z trong điều kiện W không?\") rồi kiểm tra xem phần 2.3 hiện có câu hỏi nào trùng lặp hoặc mâu thuẫn không. Bạn muốn bắt đầu bằng câu hỏi về Stale-Memory Use Rate hay Valid-Memory Retention trước?",
+    "stats": {
+      "model": "mentor-qwen",
+      "skill": "scope_topic",
+      "seconds": 22.44
+    },
+    "hits": [],
+    "proposal_hash": null,
+    "proposal_rows": [],
+    "stage": 0,
+    "work": "Điều gì khiến bạn tò mò?",
+    "at": "2026-12-14T07:40:12.939942+00:00"
+  }
+}

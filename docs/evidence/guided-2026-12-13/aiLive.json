@@ -1,0 +1,33 @@
+{
+  "live": true,
+  "stages": [
+    [
+      0,
+      "Xác định phạm vi",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ]
+  ],
+  "errors": [],
+  "screens": [
+    "ai-01",
+    "ai-02",
+    "ai-03",
+    "ai-04"
+  ],
+  "chrome": "159.0.8154.58",
+  "seconds": 40.83,
+  "question": "Tôi mới học SQL. Với RQ2, giải thích bằng 1 ví dụ đơn hàng hoàn tiền vì sao truy vấn chạy được vẫn có thể sai. Tối đa 3 câu, không bịa số liệu.",
+  "answer": "Chưa nhận được phản hồi LocalAI. Nếu quy tắc mới loại đơn hoàn tiền, câu SQL cũ vẫn chạy vì tên cột không đổi nhưng cộng thừa doanh thu. Thử một đơn đã hoàn tiền. So sánh cách giữ mọi câu SQL với cách kiểm tra lại quy tắc.",
+  "label": "Hướng dẫn có sẵn · Bước 2",
+  "finished": true
+}

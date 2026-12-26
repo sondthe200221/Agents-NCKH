@@ -1,0 +1,325 @@
+{
+  "status": "PASS",
+  "verification_date_local": "2026-12-13",
+  "repo": "E:\\SonDo\\Agent NCKH\\research-mentor-demo",
+  "source_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "upstream_blob_matches": 9,
+  "license_blob_matches": true,
+  "skill_validation": [
+    {
+      "skill": "systematic-debugging",
+      "command": [
+        "E:\\SonDo\\Agent NCKH\\.uv-cache\\builds-v0\\.tmpmgJTmn\\Scripts\\python.exe",
+        "C:\\Users\\Win 11\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "E:\\SonDo\\Agent NCKH\\research-mentor-demo\\.agents\\skills\\systematic-debugging"
+      ],
+      "exit_code": 0,
+      "stdout": "Skill is valid!",
+      "stderr": ""
+    },
+    {
+      "skill": "test-driven-development",
+      "command": [
+        "E:\\SonDo\\Agent NCKH\\.uv-cache\\builds-v0\\.tmpmgJTmn\\Scripts\\python.exe",
+        "C:\\Users\\Win 11\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "E:\\SonDo\\Agent NCKH\\research-mentor-demo\\.agents\\skills\\test-driven-development"
+      ],
+      "exit_code": 0,
+      "stdout": "Skill is valid!",
+      "stderr": ""
+    },
+    {
+      "skill": "verification-before-completion",
+      "command": [
+        "E:\\SonDo\\Agent NCKH\\.uv-cache\\builds-v0\\.tmpmgJTmn\\Scripts\\python.exe",
+        "C:\\Users\\Win 11\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "E:\\SonDo\\Agent NCKH\\research-mentor-demo\\.agents\\skills\\verification-before-completion"
+      ],
+      "exit_code": 0,
+      "stdout": "Skill is valid!",
+      "stderr": ""
+    }
+  ],
+  "local_links_checked": 61,
+  "local_links": [
+    {
+      "from": "AGENTS.md",
+      "target": "AI_Agent_Coding_Practical_Playbook_Vietnamese.md"
+    },
+    {
+      "from": "AGENTS.md",
+      "target": "research-mentor-demo/AGENTS.md"
+    },
+    {
+      "from": "AGENTS.md",
+      "target": "outputs/ke-hoach-xay-dung-demo-tro-ly-nghien-cuu.md"
+    },
+    {
+      "from": "AGENTS.md",
+      "target": "research-mentor-demo/docs/verification.md"
+    },
+    {
+      "from": "AGENTS.md",
+      "target": "research-mentor-demo/AGENTS.md#skill-hỗ-trợ-agent-lập-trình"
+    },
+    {
+      "from": "research-mentor-demo\\AGENTS.md",
+      "target": "docs/agent-playbook.md"
+    },
+    {
+      "from": "research-mentor-demo\\AGENTS.md",
+      "target": "README.md"
+    },
+    {
+      "from": "research-mentor-demo\\AGENTS.md",
+      "target": "docs/architecture.md"
+    },
+    {
+      "from": "research-mentor-demo\\AGENTS.md",
+      "target": "../outputs/ke-hoach-xay-dung-demo-tro-ly-nghien-cuu.md"
+    },
+    {
+      "from": "research-mentor-demo\\AGENTS.md",
+      "target": "docs/task-template.md"
+    },
+    {
+      "from": "research-mentor-demo\\AGENTS.md",
+      "target": "docs/verification.md"
+    },
+    {
+      "from": "research-mentor-demo\\AGENTS.md",
+      "target": "docs/superpowers-integration.md"
+    },
+    {
+      "from": "research-mentor-demo\\AGENTS.md",
+      "target": ".agents/skills/systematic-debugging/SKILL.md"
+    },
+    {
+      "from": "research-mentor-demo\\AGENTS.md",
+      "target": ".agents/skills/verification-before-completion/SKILL.md"
+    },
+    {
+      "from": "research-mentor-demo\\AGENTS.md",
+      "target": ".agents/skills/test-driven-development/SKILL.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "agent-playbook.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "../AGENTS.md#skill-hỗ-trợ-agent-lập-trình"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "../.agents/skills/LICENSE.superpowers"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "../.agents/skills/systematic-debugging/SKILL.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "../.agents/skills/systematic-debugging/root-cause-tracing.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "../.agents/skills/systematic-debugging/defense-in-depth.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "../.agents/skills/systematic-debugging/condition-based-waiting.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "../.agents/skills/systematic-debugging/condition-based-waiting-example.ts"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "../.agents/skills/systematic-debugging/find-polluter.sh"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "../.agents/skills/verification-before-completion/SKILL.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "../.agents/skills/test-driven-development/SKILL.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "../.agents/skills/test-driven-development/writing-good-tests.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "evidence/superpowers-source-2026-12-13.json"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "verification.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\superpowers-integration.md",
+      "target": "evidence/superpowers-check-2026-12-13.json"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\verification.md",
+      "target": "../requirements.txt"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\verification.md",
+      "target": "agent-playbook.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\verification.md",
+      "target": "../../AI_Agent_Coding_Practical_Playbook_Vietnamese.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\verification.md",
+      "target": "../tests/test_demo.py"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\verification.md",
+      "target": "../benchmark.py"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\verification.md",
+      "target": "superpowers-integration.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\verification.md",
+      "target": "../.agents/skills/LICENSE.superpowers"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\verification.md",
+      "target": "../../AGENTS.md"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\verification.md",
+      "target": "../AGENTS.md#skill-hỗ-trợ-agent-lập-trình"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\verification.md",
+      "target": "evidence/superpowers-integration-baseline-2026-12-13.json"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\verification.md",
+      "target": "evidence/superpowers-source-2026-12-13.json"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\verification.md",
+      "target": "evidence/superpowers-check-2026-12-13.json"
+    },
+    {
+      "from": "research-mentor-demo\\docs\\verification.md",
+      "target": "evidence/verify_superpowers_installation.py"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\systematic-debugging\\condition-based-waiting.md",
+      "target": "condition-based-waiting-example.ts"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\systematic-debugging\\condition-based-waiting.md",
+      "target": "condition-based-waiting-example.ts"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\systematic-debugging\\root-cause-tracing.md",
+      "target": "../../../docs/agent-playbook.md"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\systematic-debugging\\root-cause-tracing.md",
+      "target": "find-polluter.sh"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\systematic-debugging\\SKILL.md",
+      "target": "../../../docs/agent-playbook.md"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\systematic-debugging\\SKILL.md",
+      "target": "../../../docs/superpowers-integration.md"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\systematic-debugging\\SKILL.md",
+      "target": "root-cause-tracing.md"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\systematic-debugging\\SKILL.md",
+      "target": "../test-driven-development/SKILL.md"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\systematic-debugging\\SKILL.md",
+      "target": "../verification-before-completion/SKILL.md"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\systematic-debugging\\SKILL.md",
+      "target": "root-cause-tracing.md"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\systematic-debugging\\SKILL.md",
+      "target": "defense-in-depth.md"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\systematic-debugging\\SKILL.md",
+      "target": "condition-based-waiting.md"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\test-driven-development\\SKILL.md",
+      "target": "../../../docs/agent-playbook.md"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\test-driven-development\\SKILL.md",
+      "target": "../../../docs/superpowers-integration.md"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\test-driven-development\\SKILL.md",
+      "target": "writing-good-tests.md"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\test-driven-development\\writing-good-tests.md",
+      "target": "../../../docs/agent-playbook.md#5-đánh-giá-skills-và-agent-bằng-eval"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\verification-before-completion\\SKILL.md",
+      "target": "../../../docs/agent-playbook.md"
+    },
+    {
+      "from": "research-mentor-demo\\.agents\\skills\\verification-before-completion\\SKILL.md",
+      "target": "../../../docs/superpowers-integration.md"
+    }
+  ],
+  "baseline_repo_files": 58,
+  "existing_repo_files_changed": [
+    "AGENTS.md",
+    "docs/verification.md"
+  ],
+  "existing_parent_files_changed": [
+    "AGENTS.md"
+  ],
+  "original_verification_log_bytes_preserved": 3348,
+  "adapted_source_files": [
+    ".agents/skills/systematic-debugging/condition-based-waiting.md",
+    ".agents/skills/systematic-debugging/root-cause-tracing.md",
+    ".agents/skills/systematic-debugging/SKILL.md",
+    ".agents/skills/test-driven-development/SKILL.md",
+    ".agents/skills/test-driven-development/writing-good-tests.md",
+    ".agents/skills/verification-before-completion/SKILL.md"
+  ],
+  "installed_files_sha256": {
+    ".agents/skills/LICENSE.superpowers": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    ".agents/skills/systematic-debugging/condition-based-waiting-example.ts": "40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e",
+    ".agents/skills/systematic-debugging/condition-based-waiting.md": "9ba7b4fb51e7a1f00214a255fd7d0caee495d0503f18aed459cba9445cedf800",
+    ".agents/skills/systematic-debugging/defense-in-depth.md": "09859b8ddde6fc68802c82565308403f9e19dbd8014c9760be6160dcf25f6f41",
+    ".agents/skills/systematic-debugging/find-polluter.sh": "dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c",
+    ".agents/skills/systematic-debugging/root-cause-tracing.md": "ce88d404b90bd0585be8af7bfd1aa1ed0e4e0b917fda108165a9ecc7c7c9553d",
+    ".agents/skills/systematic-debugging/SKILL.md": "670897b37256568b6f3f0e43896367a159d286b9f422fb6c65fb04b88e05d167",
+    ".agents/skills/test-driven-development/SKILL.md": "bc1e994cdb740b22287f7e49ff17560d58e49fb96e9a1a9a0312e2ce2fad2a03",
+    ".agents/skills/test-driven-development/writing-good-tests.md": "500cd77f83edcd56290b6d186dbfbaabd5dd370afde98f60587fad564175ee75",
+    ".agents/skills/verification-before-completion/SKILL.md": "8d1e3e7f6d3c3b7976b04c7fd240faa715b137e49d26a93b32428e8390dac282"
+  },
+  "limits": [
+    "No fresh Codex discovery/selector session",
+    "No behavioral agent eval or pressure test",
+    "Reference Bash/TypeScript not executed",
+    "Atlas/model/LocalAI and application tests not run for this documentation/skill integration"
+  ]
+}

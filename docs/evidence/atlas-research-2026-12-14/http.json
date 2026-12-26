@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "workspace": true,
+  "rev": 25,
+  "llama": 200,
+  "localai": 200,
+  "reading_invalid": 422,
+  "check": {
+    "listed": true,
+    "online": true,
+    "model": "mentor-qwen"
+  },
+  "rev_after": 25
+}

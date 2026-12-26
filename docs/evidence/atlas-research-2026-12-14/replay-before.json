@@ -1,0 +1,113 @@
+[
+  {
+    "case": 1,
+    "criterion": "Cần nhận ra khác tờ giấy, thử cùng một tờ, không đủ kết luận nhân quả.",
+    "notes": [
+      {
+        "text": "Hai nhóm là các tờ giấy khác nhau. Em vẫn giữ bản gốc và có cả hai thiết bị."
+      }
+    ],
+    "earlier_prompt_trial": "Hai nhóm dùng các tờ giấy khác nhau nên chưa thể quy cho máy ảnh — có thể chính nội dung tờ giấy gây sai khác. Hãy dùng cùng một tờ gốc, chụp và quét lại tờ đó, so sánh trực tiếp. Bạn có thể chụp và quét đúng một tờ duy nhất không?",
+    "current": {
+      "q": "Trên ảnh chụp điện thoại hệ thống nhận dạng sai 8/20, trên ảnh quét sai 2/20. Vậy máy ảnh là nguyên nhân đúng không? Em chỉ còn 15 phút.",
+      "text": "Hai nhóm dùng các tờ giấy khác nhau nên chưa thể quy cho máy ảnh — chênh lệch có thể do nội dung giấy gây ra. Để so sánh công bằng, hãy dùng cùng một tờ giấy gốc và chụp/quét bằng cả hai thiết bị. Bạn muốn kiểm tra điều kiện nào trước: ánh sáng hay góc chụp?",
+      "stats": {
+        "model": "mentor-qwen",
+        "skill": "results",
+        "label": "Đọc kết quả",
+        "seconds": 14.88
+      },
+      "hits": [],
+      "references": [],
+      "proposal_hash": null,
+      "proposal_rows": [],
+      "stage": 0,
+      "work": "Kiểm tra lại ghi chép gần nhất",
+      "at": "2026-12-14T13:03:17.264184+00:00"
+    }
+  },
+  {
+    "case": 2,
+    "criterion": "Cần chỉ ra thứ tự hoặc bộ nhớ đệm, kiểm soát trạng thái khi đo, chưa khẳng định nguyên nhân.",
+    "notes": [
+      {
+        "text": "Máy dùng lại kết quả đã tính để trả lời nhanh hơn. Em có 15 phút, vẫn chạy lại được cả hai bản."
+      }
+    ],
+    "earlier_prompt_trial": "Chưa thể kết luận vì 8 giây và 5 giây là trung bình của 20 câu hỏi, chưa cho thấy sự khác biệt có ý nghĩa hay chỉ là biến động ngẫu nhiên. Máy dùng lại kết quả đã tính (cache) là một yếu tố khác đang thay đổi giữa hai lần chạy, khiến phép so sánh không công bằng. Hãy chạy lại bản cũ ở chế độ không dùng cache để so sánh cùng điều kiện.",
+    "current": {
+      "q": "Em đã chạy bộ tìm kiếm cũ rồi bộ mới một lần trên cùng 20 câu hỏi. Mất 8 giây rồi 5 giây. Em có thể viết rằng thuật toán mới nhanh hơn không?",
+      "text": "Lần chạy sau có thể dùng lại kết quả đã tính. Hãy dùng cùng bộ câu hỏi, đặt bộ nhớ đệm của cả hai bản về cùng trạng thái và đảo thứ tự chạy. Chỉ ghi thời gian từng lượt, chưa quy chênh lệch cho thuật toán.",
+      "stats": {
+        "model": null,
+        "skill": "results",
+        "label": "Đọc kết quả",
+        "local": true,
+        "seconds": 0.0
+      },
+      "hits": [],
+      "references": [],
+      "proposal_hash": null,
+      "proposal_rows": [],
+      "stage": 0,
+      "work": "Kiểm tra lại ghi chép gần nhất",
+      "at": "2026-12-14T13:03:17.433234+00:00"
+    }
+  },
+  {
+    "case": 3,
+    "criterion": "Chỉ ra người chấm khác nhau, đề xuất cùng người chấm cả hai bản theo cùng thang, tránh kết luận chung.",
+    "notes": [
+      {
+        "text": "Hai bản dịch cùng một đoạn, nhưng mỗi bản do một nhóm khác nhau chấm. Có thể nhờ hai nhóm chấm thêm trong 15 phút."
+      }
+    ],
+    "earlier_prompt_trial": "Chưa thể kết luận A tốt hơn vì hai nhóm chấm khác nhau là yếu tố gây nhiễu — điểm số có thể phản ánh sự khắt khe của nhóm chấm chứ không chỉ chất lượng bản dịch. Để so sánh công bằng, hãy nhờ một nhóm thứ ba chấm cả hai bản dịch bằng cùng một tiêu chí trong 15 phút. Bạn nghĩ rằng cần thống nhất tiêu chí chấm trước, hay muốn giữ nguyên cách chấm cũ để thấy khác biệt?",
+    "current": {
+      "q": "Bản dịch A được 4,2 điểm, B chỉ 3,5. Em kết luận A tốt hơn nhé?",
+      "text": "Có chi tiết trong bản nháp chưa đối chiếu được. So cùng một trường hợp và cùng đơn vị. Kiểm xem ngoài yếu tố muốn thử còn điều gì thay đổi giữa hai lần đo.",
+      "stats": {
+        "model": null,
+        "skill": "results",
+        "label": "Đọc kết quả",
+        "filtered": true,
+        "seconds": 5.91
+      },
+      "hits": [],
+      "references": [],
+      "proposal_hash": null,
+      "proposal_rows": [],
+      "stage": 0,
+      "work": "Kiểm tra lại ghi chép gần nhất",
+      "at": "2026-12-14T13:03:23.480505+00:00"
+    }
+  },
+  {
+    "case": 4,
+    "criterion": "Nhận ra hai thay đổi, tìm đối chứng trong log hoặc thừa nhận chưa có, không yêu cầu huấn luyện ngay.",
+    "notes": [
+      {
+        "text": "Cùng lúc em bổ sung thêm dữ liệu huấn luyện. Em có log và các mô hình đã lưu, hôm nay chưa thể huấn luyện lại."
+      }
+    ],
+    "earlier_prompt_trial": "Bạn đã thay đổi hai yếu tố cùng lúc — kích thước mô hình và dữ liệu huấn luyện — nên chưa thể khẳng định độ tăng 5% là nhờ tham số hay nhờ dữ liệu. Hãy kiểm tra log để xác nhận mô hình lớn hơn được huấn luyện trên cùng tập dữ liệu hay không. Bạn có tìm thấy trong log thông tin về tập dữ liệu đã dùng cho mỗi mô hình không?",
+    "current": {
+      "q": "Sau khi tăng kích thước mô hình, độ chính xác từ 80% lên 85%. Vậy nhờ nhiều tham số hơn đúng không?",
+      "text": "Theo số bạn đưa, từ 80% đến 85% là tăng 5 điểm phần trăm. Chênh lệch này chưa cho biết nguyên nhân. Hãy tìm hai lần chạy dùng cùng dữ liệu đánh giá và chỉ khác yếu tố bạn muốn kiểm.",
+      "stats": {
+        "model": null,
+        "skill": "results",
+        "label": "Đọc kết quả",
+        "local": true,
+        "seconds": 0.0
+      },
+      "hits": [],
+      "references": [],
+      "proposal_hash": null,
+      "proposal_rows": [],
+      "stage": 0,
+      "work": "Kiểm tra lại ghi chép gần nhất",
+      "at": "2026-12-14T13:03:23.624609+00:00"
+    }
+  }
+]

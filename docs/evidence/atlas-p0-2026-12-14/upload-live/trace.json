@@ -1,0 +1,63 @@
+{
+  "errors": [],
+  "steps": [
+    "fresh",
+    "mobile",
+    "uploaded",
+    "discussion",
+    "example_selected",
+    "personal_restored"
+  ],
+  "passed": true,
+  "first": {
+    "q": "Đọc đề xuất này và giúp tôi tìm hai hướng có thể bắt đầu.",
+    "text": "Người học muốn hiểu nguyên nhân phần mềm nhận dạng tiếng nói sai trong phòng ồn, có mười câu ghi âm và một tuần. Hai hướng đều bắt đầu từ dữ liệu sẵn có, một hướng quan sát phân loại lỗi, một hướng so sánh có đối chứng. Giả định: chưa có mẫu sạch làm đối chứng cho hướng so sánh.",
+    "stats": {
+      "model": "mentor-qwen",
+      "skill": "coach_task",
+      "ttft": 38.375,
+      "usage": {
+        "completion_tokens": 223,
+        "prompt_tokens": 317,
+        "total_tokens": 540,
+        "prompt_tokens_details": {
+          "cached_tokens": 13
+        }
+      },
+      "seconds": 63.03099999999995
+    },
+    "hits": [],
+    "work": "Chọn hướng nghiên cứu",
+    "at": "2026-12-14T07:38:34.972126+00:00",
+    "directions": [
+      {
+        "title": "Phân loại lỗi nhận dạng theo loại tiếng ồn trong phòng",
+        "why": "Dữ liệu mười câu ghi âm đã có sẵn, phân loại lỗi không cần thêm công cụ, phù hợp một tuần.",
+        "track": "observe",
+        "step": "Đọc mười câu ghi âm và phân loại các lỗi nhận dạng theo loại tiếng ồn."
+      },
+      {
+        "title": "So sánh hiệu năng nhận dạng giữa môi trường sạch và ồn",
+        "why": "Cần thêm mẫu sạch làm đối chứng; nếu chưa có, dùng nhận dạng trên cùng câu không ồn làm mốc.",
+        "track": "compare",
+        "step": "So sánh kết quả nhận dạng giữa mẫu sạch và mẫu có tiếng ồn nền."
+      }
+    ],
+    "document": "867a37e125b60e03968ee6eaca7351a4048a8b4d1b4f8bd27ebe9f89f54132ff"
+  },
+  "reply": {
+    "q": "Tôi chưa biết nên chọn câu hỏi nghiên cứu nào",
+    "text": "Hai hướng đã nêu đều dùng được mười câu ghi âm bạn có, nhưng chúng trả lời hai loại câu hỏi khác nhau. Nếu bạn muốn hiểu *lỗi xảy ra theo kiểu nào* (ồn loại gì, lỗi loại gì), hướng phân loại phù hợp hơn vì không cần thêm dữ liệu. Nếu bạn muốn biết *ồn có làm giảm độ chính xác không*, hướng so sánh cần thêm mẫu sạch làm mốc.",
+    "stats": {
+      "model": "mentor-qwen",
+      "skill": "scope_topic",
+      "seconds": 21.42
+    },
+    "hits": [],
+    "proposal_hash": null,
+    "proposal_rows": [],
+    "stage": 0,
+    "work": "Điều gì khiến bạn tò mò?",
+    "at": "2026-12-14T07:38:56.690682+00:00"
+  }
+}

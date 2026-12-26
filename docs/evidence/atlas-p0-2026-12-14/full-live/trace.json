@@ -1,0 +1,160 @@
+{
+  "passed": true,
+  "errors": [],
+  "widths": [
+    [
+      "01-home",
+      1366,
+      0
+    ],
+    [
+      "02-mobile",
+      390,
+      0
+    ],
+    [
+      "03-choices",
+      1366,
+      0
+    ],
+    [
+      "04-review",
+      1366,
+      0
+    ],
+    [
+      "05-resume",
+      390,
+      0
+    ],
+    [
+      "06-task",
+      1366,
+      0
+    ],
+    [
+      "07-notes",
+      1366,
+      0
+    ],
+    [
+      "08-invalid",
+      1366,
+      0
+    ],
+    [
+      "09-compare",
+      1366,
+      0
+    ],
+    [
+      "10-report",
+      1366,
+      0
+    ],
+    [
+      "11-phone",
+      390,
+      0
+    ]
+  ],
+  "advice": {
+    "q": "Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong phòng ồn.",
+    "text": "Người học có một tuần và 10 bản thu, muốn hiểu nguyên nhân máy chép sai tên riêng trong phòng ồn.",
+    "stats": {
+      "model": "mentor-qwen",
+      "skill": "coach_task",
+      "ttft": 2.062000000000012,
+      "usage": {
+        "completion_tokens": 177,
+        "prompt_tokens": 299,
+        "total_tokens": 476,
+        "prompt_tokens_details": {
+          "cached_tokens": 13
+        }
+      },
+      "seconds": 8.968000000000075
+    },
+    "hits": [],
+    "work": "Chọn hướng nghiên cứu",
+    "at": "2026-12-14T07:40:48.573832+00:00",
+    "directions": [
+      {
+        "title": "Phân tích mẫu lỗi chép tên riêng trong phòng ồn",
+        "why": "Có sẵn 10 bản thu, chỉ cần nghe và ghi chú, không cần thêm dữ liệu.",
+        "track": "observe",
+        "step": "Đọc lại 10 bản thu và ghi chú vị trí mỗi lần máy chép sai tên riêng."
+      },
+      {
+        "title": "So sánh môi trường ồn với môi trường yên",
+        "why": "Cần thêm bản thu ở phòng yên; giả định nếu chưa có thì dùng bản thu cũ làm đối chiếu.",
+        "track": "compare",
+        "step": "So sánh bản thu cùng tên riêng ở phòng ồn và phòng yên để tìm điểm khác biệt."
+      }
+    ],
+    "document": null
+  },
+  "work": {
+    "key": "focus",
+    "id": "own-focus",
+    "title": "Kiểm tra lại ghi chép gần nhất",
+    "why": "Với 15 phút, chỉ cần kiểm một chi tiết và ghi điều còn chưa rõ.",
+    "hint": "Đọc lại ghi chép gần nhất. Chọn một chi tiết còn chưa chắc và ghi cách kiểm tra nó.",
+    "example": "Quan sát · Máy đọc số 6 thành 8 ở một ảnh bị mờ. Chưa biết có phải do độ mờ.",
+    "source": "user",
+    "status": "active"
+  },
+  "chat": [
+    {
+      "q": "Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong phòng ồn.",
+      "text": "Người học có một tuần và 10 bản thu, muốn hiểu nguyên nhân máy chép sai tên riêng trong phòng ồn.",
+      "stats": {
+        "model": "mentor-qwen",
+        "skill": "coach_task",
+        "ttft": 2.062000000000012,
+        "usage": {
+          "completion_tokens": 177,
+          "prompt_tokens": 299,
+          "total_tokens": 476,
+          "prompt_tokens_details": {
+            "cached_tokens": 13
+          }
+        },
+        "seconds": 8.968000000000075
+      },
+      "hits": [],
+      "work": "Chọn hướng nghiên cứu",
+      "at": "2026-12-14T07:40:48.573832+00:00",
+      "directions": [
+        {
+          "title": "Phân tích mẫu lỗi chép tên riêng trong phòng ồn",
+          "why": "Có sẵn 10 bản thu, chỉ cần nghe và ghi chú, không cần thêm dữ liệu.",
+          "track": "observe",
+          "step": "Đọc lại 10 bản thu và ghi chú vị trí mỗi lần máy chép sai tên riêng."
+        },
+        {
+          "title": "So sánh môi trường ồn với môi trường yên",
+          "why": "Cần thêm bản thu ở phòng yên; giả định nếu chưa có thì dùng bản thu cũ làm đối chiếu.",
+          "track": "compare",
+          "step": "So sánh bản thu cùng tên riêng ở phòng ồn và phòng yên để tìm điểm khác biệt."
+        }
+      ],
+      "document": null
+    },
+    {
+      "q": "Em nên kiểm tra lại tên riêng bằng cách nào?",
+      "text": "Mở một bản thu cụ thể và ghi lại tên riêng mà máy chép ra so với tên đúng, kèm thời điểm trong bản thu xảy ra sai. Việc này giúp em thấy chính xác tên nào bị sai và trong điều kiện nào, thay vì đoán chung rằng \"phòng ồn\" gây lỗi. Em đã nghe đi nghe lại bản thu đó nhiều lần chưa, hay mới chỉ kiểm tra một lần?",
+      "stats": {
+        "model": "mentor-qwen",
+        "skill": "scope_topic",
+        "seconds": 6.28
+      },
+      "hits": [],
+      "proposal_hash": null,
+      "proposal_rows": [],
+      "stage": 0,
+      "work": "Cùng xem một trường hợp cụ thể",
+      "at": "2026-12-14T07:40:56.052211+00:00"
+    }
+  ]
+}

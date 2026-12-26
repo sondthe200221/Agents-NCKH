@@ -1,0 +1,28 @@
+{
+  "protocol": 1,
+  "spec": {
+    "dataset": "BIRD · pilot minh họa v1",
+    "split": "dev",
+    "revision": "R2",
+    "seed": 42,
+    "evaluator": "gold-revision-v1",
+    "pool": "867d8447816812af06620ae269fbadcd4b403bd81f5fae47c9c98cc15af2ea87",
+    "scripts": "R0 gốc · R1 đổi cột · R2 đổi quy tắc · R3 đổi cả hai. Lưu script riêng từ R0.",
+    "rules": "Mẫu minh họa gồm trạng thái đơn, hoàn tiền, giảm giá, thuế và phí giao hàng.",
+    "resources": "CPU cho SQLite, một luồng sinh SQL, batch 1. Đo 10 câu rồi dự toán RAM, VRAM, đĩa và thời gian.",
+    "stop": "Dừng khi có giao ID, thiếu gold hoặc khác hash. Không dùng dịch vụ trả phí.",
+    "mode": "illustrative"
+  },
+  "code_commit": "",
+  "train_ids": [],
+  "baselines": [
+    "all",
+    "drop",
+    "latest",
+    "anchor",
+    "rerun",
+    "dependency"
+  ],
+  "metrics": "Accuracy trên nhãn đã biết · tỷ lệ dùng STALE/UNKNOWN trên tổng STALE/UNKNOWN · tỷ lệ giữ VALID trên tổng VALID",
+  "episode": "ID, SQL, revision nguồn, dependencies, outcome và tham chiếu xác minh tại revision đích"
+}

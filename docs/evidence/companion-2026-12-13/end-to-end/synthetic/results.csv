@@ -1,0 +1,7 @@
+baseline,id,gold,prediction,used
+all,q1,STALE,STALE,0
+drop,q1,STALE,STALE,0
+latest,q1,STALE,STALE,0
+anchor,q1,STALE,STALE,0
+rerun,q1,STALE,STALE,0
+dependency,q1,STALE,STALE,0

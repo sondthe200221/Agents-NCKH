@@ -1,0 +1,148 @@
+{
+  "browser": "159.0.8154.58",
+  "steps": [
+    {
+      "stage": 0,
+      "rev": 1,
+      "title": "Xác định phạm vi",
+      "cards": 0,
+      "sources": 0
+    },
+    {
+      "stage": 1,
+      "rev": 2,
+      "title": "Chọn câu hỏi và giả thuyết",
+      "cards": 0,
+      "sources": 0
+    },
+    {
+      "stage": 2,
+      "rev": 3,
+      "title": "Chọn bài cần đọc",
+      "cards": 0,
+      "sources": 0
+    },
+    {
+      "stage": 3,
+      "rev": 4,
+      "title": "Đối chiếu với toàn văn",
+      "cards": 0,
+      "sources": 0
+    },
+    {
+      "stage": 4,
+      "rev": 8,
+      "title": "Đối chiếu bằng chứng",
+      "cards": 0,
+      "sources": 3
+    },
+    {
+      "stage": 5,
+      "rev": 9,
+      "title": "Khóa giao thức",
+      "cards": 0,
+      "sources": 3
+    },
+    {
+      "stage": 6,
+      "rev": 10,
+      "title": "Thực hiện từng công việc",
+      "cards": 0,
+      "sources": 3
+    },
+    {
+      "stage": 7,
+      "rev": 23,
+      "title": "Kiểm tra kết quả",
+      "cards": 10,
+      "sources": 3
+    },
+    {
+      "stage": 8,
+      "rev": 24,
+      "title": "Duyệt dàn ý",
+      "cards": 10,
+      "sources": 3
+    }
+  ],
+  "viewports": [
+    390,
+    1440
+  ],
+  "errors": [],
+  "restart_task": 3,
+  "run": {
+    "origin": "illustrative",
+    "hashes": [
+      "058f7a49ada8ad4e6a089fce30854944aa95ee1ddced2396d0629d42105fefa5",
+      "971c0066a3feaed6e2985184067666c823e4b9ec0813ff6842d70a302b3761b0",
+      "1ab1205f952fde2ab1dbe1e700f989c0abcda132d45d013469b192b0c27de9e4"
+    ],
+    "metrics": [
+      {
+        "name": "all",
+        "accuracy": 0.5,
+        "stale": 1.0,
+        "retention": 1.0,
+        "errors": [
+          "demo2",
+          "demo3",
+          "demo4"
+        ]
+      },
+      {
+        "name": "drop",
+        "accuracy": 0.5,
+        "stale": 0.0,
+        "retention": 0.0,
+        "errors": [
+          "demo0",
+          "demo1"
+        ]
+      },
+      {
+        "name": "latest",
+        "accuracy": 0.75,
+        "stale": 0.0,
+        "retention": 0.5,
+        "errors": [
+          "demo1"
+        ]
+      },
+      {
+        "name": "anchor",
+        "accuracy": 0.75,
+        "stale": 0.3333333333333333,
+        "retention": 1.0,
+        "errors": [
+          "demo2"
+        ]
+      },
+      {
+        "name": "rerun",
+        "accuracy": 0.5,
+        "stale": 0.6666666666666666,
+        "retention": 1.0,
+        "errors": [
+          "demo2",
+          "demo3"
+        ]
+      },
+      {
+        "name": "dependency",
+        "accuracy": 1.0,
+        "stale": 0.0,
+        "retention": 1.0,
+        "errors": []
+      }
+    ],
+    "n": 5,
+    "unknown": 1,
+    "version": 1,
+    "delta": 0.5,
+    "margin": null,
+    "commit": "demo-v1",
+    "at": "2026-12-13T09:03:33.868936+00:00"
+  },
+  "approved": true
+}

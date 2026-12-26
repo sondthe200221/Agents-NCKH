@@ -1,0 +1,12 @@
+// Wire subset for LocalAI 5.2.0 backend.Backend.
+// Field numbers follow https://github.com/mudler/LocalAI/blob/v5.2.0/backend/backend.proto
+syntax = "proto3";
+package backend;
+message Reply {bytes message = 1;}
+message Result {string message = 1; bool success = 2;}
+message Status {int32 state = 1;}
+message Options {string model = 1; Proxy proxy = 74;}
+message Proxy {string upstream_url = 1; string mode = 2; string upstream_model = 6;}
+message Header {string name = 1; string value = 2;}
+message Request {string path = 1; string method = 2; bytes body_chunk = 4;}
+message Response {int32 status = 1; repeated Header headers = 2; bytes body_chunk = 3;}

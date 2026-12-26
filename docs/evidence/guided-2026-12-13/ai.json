@@ -1,0 +1,10 @@
+{
+  "live": true,
+  "stages": [],
+  "errors": [],
+  "screens": [
+    "ai-interrupted"
+  ],
+  "chrome": "159.0.8154.58",
+  "failure": "Traceback (most recent call last):\n  File \"<stdin>\", line 74, in <module>\n  File \"<stdin>\", line 49, in test\n  File \"<stdin>\", line 28, in stage\n  File \"E:\\SonDo\\Agent NCKH\\.venv\\Lib\\site-packages\\playwright\\sync_api\\_generated.py\", line 15339, in to_have_attribute\n    self._sync(\n  File \"E:\\SonDo\\Agent NCKH\\.venv\\Lib\\site-packages\\playwright\\_impl\\_sync_base.py\", line 125, in _sync\n    return task.result()\n           ^^^^^^^^^^^^^\n  File \"E:\\SonDo\\Agent NCKH\\.venv\\Lib\\site-packages\\playwright\\_impl\\assertions.py\", line 357, in to_have_attribute\n    await self._expect_impl(\n  File \"E:\\SonDo\\Agent NCKH\\.venv\\Lib\\site-packages\\playwright\\_impl\\assertions.py\", line 122, in _expect_impl\n    _record_soft_or_raise(\n  File \"E:\\SonDo\\Agent NCKH\\.venv\\Lib\\site-packages\\playwright\\_impl\\_assertions.py\", line 50, in _record_soft_or_raise\n    raise error\nAssertionError: Locator expected to have attribute '0'\nActual value: None\nError: element(s) not found \nCall log:\n  - Expect \"to_have_attribute\" locator(\"nav .active\") with timeout 5000ms\n  - waiting for locator(\"nav .active\")\n\nAria snapshot:\n- complementary:\n  - img\n  - text: Atlas Dự án nghiên cứu Version-Aware Text2SQL\n  - navigation\n  - button \"☷ Nhật ký & dữ liệu\"\n- main:\n  - text: Không gian nghiên cứu\n  - status\n  - text: LocalAI · Đang kiểm tra\n  - button \"✧ Hỏi trợ lý\"\n  - article:\n    - paragraph: Đang mở hồ sơ và lập chỉ mục tài liệu…\n"
+}

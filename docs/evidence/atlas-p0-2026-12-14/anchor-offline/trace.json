@@ -1,0 +1,38 @@
+{
+  "errors": [],
+  "steps": [
+    "fresh",
+    "mobile",
+    "uploaded"
+  ],
+  "passed": false,
+  "digest": "e64d2bbb76f471d66c17a5e9bcfbf4777ee4e5a4febde3133b21bcb11c83b45f",
+  "excerpt_sha": "a1a111a436f0b43268eb6fe4003b09b2a2dd1ad4ccd1cffe7bd23cd8498a5343",
+  "filename": "de-xuat-khac.docx",
+  "first": {
+    "q": "Đọc đề xuất này và giúp tôi tìm hai hướng có thể bắt đầu.",
+    "text": "Mình đã lấy được văn bản từ tệp. Bạn muốn làm rõ điều gì trong đoạn trích bên dưới?",
+    "stats": {
+      "model": null,
+      "skill": "coach_task"
+    },
+    "hits": [],
+    "work": "Chọn hướng nghiên cứu",
+    "at": "2026-12-14T07:50:22.548566+00:00",
+    "directions": [
+      {
+        "title": "Đọc và kiểm tra lập luận · ĐỀ XUẤT NGHIÊN CỨU VERSION-AWARE KNOWLEDGE AND EXPERIENCE ADAPTATION FOR TEXT-TO-SQL",
+        "why": "Dùng tài liệu để xác định điều đã biết và chỗ cần kiểm tra.",
+        "track": "read",
+        "step": "Chọn một đoạn nêu kết quả. Ghi tác giả đã thử trên dữ liệu nào."
+      },
+      {
+        "title": "Mô tả một trường hợp · ĐỀ XUẤT NGHIÊN CỨU VERSION-AWARE KNOWLEDGE AND EXPERIENCE ADAPTATION FOR TEXT-TO-SQL",
+        "why": "Bắt đầu với thứ bạn đã thấy để biết cần tìm hiểu điều gì.",
+        "track": "observe",
+        "step": "Ghi lại điều mong đợi, điều thực sự xảy ra và một chi tiết còn chưa chắc."
+      }
+    ],
+    "document": "e64d2bbb76f471d66c17a5e9bcfbf4777ee4e5a4febde3133b21bcb11c83b45f"
+  }
+}

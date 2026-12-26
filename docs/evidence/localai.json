@@ -1,0 +1,12 @@
+{
+  "LocalAI": "5.2.0",
+  "upstream": "fixture, no AI inference",
+  "remote": 201,
+  "stream_received": "Xin chào Atlas",
+  "stats": {
+    "model": "mentor-qwen",
+    "skill": "coach_task",
+    "ttft": 0.01600000000144064,
+    "seconds": 0.01600000000144064
+  }
+}

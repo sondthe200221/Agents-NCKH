@@ -1,0 +1,207 @@
+{
+  "passed": true,
+  "errors": [],
+  "widths": [
+    [
+      "01-home",
+      1366,
+      0
+    ],
+    [
+      "02-mobile",
+      390,
+      0
+    ],
+    [
+      "03-choices",
+      1366,
+      0
+    ],
+    [
+      "04-review",
+      1366,
+      0
+    ],
+    [
+      "05-resume",
+      390,
+      0
+    ],
+    [
+      "06-task",
+      1366,
+      0
+    ],
+    [
+      "07-notes",
+      1366,
+      0
+    ],
+    [
+      "08-invalid",
+      1366,
+      0
+    ],
+    [
+      "09-compare",
+      1366,
+      0
+    ],
+    [
+      "10-report",
+      1366,
+      0
+    ],
+    [
+      "11-phone",
+      390,
+      0
+    ],
+    [
+      "12-continue",
+      390,
+      0
+    ]
+  ],
+  "advice": {
+    "q": "Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong phòng ồn.",
+    "text": "Bạn muốn bắt đầu từ một tình huống cụ thể hay từ điều đã có trong tài liệu?",
+    "stats": {
+      "model": null,
+      "skill": "ideation",
+      "label": "Cân nhắc hai hướng"
+    },
+    "hits": [],
+    "work": "Chọn hướng nghiên cứu",
+    "at": "2026-12-14T12:58:39.745994+00:00",
+    "directions": [
+      {
+        "title": "Mô tả một trường hợp · Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong ph",
+        "why": "Bắt đầu với thứ bạn đã thấy để biết cần tìm hiểu điều gì.",
+        "track": "observe",
+        "step": "Ghi lại điều mong đợi, điều thực sự xảy ra và một chi tiết còn chưa chắc.",
+        "question": "Lỗi nào lặp lại và xuất hiện trong hoàn cảnh nào?",
+        "risk": "Một ví dụ chỉ giúp nhận ra dấu hiệu, chưa cho biết lỗi phổ biến đến đâu."
+      },
+      {
+        "title": "Đọc và kiểm tra lập luận · Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong ph",
+        "why": "Dùng tài liệu để xác định điều đã biết và chỗ cần kiểm tra.",
+        "track": "read",
+        "step": "Chọn một đoạn nêu kết quả. Ghi tác giả đã thử trên dữ liệu nào.",
+        "question": "Bài đã kiểm tra điều gì và còn bỏ ngỏ điều gì?",
+        "risk": "Nếu mới có tóm tắt, cần tìm phần phương pháp và kết quả."
+      }
+    ],
+    "references": [],
+    "document": null
+  },
+  "work": {
+    "key": "focus",
+    "id": "own-focus",
+    "title": "Việc bạn đã chọn lần trước",
+    "why": "Với 15 phút, chỉ cần kiểm một chi tiết và ghi điều còn chưa rõ.",
+    "hint": "Nghe lại câu thứ hai trong phòng yên tĩnh.",
+    "example": "Quan sát · Máy đọc số 6 thành 8 ở một ảnh bị mờ. Chưa biết có phải do độ mờ.",
+    "source": "user",
+    "status": "active"
+  },
+  "chat": [
+    {
+      "q": "Tôi chưa có đề tài. Hãy giúp tôi tìm một hướng nhỏ.",
+      "text": "Mình sẽ giúp bạn tìm hướng từ một việc quen thuộc. Gần đây, khi học hoặc dùng phần mềm, điều gì khiến bạn mất thời gian hay cho kết quả không như mong đợi?",
+      "stats": {
+        "model": null,
+        "skill": "mentor",
+        "label": "Cùng chọn đề tài",
+        "local": true
+      },
+      "hits": [],
+      "work": "Chọn hướng nghiên cứu",
+      "at": "2026-12-14T12:58:35.031389+00:00",
+      "directions": [],
+      "references": [],
+      "document": null
+    },
+    {
+      "q": "Tôi gặp lỗi tìm kiếm bài báo",
+      "text": "Bạn muốn bắt đầu từ một tình huống cụ thể hay từ điều đã có trong tài liệu?",
+      "stats": {
+        "model": null,
+        "skill": "ideation",
+        "label": "Cân nhắc hai hướng"
+      },
+      "hits": [],
+      "work": "Chọn hướng nghiên cứu",
+      "at": "2026-12-14T12:58:37.145040+00:00",
+      "directions": [
+        {
+          "title": "Đọc và kiểm tra lập luận · Tôi gặp lỗi tìm kiếm bài báo",
+          "why": "Dùng tài liệu để xác định điều đã biết và chỗ cần kiểm tra.",
+          "track": "read",
+          "step": "Chọn một đoạn nêu kết quả. Ghi tác giả đã thử trên dữ liệu nào.",
+          "question": "Bài đã kiểm tra điều gì và còn bỏ ngỏ điều gì?",
+          "risk": "Nếu mới có tóm tắt, cần tìm phần phương pháp và kết quả."
+        },
+        {
+          "title": "Mô tả một trường hợp · Tôi gặp lỗi tìm kiếm bài báo",
+          "why": "Bắt đầu với thứ bạn đã thấy để biết cần tìm hiểu điều gì.",
+          "track": "observe",
+          "step": "Ghi lại điều mong đợi, điều thực sự xảy ra và một chi tiết còn chưa chắc.",
+          "question": "Lỗi nào lặp lại và xuất hiện trong hoàn cảnh nào?",
+          "risk": "Một ví dụ chỉ giúp nhận ra dấu hiệu, chưa cho biết lỗi phổ biến đến đâu."
+        }
+      ],
+      "references": [],
+      "document": null
+    },
+    {
+      "q": "Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong phòng ồn.",
+      "text": "Bạn muốn bắt đầu từ một tình huống cụ thể hay từ điều đã có trong tài liệu?",
+      "stats": {
+        "model": null,
+        "skill": "ideation",
+        "label": "Cân nhắc hai hướng"
+      },
+      "hits": [],
+      "work": "Chọn hướng nghiên cứu",
+      "at": "2026-12-14T12:58:39.745994+00:00",
+      "directions": [
+        {
+          "title": "Mô tả một trường hợp · Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong ph",
+          "why": "Bắt đầu với thứ bạn đã thấy để biết cần tìm hiểu điều gì.",
+          "track": "observe",
+          "step": "Ghi lại điều mong đợi, điều thực sự xảy ra và một chi tiết còn chưa chắc.",
+          "question": "Lỗi nào lặp lại và xuất hiện trong hoàn cảnh nào?",
+          "risk": "Một ví dụ chỉ giúp nhận ra dấu hiệu, chưa cho biết lỗi phổ biến đến đâu."
+        },
+        {
+          "title": "Đọc và kiểm tra lập luận · Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong ph",
+          "why": "Dùng tài liệu để xác định điều đã biết và chỗ cần kiểm tra.",
+          "track": "read",
+          "step": "Chọn một đoạn nêu kết quả. Ghi tác giả đã thử trên dữ liệu nào.",
+          "question": "Bài đã kiểm tra điều gì và còn bỏ ngỏ điều gì?",
+          "risk": "Nếu mới có tóm tắt, cần tìm phần phương pháp và kết quả."
+        }
+      ],
+      "references": [],
+      "document": null
+    },
+    {
+      "q": "Em nên kiểm tra lại tên riêng bằng cách nào?",
+      "text": "Chưa nhận được phản hồi LocalAI. Ghi điều mong đợi, điều đã xảy ra và chi tiết chưa rõ.",
+      "stats": {
+        "model": null,
+        "skill": "mentor",
+        "label": "Cùng tìm hiểu",
+        "seconds": 2.05
+      },
+      "hits": [],
+      "references": [],
+      "proposal_hash": null,
+      "proposal_rows": [],
+      "stage": 0,
+      "work": "Cùng xem một trường hợp cụ thể",
+      "at": "2026-12-14T12:58:42.795977+00:00"
+    }
+  ]
+}

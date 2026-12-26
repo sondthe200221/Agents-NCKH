@@ -1,0 +1,37 @@
+{
+  "live": true,
+  "stages": [
+    [
+      0,
+      "Xác định phạm vi",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ]
+  ],
+  "errors": [],
+  "screens": [
+    "model-01",
+    "model-02",
+    "model-progress",
+    "model-03",
+    "model-04"
+  ],
+  "localai": "http://127.0.0.1:64028",
+  "upstream": 18081,
+  "chrome": "159.0.8154.58",
+  "first_update": 10.19,
+  "seconds": 20.22,
+  "question": "Tôi mới học SQL. Với RQ2, giải thích bằng 1 ví dụ đơn hàng hoàn tiền vì sao truy vấn chạy được vẫn có thể sai. Tối đa 3 câu, không bịa số liệu.",
+  "answer": "Giả sử bạn từng lưu SQL tra đơn hàng hoàn tiền dùng cột `status = 'refunded'`, nhưng schema sau đó đổi thành `refund_status = 1` — nếu giữ toàn bộ lịch sử, truy vấn chạy được trên dữ liệu mới nhưng trả về kết quả sai vì cột cũ không còn đúng ngữ nghĩa, đó chính là dùng bộ nhớ lỗi thời (STALE). Ngược lại, nếu bỏ toàn bộ lịch sử cũ, bạn mất luôn context hợp lệ từ các episode trước, giảm Valid-Memory Retention. Tự kiểm tra: với mỗi phương pháp, đếm xem có bao nhiêu lần truy vấn trả về kết quả nhưng dùng cột/truy xuất đã bị thay đổi schema so với thời điểm ghi nhận.",
+  "label": "mentor-qwen · Bước 2",
+  "finished": true
+}

@@ -1,0 +1,316 @@
+{
+  "tokenizer": "Qwen/Qwen4-35B-A3B/tokenizer-compat/tokenizer.json",
+  "tokenizer_sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+  "documents": [
+    {
+      "name": "BIRD",
+      "sha256": "5cdc69d8a7fbd9013efa221aeb9f8f917d43b9790d02a173635455e69403e28c",
+      "pages": 28,
+      "tokens": 25853,
+      "flagged": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "claims": [
+        {
+          "page": 1,
+          "section": "Quy mô",
+          "anchor": "12,751",
+          "interpretation": "Bản công bố mô tả 12.751 cặp văn bản và SQL trên 95 cơ sở dữ liệu thuộc 37 lĩnh vực.",
+          "start": 876,
+          "end": 1402,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 1,
+          "section": "Vấn đề",
+          "anchor": "dirty and noisy",
+          "interpretation": "Giá trị nhiễu, tri thức bên ngoài và hiệu suất truy vấn đều ảnh hưởng tới bài toán.",
+          "start": 1051,
+          "end": 1586,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 4,
+          "section": "Gán nhãn",
+          "anchor": "Full schema names",
+          "interpretation": "Tên đầy đủ giúp người gán nhãn hiểu tên bảng và cột viết tắt.",
+          "start": 0,
+          "end": 531,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 4,
+          "section": "Gán nhãn",
+          "anchor": "Value description",
+          "interpretation": "Mô tả giá trị là phần thứ hai trong hồ sơ cơ sở dữ liệu.",
+          "start": 115,
+          "end": 655,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 6,
+          "section": "Đánh giá",
+          "anchor": "executed results",
+          "interpretation": "EX đếm tỷ lệ truy vấn có kết quả thực thi khớp với SQL chuẩn.",
+          "start": 154,
+          "end": 692,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 6,
+          "section": "Đánh giá",
+          "anchor": "efficiency of valid",
+          "interpretation": "VES xét hiệu suất của truy vấn hợp lệ. Cần đọc cùng EX để hiểu cả độ đúng và chi phí.",
+          "start": 623,
+          "end": 1166,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 7,
+          "section": "Đối chứng",
+          "anchor": "w/o knowledge",
+          "interpretation": "Bảng 2 tách bộ phát triển và kiểm thử, mỗi bộ có điều kiện có và thiếu tri thức.",
+          "start": 0,
+          "end": 497,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 10,
+          "section": "Phân tích lỗi",
+          "anchor": "Wrong Schema Linking",
+          "interpretation": "Trong phân loại lỗi ChatGPT của bài, chọn sai bảng hoặc cột chiếm 41,6%. Đây là tỷ lệ trong nhóm lỗi được phân tích.",
+          "start": 0,
+          "end": 259,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        }
+      ]
+    },
+    {
+      "name": "EvoSchema",
+      "sha256": "cc09ea7f718297d229762339edd3112883c8a58070f76e0adc25e0de9a643d28",
+      "pages": 14,
+      "tokens": 20407,
+      "flagged": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "claims": [
+        {
+          "page": 1,
+          "section": "Thiết kế",
+          "anchor": "ten perturbation",
+          "interpretation": "Tác giả hệ thống hóa mười kiểu biến đổi ở cấp cột và bảng.",
+          "start": 1160,
+          "end": 1703,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 3,
+          "section": "Dữ liệu",
+          "anchor": "unperturbed example",
+          "interpretation": "Hình 2 bắt đầu từ một ví dụ BIRD nguyên gốc để minh họa các biến đổi.",
+          "start": 0,
+          "end": 334,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 6,
+          "section": "Phương pháp",
+          "anchor": "keep the gold",
+          "interpretation": "Khi thêm hoặc bớt thành phần không ảnh hưởng tới câu hỏi đang xét, có thể giữ nguyên SQL chuẩn.",
+          "start": 4,
+          "end": 539,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 6,
+          "section": "Phương pháp",
+          "anchor": "For renaming",
+          "interpretation": "Khi đổi tên cần rà soát và sửa những tham chiếu tương ứng trong SQL chuẩn.",
+          "start": 60,
+          "end": 596,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 9,
+          "section": "Đối chứng",
+          "anchor": "merging the original",
+          "interpretation": "Bảng 3 so sánh huấn luyện trên dữ liệu gốc với huấn luyện có thêm các biến thể.",
+          "start": 0,
+          "end": 313,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 9,
+          "section": "Giới hạn",
+          "anchor": "no gold SQL",
+          "interpretation": "Có trường hợp xóa bảng liên quan khiến không còn SQL chuẩn để tính chỉ số.",
+          "start": 53,
+          "end": 584,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 10,
+          "section": "Kết quả",
+          "anchor": "24 points",
+          "interpretation": "Với phép tách cột, mức tăng EX cao nhất tác giả quan sát được là 24 điểm. Đây là giá trị cực đại trong so sánh này.",
+          "start": 0,
+          "end": 492,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 12,
+          "section": "Giới hạn",
+          "anchor": "performance drop on the table-level",
+          "interpretation": "Bỏ biến đổi cấp bảng khỏi huấn luyện có thể làm giảm hiệu quả trên chính nhóm biến đổi cấp bảng.",
+          "start": 0,
+          "end": 533,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        }
+      ]
+    },
+    {
+      "name": "XiYan-SQL",
+      "sha256": "53738bfcb2320102fbe038d2202817648fb560ac324a305b5df0bcee3d5f17c1",
+      "pages": 14,
+      "tokens": 19545,
+      "flagged": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "claims": [
+        {
+          "page": 1,
+          "section": "Kiến trúc",
+          "anchor": "Schema Filter",
+          "interpretation": "Hệ thống lọc schema, sinh nhiều SQL rồi tổ chức lại danh sách để chọn một truy vấn.",
+          "start": 242,
+          "end": 775,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 2,
+          "section": "Dữ liệu",
+          "anchor": "Spider",
+          "interpretation": "Bài đánh giá trên cả BIRD và Spider.",
+          "start": 21,
+          "end": 545,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 4,
+          "section": "Truy hồi",
+          "anchor": "cosine similarity",
+          "interpretation": "Độ tương đồng cosine kết hợp ngưỡng được dùng để tinh lọc giá trị truy hồi.",
+          "start": 0,
+          "end": 392,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 6,
+          "section": "Thuật toán 3",
+          "anchor": "groupby",
+          "interpretation": "Ứng viên được chia nhóm theo kết quả thực thi. Nếu chỉ có một nhóm, thuật toán dùng truy vấn ngắn nhất.",
+          "start": 90,
+          "end": 623,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 6,
+          "section": "Thuật toán 3",
+          "anchor": "Inter-group",
+          "interpretation": "Nhóm đông hơn được ưu tiên trước, sau đó ứng viên trong nhóm được sắp theo thứ tự bộ sinh.",
+          "start": 312,
+          "end": 843,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 8,
+          "section": "Tháo thành phần",
+          "anchor": "72.10",
+          "interpretation": "Trên BIRD dev, bỏ lọc schema làm EX giảm từ 73,34 xuống 72,10.",
+          "start": 0,
+          "end": 483,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 8,
+          "section": "Đối chứng",
+          "anchor": "70.21",
+          "interpretation": "Trong bảng III, chỉ bỏ phiếu đa số đạt EX 70,21, thấp hơn 3,13 điểm so với hệ đầy đủ.",
+          "start": 35,
+          "end": 557,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        },
+        {
+          "page": 12,
+          "section": "Tài nguyên",
+          "anchor": "APPLE M4",
+          "interpretation": "Độ trễ thực thi SQL trong bảng XII được đo trên Apple M4 Pro RAM 48 GB. Cần đo lại trên máy đích.",
+          "start": 0,
+          "end": 459,
+          "literal_offset": true,
+          "pdfium_anchor": true
+        }
+      ]
+    }
+  ]
+}

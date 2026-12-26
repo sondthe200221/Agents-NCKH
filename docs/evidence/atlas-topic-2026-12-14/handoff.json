@@ -1,0 +1,21 @@
+{
+  "before": "cf694ee6aad88a67cd639ab84d519a3c7b7d80c64b382be7adde65ce2f594fd2",
+  "llama": {
+    "status": "ok"
+  },
+  "localai": [
+    "mentor-qwen"
+  ],
+  "atlas": 200,
+  "rev": 11,
+  "work": "welcome",
+  "probe": {
+    "listed": true,
+    "online": true,
+    "model": "mentor-qwen"
+  },
+  "label": "● LocalAI đã trả lời",
+  "after": "cf694ee6aad88a67cd639ab84d519a3c7b7d80c64b382be7adde65ce2f594fd2",
+  "at": "2026-12-14T08:43:33.576284+07:00",
+  "url": "http://127.0.0.1:18772"
+}

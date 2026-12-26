@@ -1,0 +1,32 @@
+{
+  "query": "Text-to-SQL schema evolution",
+  "provider": "Crossref",
+  "results": [
+    {
+      "title": "GRASP-SQL: Graph Retrieval and Agentic Schema Pruning for Recall-First Text-to-SQL",
+      "url": "https://doi.org/10.2139/ssrn.7194451"
+    },
+    {
+      "title": "DSR-SQL: Dual-Schema Reasoning for Text-to-SQL and PI-MCE Optimized Schema Linking",
+      "url": "https://doi.org/10.18653/2026.emnlp-main.1688"
+    },
+    {
+      "title": "TC-SQL: Table Completion-Based Optimization of Schema Linking for Text-to-SQL",
+      "url": "https://doi.org/10.1109/cw68232.2025.00067"
+    },
+    {
+      "title": "Figure 3: The evolution of TeXt-to-SQL systems.",
+      "url": "https://doi.org/10.7717/peerj-cs.3773/fig-3"
+    },
+    {
+      "title": "Schema Evolution in SQL-99 and Commercial (Object-)Relational DBMS",
+      "url": "https://doi.org/10.1007/3-540-48196-6_1"
+    },
+    {
+      "title": "RH-SQL: Refined Schema and Hardness Prompt for Text-to-SQL",
+      "url": "https://doi.org/10.1109/eei63073.2024.10696753"
+    }
+  ],
+  "at": "2026-12-12T15:46:47.170600+00:00",
+  "kind": "metadata"
+}

@@ -1,0 +1,140 @@
+{
+  "passed": true,
+  "errors": [],
+  "widths": [
+    [
+      "01-home",
+      1366,
+      0
+    ],
+    [
+      "02-mobile",
+      390,
+      0
+    ],
+    [
+      "03-choices",
+      1366,
+      0
+    ],
+    [
+      "04-review",
+      1366,
+      0
+    ],
+    [
+      "05-resume",
+      390,
+      0
+    ],
+    [
+      "06-task",
+      1366,
+      0
+    ],
+    [
+      "07-notes",
+      1366,
+      0
+    ]
+  ],
+  "advice": {
+    "q": "Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong phòng ồn.",
+    "text": "Người học có 1 tuần, 10 bản thu, muốn hiểu vì sao máy chép sai tên riêng trong phòng ồn. Giả định: bản thu có kèm phiên âm chuẩn để đối chiếu. Hai hướng đều dùng đúng 10 bản thu, không yêu cầu thêm dữ liệu.",
+    "stats": {
+      "model": "mentor-qwen",
+      "skill": "coach_task",
+      "ttft": 1.7660000000000764,
+      "usage": {
+        "completion_tokens": 201,
+        "prompt_tokens": 299,
+        "total_tokens": 500,
+        "prompt_tokens_details": {
+          "cached_tokens": 87
+        }
+      },
+      "seconds": 10.875
+    },
+    "hits": [],
+    "work": "Chọn hướng nghiên cứu",
+    "at": "2026-12-14T02:23:19.892430+00:00",
+    "directions": [
+      {
+        "title": "Phân tích mẫu lỗi tên riêng trong phòng ồn",
+        "why": "10 bản thu là đủ để so sánh mẫu lỗi mà không cần thêm dữ liệu.",
+        "track": "observe",
+        "step": "Đọc ghi chú phiên âm của từng bản thu để xác định tên riêng bị chép sai."
+      },
+      {
+        "title": "So sánh ảnh hưởng mức ồn đến độ chính xác",
+        "why": "Tận dụng 10 bản thu sẵn có, không cần thêm phòng hay thiết bị mới.",
+        "track": "compare",
+        "step": "So sánh kết quả nhận dạng giữa các bản thu cùng tên riêng nhưng khác mức ồn."
+      }
+    ],
+    "document": null
+  },
+  "work": {
+    "key": "focus",
+    "id": "own-focus",
+    "title": "Kiểm tra lại ghi chép gần nhất",
+    "why": "Với 15 phút, chỉ cần kiểm một chi tiết và ghi điều còn chưa rõ.",
+    "hint": "Đọc lại ghi chép gần nhất. Chọn một chi tiết còn chưa chắc và ghi cách kiểm tra nó.",
+    "example": "Quan sát · Máy đọc số 6 thành 8 ở một ảnh bị mờ. Chưa biết có phải do độ mờ.",
+    "source": "user",
+    "status": "active"
+  },
+  "chat": [
+    {
+      "q": "Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong phòng ồn.",
+      "text": "Người học có 1 tuần, 10 bản thu, muốn hiểu vì sao máy chép sai tên riêng trong phòng ồn. Giả định: bản thu có kèm phiên âm chuẩn để đối chiếu. Hai hướng đều dùng đúng 10 bản thu, không yêu cầu thêm dữ liệu.",
+      "stats": {
+        "model": "mentor-qwen",
+        "skill": "coach_task",
+        "ttft": 1.7660000000000764,
+        "usage": {
+          "completion_tokens": 201,
+          "prompt_tokens": 299,
+          "total_tokens": 500,
+          "prompt_tokens_details": {
+            "cached_tokens": 87
+          }
+        },
+        "seconds": 10.875
+      },
+      "hits": [],
+      "work": "Chọn hướng nghiên cứu",
+      "at": "2026-12-14T02:23:19.892430+00:00",
+      "directions": [
+        {
+          "title": "Phân tích mẫu lỗi tên riêng trong phòng ồn",
+          "why": "10 bản thu là đủ để so sánh mẫu lỗi mà không cần thêm dữ liệu.",
+          "track": "observe",
+          "step": "Đọc ghi chú phiên âm của từng bản thu để xác định tên riêng bị chép sai."
+        },
+        {
+          "title": "So sánh ảnh hưởng mức ồn đến độ chính xác",
+          "why": "Tận dụng 10 bản thu sẵn có, không cần thêm phòng hay thiết bị mới.",
+          "track": "compare",
+          "step": "So sánh kết quả nhận dạng giữa các bản thu cùng tên riêng nhưng khác mức ồn."
+        }
+      ],
+      "document": null
+    },
+    {
+      "q": "Em nên kiểm tra lại tên riêng bằng cách nào?",
+      "text": "Mở 10 bản thu và ghi lại mỗi tên riêng bị chép sai cùng đoạn âm thanh xung quanh nó, vì lỗi có thể lặp lại theo cùng loại âm (phụ âm đầu, thanh, hay nguyên âm) chứ không phải ngẫu nhiên. Sau khi gom được ít nhất 3 trường hợp, em thấy chúng giống nhau ở điểm nào — cùng loại âm, cùng vị trí trong từ, hay cùng bối cảnh giao tiếp?",
+      "stats": {
+        "model": "mentor-qwen",
+        "skill": "scope_topic",
+        "seconds": 7.77
+      },
+      "hits": [],
+      "proposal_hash": null,
+      "proposal_rows": [],
+      "stage": 0,
+      "work": "Cùng xem một trường hợp cụ thể",
+      "at": "2026-12-14T02:23:28.853274+00:00"
+    }
+  ]
+}

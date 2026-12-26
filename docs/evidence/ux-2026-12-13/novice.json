@@ -1,0 +1,71 @@
+{
+  "live": false,
+  "stages": [
+    [
+      0,
+      "Xác định phạm vi",
+      0
+    ],
+    [
+      1,
+      "Chọn câu hỏi và giả thuyết",
+      0
+    ],
+    [
+      2,
+      "Chọn bài cần đọc",
+      0
+    ],
+    [
+      3,
+      "Đối chiếu với toàn văn",
+      0
+    ],
+    [
+      4,
+      "Đối chiếu bằng chứng",
+      0
+    ],
+    [
+      5,
+      "Khóa giao thức",
+      0
+    ],
+    [
+      6,
+      "Thực hiện từng công việc",
+      0
+    ],
+    [
+      7,
+      "Kiểm tra kết quả",
+      0
+    ],
+    [
+      8,
+      "Duyệt dàn ý",
+      0
+    ]
+  ],
+  "errors": [],
+  "screens": [
+    "34-beginner",
+    "35-choose",
+    "36-library",
+    "37-first-reader",
+    "38-unsure",
+    "39-reviewed",
+    "40-weak",
+    "41-plan",
+    "42-first",
+    "43-stuck",
+    "44-next",
+    "45-pool",
+    "46-all",
+    "47-finish"
+  ],
+  "chrome": "159.0.8154.58",
+  "unsure_count": 3,
+  "completion": "9 / 9 bước đã duyệt",
+  "finished": true
+}

@@ -1,0 +1,165 @@
+{
+  "passed": true,
+  "errors": [],
+  "widths": [
+    [
+      "01-home",
+      1366,
+      0
+    ],
+    [
+      "02-mobile",
+      390,
+      0
+    ],
+    [
+      "03-choices",
+      1366,
+      0
+    ],
+    [
+      "04-review",
+      1366,
+      0
+    ],
+    [
+      "05-resume",
+      390,
+      0
+    ],
+    [
+      "06-task",
+      1366,
+      0
+    ],
+    [
+      "07-notes",
+      1366,
+      0
+    ],
+    [
+      "08-invalid",
+      1366,
+      0
+    ],
+    [
+      "09-compare",
+      1366,
+      0
+    ],
+    [
+      "10-report",
+      1366,
+      0
+    ],
+    [
+      "11-phone",
+      390,
+      0
+    ],
+    [
+      "12-continue",
+      390,
+      0
+    ]
+  ],
+  "advice": {
+    "q": "Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong phòng ồn.",
+    "text": "Bạn muốn tìm nguyên nhân máy chép sai tên riêng trong phòng ồn. Hai hướng đều dùng 10 bản thu sẵn có, không cần thêm dữ liệu.",
+    "stats": {
+      "model": "mentor-qwen",
+      "skill": "coach_task",
+      "ttft": 0.375,
+      "usage": {
+        "completion_tokens": 219,
+        "prompt_tokens": 299,
+        "total_tokens": 518,
+        "prompt_tokens_details": {
+          "cached_tokens": 295
+        }
+      },
+      "seconds": 8.953000000000202
+    },
+    "hits": [],
+    "work": "Chọn hướng nghiên cứu",
+    "at": "2026-12-14T07:43:49.050329+00:00",
+    "directions": [
+      {
+        "title": "Phân tích mẫu lỗi chép tên riêng trong phòng ồn",
+        "why": "Dùng ngay 10 bản thu sẵn có, không cần thêm dữ liệu mới, phù hợp một tuần.",
+        "track": "observe",
+        "step": "Đọc lại 10 bản thu và ghi chú vị trí mỗi lần máy chép sai tên riêng."
+      },
+      {
+        "title": "So sánh ảnh hưởng tiếng ồn đến chép tên riêng",
+        "why": "Tạo giả định về tiếng ồn bằng cách đối chiếu các đoạn thu khác nhau.",
+        "track": "compare",
+        "step": "So sánh kết quả chép tên riêng giữa các đoạn có và không có tiếng ồn."
+      }
+    ],
+    "document": null
+  },
+  "work": {
+    "key": "focus",
+    "id": "own-focus",
+    "title": "Việc bạn đã chọn lần trước",
+    "why": "Với 15 phút, chỉ cần kiểm một chi tiết và ghi điều còn chưa rõ.",
+    "hint": "Nghe lại câu thứ hai trong phòng yên tĩnh.",
+    "example": "Quan sát · Máy đọc số 6 thành 8 ở một ảnh bị mờ. Chưa biết có phải do độ mờ.",
+    "source": "user",
+    "status": "active"
+  },
+  "chat": [
+    {
+      "q": "Em có một tuần và 10 bản thu. Em muốn tìm hiểu vì sao máy chép sai tên riêng trong phòng ồn.",
+      "text": "Bạn muốn tìm nguyên nhân máy chép sai tên riêng trong phòng ồn. Hai hướng đều dùng 10 bản thu sẵn có, không cần thêm dữ liệu.",
+      "stats": {
+        "model": "mentor-qwen",
+        "skill": "coach_task",
+        "ttft": 0.375,
+        "usage": {
+          "completion_tokens": 219,
+          "prompt_tokens": 299,
+          "total_tokens": 518,
+          "prompt_tokens_details": {
+            "cached_tokens": 295
+          }
+        },
+        "seconds": 8.953000000000202
+      },
+      "hits": [],
+      "work": "Chọn hướng nghiên cứu",
+      "at": "2026-12-14T07:43:49.050329+00:00",
+      "directions": [
+        {
+          "title": "Phân tích mẫu lỗi chép tên riêng trong phòng ồn",
+          "why": "Dùng ngay 10 bản thu sẵn có, không cần thêm dữ liệu mới, phù hợp một tuần.",
+          "track": "observe",
+          "step": "Đọc lại 10 bản thu và ghi chú vị trí mỗi lần máy chép sai tên riêng."
+        },
+        {
+          "title": "So sánh ảnh hưởng tiếng ồn đến chép tên riêng",
+          "why": "Tạo giả định về tiếng ồn bằng cách đối chiếu các đoạn thu khác nhau.",
+          "track": "compare",
+          "step": "So sánh kết quả chép tên riêng giữa các đoạn có và không có tiếng ồn."
+        }
+      ],
+      "document": null
+    },
+    {
+      "q": "Em nên kiểm tra lại tên riêng bằng cách nào?",
+      "text": "Mở một bản thu bất kỳ và ghi lại đúng tên riêng mà bạn nghe được bằng tai, rồi ghi lại tên mà máy chép ra — đặt hai cột cạnh nhau. Việc này giúp bạn thấy lỗi xảy ra ở bước nào: nhận diện giọng nói hay xử lý tín hiệu nền. Bạn muốn bắt đầu với bản thu mà bạn nghĩ là dễ nghe nhất hay bản thu có nhiều tạp âm nhất?",
+      "stats": {
+        "model": "mentor-qwen",
+        "skill": "scope_topic",
+        "seconds": 4.55
+      },
+      "hits": [],
+      "proposal_hash": null,
+      "proposal_rows": [],
+      "stage": 0,
+      "work": "Cùng xem một trường hợp cụ thể",
+      "at": "2026-12-14T07:43:54.551112+00:00"
+    }
+  ]
+}
